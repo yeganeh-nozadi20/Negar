@@ -1,8 +1,7 @@
 import { notFound } from 'next/navigation';
-import { whatIsENotificationMetadata } from '@/data/knowledge/what-is-e-notification';
+import { whatIsENotificationData, whatIsENotificationMetadata } from '@/data/knowledge/what-is-e-notification';
 import { KnowledgeArticleTemplate } from '@/components/knowledge/KnowledgeArticleTemplate';
 import { getArticleBySlug } from '@/lib/stores/articles-store';
-import { adaptArticleToKnowledgeData } from '@/lib/knowledge-adapter';
 
 export const metadata = whatIsENotificationMetadata;
 
@@ -12,6 +11,7 @@ export default async function Page() {
     notFound();
   }
 
-  const data = adaptArticleToKnowledgeData(article);
+  // The static article is the complete source; the database row only controls publication status.
+  const data = whatIsENotificationData;
   return <KnowledgeArticleTemplate data={data} />;
 }
