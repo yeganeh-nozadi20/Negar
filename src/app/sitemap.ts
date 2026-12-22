@@ -1,14 +1,12 @@
 import { MetadataRoute } from 'next';
 import { getPublishedArticles } from '@/lib/stores/articles-store';
-import { getPublishedSampleIndexFromDatabase } from '@/lib/stores/samples-store';
+import { getPublishedSamples } from '@/lib/stores/samples-store';
 import { ALL_LAWYER_CITIES } from '@/data/lawyers/lawyer-referral-cities';
 import { ALL_KNOWLEDGE_ARTICLES } from '@/data/knowledge';
 
 const staticArticleModifiedAt = new Map(
   ALL_KNOWLEDGE_ARTICLES.map((article) => [article.slug, article.dateModified] as const)
 );
-
-export const revalidate = 3600;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = 'https://www.negaresh-yar.ir';
@@ -99,7 +97,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }));
 
   // Dynamic Sample document routes (automatically retrieved from Samples Store)
-  const publishedSamples = await getPublishedSampleIndexFromDatabase();
+  const publishedSamples = getPublishedSamples();
   const sampleRoutes = publishedSamples.map((sample) => {
     const updatedAt = sample.updatedAt ? new Date(sample.updatedAt) : undefined;
     return {

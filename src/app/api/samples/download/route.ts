@@ -1,7 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { getSampleBySlugFromDatabase } from '@/lib/stores/samples-store';
-
-export const dynamic = 'force-dynamic';
+import { getSampleBySlug } from '@/lib/stores/samples-store';
 
 export async function GET(request: NextRequest) {
   const { searchParams } = new URL(request.url);
@@ -12,7 +10,7 @@ export async function GET(request: NextRequest) {
     return new NextResponse('پارامتر slug الزامی است.', { status: 400 });
   }
 
-  const sample = await getSampleBySlugFromDatabase(slug);
+  const sample = getSampleBySlug(slug);
   if (!sample) {
     return new NextResponse('نمونه سند یافت نشد.', { status: 404 });
   }

@@ -19,9 +19,9 @@ import {
   Building2,
   Scale,
 } from 'lucide-react';
-import type { SampleListItem } from '@/data/samples/types';
+import { allSamplesList } from '@/data/samples';
 
-export function SamplesPageClient({ samples }: { samples: SampleListItem[] }) {
+export function SamplesPageClient() {
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<string>('همه');
   const [openFaq, setOpenFaq] = useState<number | null>(0);
@@ -35,7 +35,7 @@ export function SamplesPageClient({ samples }: { samples: SampleListItem[] }) {
   ];
 
   const filteredSamples = useMemo(() => {
-    return samples.filter((item) => {
+    return allSamplesList.filter((item) => {
       let matchesCategory = false;
       if (selectedCategory === 'همه') {
         matchesCategory = true;
@@ -65,7 +65,7 @@ export function SamplesPageClient({ samples }: { samples: SampleListItem[] }) {
         item.badge.toLowerCase().includes(searchQuery.toLowerCase());
       return matchesCategory && matchesSearch;
     });
-  }, [samples, searchQuery, selectedCategory]);
+  }, [searchQuery, selectedCategory]);
 
   const toggleFaq = (idx: number) => {
     setOpenFaq(openFaq === idx ? null : idx);

@@ -2,7 +2,7 @@ import React from 'react';
 import { Metadata } from 'next';
 import Script from 'next/script';
 import { SamplesPageClient } from '@/components/samples/SamplesPageClient';
-import { getPublishedSampleListFromDatabase } from '@/lib/stores/samples-store';
+import { allSamplesList } from '@/data/samples';
 
 export const metadata: Metadata = {
   title: 'بانک جامع نمونه دادخواست، لایحه و نامه های اداری و رسمی',
@@ -46,10 +46,7 @@ export const metadata: Metadata = {
   },
 };
 
-export const revalidate = 3600;
-
-export default async function SamplesHubPage() {
-  const samples = await getPublishedSampleListFromDatabase();
+export default function SamplesHubPage() {
   const canonicalUrl = 'https://www.negaresh-yar.ir/samples';
   const jsonLdGraph = {
     '@context': 'https://schema.org',
@@ -75,7 +72,7 @@ export default async function SamplesHubPage() {
         description: 'مجموعه نمونه اسناد حقوقی، قضایی و اداری همراه با راهنمای انتخاب و نگارش.',
         isPartOf: { '@id': 'https://www.negaresh-yar.ir/#website' },
         breadcrumb: { '@id': canonicalUrl + '#breadcrumb' },
-        hasPart: samples.map((sample) => ({
+        hasPart: allSamplesList.map((sample) => ({
           '@type': 'WebPage',
           name: sample.title,
           url: 'https://www.negaresh-yar.ir/samples/' + sample.slug,
@@ -100,7 +97,7 @@ export default async function SamplesHubPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdGraph) }}
       />
-      <SamplesPageClient samples={samples} />
+      <SamplesPageClient />
     </>
   );
 }

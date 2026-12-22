@@ -3,8 +3,8 @@ import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { SampleLandingPageTemplate } from '@/components/samples/SampleLandingPageTemplate';
 import {
-  getSampleBySlugFromDatabase,
-  getPublishedSampleSlugsFromDatabase,
+  getSampleBySlug,
+  getPublishedSamples,
 } from '@/lib/stores/samples-store';
 
 interface SamplePageProps {
@@ -13,10 +13,8 @@ interface SamplePageProps {
   }>;
 }
 
-export const revalidate = 3600;
-
 export async function generateStaticParams() {
-  const samples = await getPublishedSampleSlugsFromDatabase();
+  const samples = getPublishedSamples();
   return samples.map((s) => ({
     slug: s.slug,
   }));
@@ -26,7 +24,7 @@ export async function generateMetadata({
   params,
 }: SamplePageProps): Promise<Metadata> {
   const { slug } = await params;
-  const sample = await getSampleBySlugFromDatabase(slug);
+  const sample = getSampleBySlug(slug);
 
   if (!sample || sample.status === 'draft') {
     return {
@@ -114,7 +112,7 @@ export async function generateMetadata({
 
 export default async function DynamicSamplePage({ params }: SamplePageProps) {
   const { slug } = await params;
-  const sample = await getSampleBySlugFromDatabase(slug);
+  const sample = getSampleBySlug(slug);
 
   if (!sample || sample.status === 'draft') {
     notFound();
