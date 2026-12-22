@@ -1,17 +1,65 @@
 import { Customer, Invoice } from './types';
 import { normalizePhoneNumber } from '../utils/phone';
 import { getInvoices } from './invoices-store';
+import { getSupabaseAdmin, isSupabaseConfigured } from '@/lib/supabase';
 
 let inMemoryCustomers: Customer[] = [];
 
 export async function getCustomers(): Promise<Customer[]> {
   try {
+    if (isSupabaseConfigured()) {
+      const { data, error } = await getSupabaseAdmin()
+        .from('customers')
+        .select('*')
+        .order('updated_at', { ascending: false });
+
+      if (!error && data && data.length > 0) {
+        inMemoryCustomers = data.map((row) => ({
+          id: String(row.id),
+          name: String(row.name || ''),
+          phone: String(row.phone || ''),
+          originalPhone: String(row.original_phone || row.phone || ''),
+          totalInvoicesCount: Number(row.total_invoices_count) || 0,
+          totalBilledAmount: Number(row.total_billed_amount) || 0,
+          totalPaidAmount: Number(row.total_paid_amount) || 0,
+          totalUnpaidAmount: Number(row.total_unpaid_amount) || 0,
+          lastInvoiceDate: String(row.last_invoice_date || ''),
+          lastInvoiceNumber: String(row.last_invoice_number || ''),
+          createdAt: String(row.created_at || new Date().toISOString()),
+          updatedAt: String(row.updated_at || new Date().toISOString()),
+        }));
+        return inMemoryCustomers;
+      }
+      if (error) console.warn('Reading customers from Supabase fallback:', error.message);
+    }
+
     const invoices = await getInvoices();
     return syncCustomersFromInvoices(invoices);
   } catch (err) {
     console.error('Error in getCustomers():', err);
     return inMemoryCustomers;
   }
+}
+
+async function persistCustomers(customers: Customer[]): Promise<void> {
+  if (!isSupabaseConfigured() || customers.length === 0) return;
+
+  const rows = customers.map((customer) => ({
+    name: customer.name,
+    phone: customer.phone,
+    original_phone: customer.originalPhone,
+    total_invoices_count: customer.totalInvoicesCount,
+    total_billed_amount: customer.totalBilledAmount,
+    total_paid_amount: customer.totalPaidAmount,
+    total_unpaid_amount: customer.totalUnpaidAmount,
+    last_invoice_date: customer.lastInvoiceDate,
+    last_invoice_number: customer.lastInvoiceNumber,
+    created_at: customer.createdAt,
+    updated_at: customer.updatedAt,
+  }));
+
+  const { error } = await getSupabaseAdmin().from('customers').upsert(rows, { onConflict: 'phone' });
+  if (error) console.error('Persisting customer aggregates failed:', error.message);
 }
 
 export function syncCustomersFromInvoices(invoices: Invoice[]): Customer[] {
@@ -67,5 +115,8 @@ export function syncCustomersFromInvoices(invoices: Invoice[]): Customer[] {
   );
 
   inMemoryCustomers = result;
+  void persistCustomers(result).catch((error) => {
+    console.error('Persisting customer aggregates failed:', error);
+  });
   return result;
 }

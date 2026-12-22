@@ -6,7 +6,8 @@
     "dev": "next dev -p 3000 -H 0.0.0.0",
     "build": "NODE_ENV=production next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "sync:samples": "node scripts/sync-samples-to-supabase.mjs"
   },
   "dependencies": {
     "@google/genai": "^2.15.0",

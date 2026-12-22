@@ -1,4 +1,5 @@
 import { SampleDocument, SAMPLE_CATEGORIES } from '@/data/samples/types';
+import { getSupabaseAdmin, isSupabaseConfigured } from '@/lib/supabase';
 import {
   sampleAdministrativeLetterData,
   sampleBankLetterData,
@@ -610,6 +611,123 @@ export function getPublishedSamples(): SampleDocument[] {
 export function getSampleBySlug(slug: string): SampleDocument | undefined {
   if (!slug) return undefined;
   return normalizedSamples.find((sample) => sample.slug === slug && sample.status === 'published');
+}
+
+function mapSampleRow(row: Record<string, unknown>): SampleDocument | null {
+  const data = typeof row.data === 'object' && row.data !== null
+    ? (row.data as SampleDocument)
+    : null;
+  if (!data || typeof row.slug !== 'string') return null;
+
+  return {
+    ...data,
+    slug: row.slug,
+    title: typeof row.title === 'string' ? row.title : data.title,
+    status: row.status === 'draft' ? 'draft' : 'published',
+    category: typeof row.category === 'string' ? row.category : data.category,
+    excerpt: typeof row.excerpt === 'string' ? row.excerpt : data.excerpt,
+    publishedAt: typeof row.published_at === 'string' ? row.published_at : data.publishedAt,
+    updatedAt: typeof row.updated_at === 'string' ? row.updated_at : data.updatedAt,
+  };
+}
+
+export async function getPublishedSampleSlugsFromDatabase(): Promise<Array<{ slug: string }>> {
+  if (!isSupabaseConfigured()) return getPublishedSamples().map(({ slug }) => ({ slug }));
+
+  try {
+    const { data, error } = await getSupabaseAdmin()
+      .from('samples')
+      .select('slug')
+      .eq('status', 'published')
+      .order('slug', { ascending: true });
+
+    if (error) {
+      console.warn('Reading sample slugs from Supabase fallback:', error.message);
+      return getPublishedSamples().map(({ slug }) => ({ slug }));
+    }
+
+    return (data || []).filter((row) => typeof row.slug === 'string').map((row) => ({ slug: row.slug }));
+  } catch (error) {
+    console.warn('Exception in getPublishedSampleSlugsFromDatabase():', error);
+    return getPublishedSamples().map(({ slug }) => ({ slug }));
+  }
+}
+
+export async function getPublishedSampleIndexFromDatabase(): Promise<Array<{ slug: string; updatedAt?: string }>> {
+  if (!isSupabaseConfigured()) {
+    return getPublishedSamples().map(({ slug, updatedAt }) => ({ slug, updatedAt }));
+  }
+
+  try {
+    const { data, error } = await getSupabaseAdmin()
+      .from('samples')
+      .select('slug,updated_at')
+      .eq('status', 'published')
+      .order('slug', { ascending: true });
+
+    if (error) {
+      console.warn('Reading sample index from Supabase fallback:', error.message);
+      return getPublishedSamples().map(({ slug, updatedAt }) => ({ slug, updatedAt }));
+    }
+
+    return (data || [])
+      .filter((row) => typeof row.slug === 'string')
+      .map((row) => ({
+        slug: row.slug,
+        ...(typeof row.updated_at === 'string' ? { updatedAt: row.updated_at } : {}),
+      }));
+  } catch (error) {
+    console.warn('Exception in getPublishedSampleIndexFromDatabase():', error);
+    return getPublishedSamples().map(({ slug, updatedAt }) => ({ slug, updatedAt }));
+  }
+}
+
+export async function getPublishedSamplesFromDatabase(): Promise<SampleDocument[]> {
+  if (!isSupabaseConfigured()) return getPublishedSamples();
+
+  try {
+    const { data, error } = await getSupabaseAdmin()
+      .from('samples')
+      .select('slug,title,status,category,excerpt,data,published_at,updated_at')
+      .eq('status', 'published')
+      .order('slug', { ascending: true });
+
+    if (error) {
+      console.warn('Reading samples from Supabase fallback:', error.message);
+      return getPublishedSamples();
+    }
+
+    return (data || [])
+      .map((row) => mapSampleRow(row as Record<string, unknown>))
+      .filter((sample): sample is SampleDocument => Boolean(sample));
+  } catch (error) {
+    console.warn('Exception in getPublishedSamplesFromDatabase():', error);
+    return getPublishedSamples();
+  }
+}
+
+export async function getSampleBySlugFromDatabase(slug: string): Promise<SampleDocument | undefined> {
+  if (!slug) return undefined;
+  if (!isSupabaseConfigured()) return getSampleBySlug(slug);
+
+  try {
+    const { data, error } = await getSupabaseAdmin()
+      .from('samples')
+      .select('slug,title,status,category,excerpt,data,published_at,updated_at')
+      .eq('slug', slug)
+      .eq('status', 'published')
+      .maybeSingle();
+
+    if (error) {
+      console.warn('Reading sample by slug from Supabase fallback:', error.message);
+      return getSampleBySlug(slug);
+    }
+
+    return data ? mapSampleRow(data as Record<string, unknown>) || undefined : undefined;
+  } catch (error) {
+    console.warn('Exception in getSampleBySlugFromDatabase():', error);
+    return getSampleBySlug(slug);
+  }
 }
 
 export function getSamplesByCategory(category: string): SampleDocument[] {
