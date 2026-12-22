@@ -1,58 +1,66 @@
-import { createClient, SupabaseClient } from '@supabase/supabase-js';
+import 'server-only';
 
-const supabaseUrl =
-  process.env.SUPABASE_URL ||
-  process.env.NEXT_PUBLIC_SUPABASE_URL ||
-  'https://avbkbwaimvajwvbskjzf.supabase.co';
-
-const supabaseAnonKey =
-  process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ||
-  process.env.SUPABASE_PUBLISHABLE_KEY ||
-  '';
-
-const supabaseSecretKey =
-  process.env.SUPABASE_SECRET_KEY ||
-  process.env.SUPABASE_SERVICE_ROLE_KEY ||
-  supabaseAnonKey;
+import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 
 let cachedAdminClient: SupabaseClient | null = null;
-let cachedPublicClient: SupabaseClient | null = null;
 
-export function isSupabaseConfigured(): boolean {
-  const key = supabaseSecretKey || supabaseAnonKey;
-  return Boolean(supabaseUrl && key && key.trim().length > 0 && !key.includes('placeholder'));
+function getSupabaseUrl(): string {
+  return (
+    process.env.SUPABASE_URL?.trim() ||
+    process.env.NEXT_PUBLIC_SUPABASE_URL?.trim() ||
+    ''
+  );
+}
+
+function getSupabaseSecretKey(): string {
+  return (
+    process.env.SUPABASE_SECRET_KEY?.trim() ||
+    process.env.SUPABASE_SERVICE_ROLE_KEY?.trim() ||
+    ''
+  );
 }
 
 /**
- * Standard Supabase client (for client components & public operations)
+ * The application stores use a privileged server-side client.
+ * A publishable/anon key must never be treated as an admin credential.
  */
-export const supabase = (function getPublicClient(): SupabaseClient {
-  if (cachedPublicClient) {
-    return cachedPublicClient;
-  }
-  const key = supabaseAnonKey || supabaseSecretKey || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.dummy';
-  cachedPublicClient = createClient(supabaseUrl, key, {
-    auth: {
-      persistSession: false,
-      autoRefreshToken: false,
-    },
-  });
-  return cachedPublicClient;
-})();
+export function isSupabaseConfigured(): boolean {
+  const url = getSupabaseUrl();
+  const secretKey = getSupabaseSecretKey();
+
+  return Boolean(url && secretKey && !secretKey.startsWith('sb_publishable_'));
+}
 
 /**
- * Admin Supabase client (for server-side API routes & stores to bypass RLS)
+ * Create a server-only Supabase client for trusted backend operations.
+ * The secret key is never read from a NEXT_PUBLIC_ variable or bundled into
+ * client-side code.
  */
 export function getSupabaseAdmin(): SupabaseClient {
-  if (cachedAdminClient) {
-    return cachedAdminClient;
+  const url = getSupabaseUrl();
+  const secretKey = getSupabaseSecretKey();
+
+  if (!url) {
+    throw new Error(
+      'Supabase is not configured. Set SUPABASE_URL or NEXT_PUBLIC_SUPABASE_URL.',
+    );
   }
-  const key = supabaseSecretKey || supabaseAnonKey || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.dummy';
-  cachedAdminClient = createClient(supabaseUrl, key, {
-    auth: {
-      persistSession: false,
-      autoRefreshToken: false,
-    },
-  });
+
+  if (!secretKey || secretKey.startsWith('sb_publishable_')) {
+    throw new Error(
+      'A server-only Supabase credential is required. Set SUPABASE_SECRET_KEY.',
+    );
+  }
+
+  if (!cachedAdminClient) {
+    cachedAdminClient = createClient(url, secretKey, {
+      auth: {
+        persistSession: false,
+        autoRefreshToken: false,
+        detectSessionInUrl: false,
+      },
+    });
+  }
+
   return cachedAdminClient;
 }
