@@ -3,7 +3,6 @@ import { syncCustomersFromInvoices } from './customers-store';
 import { getSettings, incrementNextInvoiceNumber } from './settings-store';
 import { normalizePhoneNumber } from '../utils/phone';
 import { getSupabaseAdmin, isSupabaseConfigured } from '@/lib/supabase';
-import { SupabaseClient } from '@supabase/supabase-js';
 
 function getInitialSampleInvoices(): Invoice[] {
   const now = new Date();
@@ -153,32 +152,23 @@ function mapInvoiceToRow(invoice: Invoice) {
 }
 
 let inMemoryInvoices: Invoice[] | null = null;
-let isSeedingInvoices = false;
 
-async function seedInitialInvoicesIfEmpty(supabase: SupabaseClient) {
-  if (isSeedingInvoices) return;
-  isSeedingInvoices = true;
-  try {
-    const { count, error } = await supabase.from('invoices').select('*', { count: 'exact', head: true });
-    if (!error && (count === 0 || count === null)) {
-      const initial = getInitialSampleInvoices();
-      for (const inv of initial) {
-        const row = mapInvoiceToRow(inv);
-        await supabase.from('invoices').insert(row);
-      }
-    }
-  } catch (err) {
-    console.error('Error seeding initial invoices to Supabase:', err);
-  } finally {
-    isSeedingInvoices = false;
+function getInvoiceFallback(): Invoice[] {
+  if (inMemoryInvoices === null) {
+    inMemoryInvoices = process.env.NODE_ENV === 'development'
+      ? getInitialSampleInvoices()
+      : [];
   }
+
+  return inMemoryInvoices;
 }
 
 export async function getInvoices(): Promise<Invoice[]> {
   try {
     if (!isSupabaseConfigured()) {
-      return inMemoryInvoices || getInitialSampleInvoices();
+      return getInvoiceFallback();
     }
+
     const supabase = getSupabaseAdmin();
     const { data, error } = await supabase
       .from('invoices')
@@ -187,14 +177,15 @@ export async function getInvoices(): Promise<Invoice[]> {
 
     if (error) {
       console.warn('Reading invoices from Supabase fallback:', error.message);
-      return inMemoryInvoices || getInitialSampleInvoices();
+      return getInvoiceFallback();
     }
 
     if (!data || data.length === 0) {
-      seedInitialInvoicesIfEmpty(supabase);
-      const initial = getInitialSampleInvoices();
-      inMemoryInvoices = initial;
-      return initial;
+      // Never persist demo invoices into the live customer database.
+      inMemoryInvoices = process.env.NODE_ENV === 'development'
+        ? getInitialSampleInvoices()
+        : [];
+      return inMemoryInvoices;
     }
 
     const invoices = data.map(mapRowToInvoice);
@@ -203,7 +194,7 @@ export async function getInvoices(): Promise<Invoice[]> {
     return invoices;
   } catch (err) {
     console.warn('Exception in getInvoices() (falling back to initial):', err);
-    return inMemoryInvoices || getInitialSampleInvoices();
+    return getInvoiceFallback();
   }
 }
 
