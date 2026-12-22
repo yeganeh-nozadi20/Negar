@@ -127,3 +127,13 @@ export interface SampleDocument {
 export type SampleLandingData = SampleDocument;
 export type SampleMetadata = Metadata;
 
+
+
+export interface SampleListItem {
+  slug: string;
+  title: string;
+  badge: string;
+  description: string;
+  category: string;
+  href: string;
+}

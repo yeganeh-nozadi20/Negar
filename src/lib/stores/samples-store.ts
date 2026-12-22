@@ -1,4 +1,5 @@
-import { SampleDocument, SAMPLE_CATEGORIES } from '@/data/samples/types';
+import { SAMPLE_CATEGORIES, type SampleDocument, type SampleListItem } from '@/data/samples/types';
+import { allSamplesList } from '@/data/samples';
 import { getSupabaseAdmin, isSupabaseConfigured } from '@/lib/supabase';
 import {
   sampleAdministrativeLetterData,
@@ -629,6 +630,56 @@ function mapSampleRow(row: Record<string, unknown>): SampleDocument | null {
     publishedAt: typeof row.published_at === 'string' ? row.published_at : data.publishedAt,
     updatedAt: typeof row.updated_at === 'string' ? row.updated_at : data.updatedAt,
   };
+}
+
+export async function getPublishedSampleListFromDatabase(): Promise<SampleListItem[]> {
+  const fallback: SampleListItem[] = allSamplesList.map((item) => ({
+    slug: item.slug,
+    title: item.title,
+    badge: item.badge,
+    description: item.description,
+    category: item.category,
+    href: item.href,
+  }));
+
+  if (!isSupabaseConfigured()) return fallback;
+
+  try {
+    const { data, error } = await getSupabaseAdmin()
+      .from('samples')
+      .select('slug,title,status,category,excerpt,data')
+      .eq('status', 'published')
+      .order('slug', { ascending: true });
+
+    if (error) {
+      console.warn('Reading sample list from Supabase fallback:', error.message);
+      return fallback;
+    }
+
+    const rowsBySlug = new Map((data || []).map((row) => [row.slug, row]));
+    return fallback.flatMap((item) => {
+      const row = rowsBySlug.get(item.slug);
+      if (!row) return [];
+      const payload = typeof row.data === 'object' && row.data !== null
+        ? (row.data as Record<string, unknown>)
+        : {};
+      const description = typeof payload.shortDescription === 'string' && payload.shortDescription.trim()
+        ? payload.shortDescription
+        : typeof row.excerpt === 'string' && row.excerpt.trim() ? row.excerpt : item.description;
+
+      return [{
+        ...item,
+        title: typeof row.title === 'string' ? row.title : item.title,
+        badge: typeof payload.badge === 'string' ? payload.badge : item.badge,
+        description,
+        category: typeof row.category === 'string' ? row.category : item.category,
+        href: `/samples/${item.slug}`,
+      }];
+    });
+  } catch (error) {
+    console.warn('Exception in getPublishedSampleListFromDatabase():', error);
+    return fallback;
+  }
 }
 
 export async function getPublishedSampleSlugsFromDatabase(): Promise<Array<{ slug: string }>> {
