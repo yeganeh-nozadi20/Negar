@@ -1029,20 +1029,20 @@ export function KnowledgeArticleTemplate({ data }: { data: KnowledgeArticleData 
           <div className="p-5 rounded-2xl bg-[#0D1424] border border-blue-500/30 shadow-lg space-y-3">
             <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-blue-500/10 text-blue-400 text-xs font-bold">
               <Scale className="w-3.5 h-3.5" />
-              <span>پوشش سراسری دادرسی</span>
+              <span>بررسی امکان معرفی وکیل</span>
             </div>
             <h3 className="text-sm font-bold text-white leading-snug">
-              نیاز به وکیل منصف برای پیگیری پرونده دارید؟
+              برای پیگیری پرونده به وکیل دادگستری نیاز دارید؟
             </h3>
             <p className="text-xs text-slate-100 leading-relaxed">
-              اگر ترجیح می‌دهید پیگیری پرونده توسط وکیل پایه یک دادگستری با دستمزد عادلانه و شفاف انجام شود، نگارش یار شما را به وکلای منصف متصل می‌کند.
+              شهر، موضوع پرونده و مرحله رسیدگی را ثبت کنید تا امکان معرفی متناسب با شرایط همکاری بررسی شود. ارائه درخواست به معنای تضمین دسترسی به وکیل یا پذیرش وکالت نیست.
             </p>
             <Link
               id="knowledge-sidebar-lawyer-referral-btn"
               href="/lawyer-referral?utm_source=knowledge_base&utm_medium=sidebar_card&utm_campaign=fair_lawyers"
               className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs transition-colors"
             >
-              <span>معرفی وکیل منصف در ۳۱ استان</span>
+              <span>درخواست بررسی امکان معرفی وکیل</span>
               <ArrowLeft className="w-3.5 h-3.5" />
             </Link>
           </div>
