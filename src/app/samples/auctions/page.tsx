@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { AuctionsPillarClient } from '@/components/samples/AuctionsPillarClient';
 const canonicalUrl = 'https://www.negaresh-yar.ir/samples/auctions';
 const faqs = [
@@ -24,4 +25,4 @@ const graph = { '@context': 'https://schema.org', '@graph': [
  { '@type': 'ItemList', '@id': `${canonicalUrl}#resources`, itemListElement: ['/knowledge/government-auction-guide','/services/judiciary-auction','/services/government-auctions','/services/impounded-assets-auction','/services/impounded-assets-auction-delivery','/samples/auction-cancellation-objection','/samples/auction-deposit-refund-request','/samples/auction-deed-transfer-request','/samples/impounded-assets-payment-approval-release-request','/samples/impounded-assets-handover-checklist'].map((path,i)=>({ '@type':'ListItem', position:i+1, url:`https://www.negaresh-yar.ir${path}` })) },
  { '@type': 'FAQPage', '@id': `${canonicalUrl}#faq`, mainEntity: faqs.map((item)=>({ '@type':'Question', name:item.q, acceptedAnswer:{ '@type':'Answer', text:item.a } })) },
 ] };
-export default function AuctionsPillarPage() { return <><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(graph) }} /><AuctionsPillarClient faqs={faqs} /></>; }
+export default function AuctionsPillarPage() { return <><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(graph) }} /><nav aria-label="Breadcrumb" className="mx-auto max-w-6xl px-5 pt-8 text-sm text-slate-400"><Link href="/samples" className="hover:text-amber-300">بانک نمونه اسناد</Link><span className="px-2">/</span><span className="text-amber-300">راهنمای مزایده</span></nav><AuctionsPillarClient faqs={faqs} /></>; }
