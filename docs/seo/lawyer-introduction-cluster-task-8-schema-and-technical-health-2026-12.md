@@ -74,7 +74,7 @@
 - بازبینی ایستا: کنترل شد که هر قالب فقط یک اسکریپت JSON-LD داشته باشد، شناسه های ثابت درست باشند، FAQPage به WebPage متصل باشد و LegalService بدون پشتوانه حذف شده باشد.
 - بررسی GSC برای پیلار و دو نسخه شیراز انجام شد؛ Breadcrumbs در گزارش Rich Results با وضعیت PASS دیده شد.
 - در خروجی URL Inspection، وضعیت Mobile Usability برابر `VERDICT_UNSPECIFIED` بود؛ بنابراین آن را تایید موبایل تلقی نمی کنیم.
-- در مخزن، GitHub Actions workflow موجود نبود. در این اجرا محیط checkout محلی برای اجرای `bun install`، TypeScript، ESLint و production Build در دسترس نبود؛ بنابراین این آزمون ها اجرا نشده اند و موفقیت Build ادعا نمی شود.
+- checkout شاخه روی SHA نهایی با موفقیت انجام شد. نصب کامل وابستگی ها به علت محدودیت فضای دیسک محیط موقت کامل نشد: در تلاش دوم ۱۷۹ بسته نصب شد، اما نصب ۹۱ بسته از جمله Next.js با خطای `ENOSPC` متوقف شد.\n- بررسی نحوی TypeScript با `transpileModule` برای دو قالب و فایل sitemap موفق بود؛ این بررسی جایگزین type-check کامل نیست.\n- به علت نصب ناقص وابستگی ها، `tsc --noEmit`، ESLint و production Build اجرا نشدند. در مخزن نیز GitHub Actions workflow وجود نداشت؛ بنابراین موفقیت Build ادعا نمی شود.\n- اجرای `git diff --check` نیز به علت پر شدن فضای دیسک و ناموفق ماندن دریافت commit مبنا تکمیل نشد.
 - وضعیت Vercel و نسخه زنده redirect به دلیل عدم انجام deploy یا polling بررسی نشده است.
 
 ## ۷. نتیجه
