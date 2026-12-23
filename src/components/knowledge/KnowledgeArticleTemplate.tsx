@@ -1000,10 +1000,10 @@ export function KnowledgeArticleTemplate({ data }: { data: KnowledgeArticleData 
               <span>خدمت اختصاصی</span>
             </div>
             <h3 className="text-lg font-bold text-white leading-snug">
-              نیاز به نگارش تخصصی توسط وکیل دارید؟
+              برای تنظیم یا بازبینی متن حقوقی نیاز دارید؟
             </h3>
             <p className="text-xs text-slate-100 leading-relaxed">
-              تیم تخصصی نگارش یار با استناد به مواد قانونی و رویه قضایی، سند قضایی یا اداری شما را تنظیم می‌کند.
+              نگارش یار بر اساس مدارک و شرح درخواست، متن حقوقی یا اداری را تنظیم یا بازبینی می کند. این خدمت شامل قبول وکالت، حضور در دادگاه یا پیگیری قضایی نیست.
             </p>
             <Link
               href={getSafeUrl(data.ctaPrimaryHref || '/request')}
@@ -1020,7 +1020,7 @@ export function KnowledgeArticleTemplate({ data }: { data: KnowledgeArticleData 
               }}
               className="w-full flex items-center justify-center gap-2 py-3 rounded-xl bg-gradient-to-r from-[#E5C158] to-[#C59B27] text-[#070B15] font-black text-xs md:text-sm shadow-lg shadow-[#E5C158]/20 hover:brightness-110 transition-all"
             >
-              <span>ثبت آنلاین سفارش</span>
+              <span>ثبت سفارش تنظیم متن حقوقی</span>
               <ArrowLeft className="w-4 h-4" />
             </Link>
           </div>
