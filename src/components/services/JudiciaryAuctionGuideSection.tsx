@@ -184,7 +184,7 @@ export function JudiciaryAuctionGuideSection() {
                 <h4>تخلف خریدار در پرداخت باقیمانده ثمن</h4>
               </div>
               <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                برنده مزایده مکلف است مابقی ۹۰ درصد را در مهلت تعیین شده در آگهی واریز کند. انقضای مهلت موجب ضبط سپرده ۱۰ درصدی و ابطال پیروزی برنده خواهد شد.
+                برنده باید بها را طبق آگهی و مقررات مربوط پرداخت کند. حکم سپرده ده درصدی و سقف یک ماه ماده ۱۲۹ فقط در فرضی اعمال می شود که دادورز پرداخت بها را به وعده قرار داده باشد.
               </p>
             </div>
           </div>
@@ -287,7 +287,7 @@ export function JudiciaryAuctionGuideSection() {
               <div className="space-y-1">
                 <h4 className="text-base font-bold text-white">بازگشایی پاکت ها، تعیین برنده و استرداد سپرده غیربرندگان</h4>
                 <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                  اعلام بالاترین پیشنهاد در سامانه، تنظیم صورتمجلس حراج و عودت ۱۰ درصد ودیعه به حساب شبای سایر شرکت کنندگان پس از پایان جلسه مزایده و طی مراحل اداری و بانکی. در صورت بروز تاخیر، می توانید با ارائه <Link href="/samples/auction-deposit-refund-request" className="text-[#E5C158] underline font-bold">نمونه درخواست استرداد ۱۰ درصد سپرده مزایده</Link> پیگیری فرمایید.
+                  اعلام نتیجه و تعیین تکلیف تضمین سایر شرکت کنندگان طبق آگهی و ضوابط مالی سامانه یا مرجع برگزارکننده انجام می شود؛ زمان و مبلغ استرداد باید از همان مقررات احراز شود. در صورت بروز تاخیر، می توانید با ارائه <Link href="/samples/auction-deposit-refund-request" className="text-[#E5C158] underline font-bold">نمونه درخواست استرداد تضمین مزایده</Link> پیگیری فرمایید.
                 </p>
               </div>
             </div>
@@ -299,7 +299,7 @@ export function JudiciaryAuctionGuideSection() {
               <div className="space-y-1">
                 <h4 className="text-base font-bold text-white">انجام پرداخت طبق مهلت و شرایط آگهی</h4>
                 <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                  برنده اول موظف است ۹۰ درصد مابقی را طبق مهلت مقرر در آگهی به حساب اجرای احکام واریز کرده و فیش نهایی را تحویل دهد.
+                  برنده باید بهای باقی مانده را طبق مبلغ، مهلت و شیوه پرداخت مندرج در آگهی و مقررات مربوط پرداخت و رسید آن را به مرجع اجرا ارائه کند.
                 </p>
               </div>
             </div>
@@ -309,9 +309,9 @@ export function JudiciaryAuctionGuideSection() {
                 ۵
               </span>
               <div className="space-y-1">
-                <h4 className="text-base font-bold text-white">احراز صحت، صدور دستور انتقال سند رسمی و تخلیه (ماده ۱۴۳ و ۱۴۴)</h4>
+                <h4 className="text-base font-bold text-white">احراز صحت مزایده و انتقال سند (مواد ۱۴۳ و ۱۴۵)</h4>
                 <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                  قاضی اجرای احکام پس از انقضای مهلت یک هفته ای اعتراض، دستور معرفی به دفترخانه را صادر کرده و در صورت استنکاف مالک، نماینده دادگاه سند را امضا و ملک را تخلیه می نماید (مشاهده <Link href="/samples/auction-deed-transfer-request" className="text-[#E5C158] underline font-bold">نمونه درخواست انتقال سند رسمی مزایده</Link>).
+                  دادگاه پس از بررسی شکایت های احتمالی و احراز صحت جریان مزایده، دستور انتقال سند را طبق ماده ۱۴۳ صادر می کند؛ در صورت امتناع مالک از امضا، نماینده دادگاه مطابق ماده ۱۴۵ سند را امضا می کند. تحویل یا تخلیه ملک موضوعی جداگانه است (مشاهده <Link href="/samples/auction-deed-transfer-request" className="text-[#E5C158] underline font-bold">نمونه درخواست انتقال سند رسمی مزایده</Link>).
                 </p>
               </div>
             </div>
@@ -363,7 +363,7 @@ export function JudiciaryAuctionGuideSection() {
                   <td className="p-3 font-bold text-purple-400">مزایده دوایر اجرای ثبت</td>
                   <td className="p-3">اداره ثبت اسناد و املاک (وصول مهریه و چک)</td>
                   <td className="p-3">سامانه حراج الکترونیک ثبت اسناد</td>
-                  <td className="p-3 text-emerald-400 font-bold">۱۰ درصد ارزیابی ثبتی</td>
+                  <td className="p-3 text-slate-300">طبق مقررات و آگهی مربوط</td>
                   <td className="p-3 text-sky-300 font-bold">صدور سند انتقال اجرایی ثبتی</td>
                 </tr>
                 <tr>
@@ -374,14 +374,14 @@ export function JudiciaryAuctionGuideSection() {
                   </td>
                   <td className="p-3">سازمان جمع آوری و فروش اموال تملیکی</td>
                   <td className="p-3">سامانه ستاد ایران (بخش حراج تملیکی)</td>
-                  <td className="p-3 text-amber-300 font-bold">۵ تا ۱۵ درصد بر اساس نوع مال</td>
+                  <td className="p-3 text-slate-300">طبق آگهی و ضوابط سازمان</td>
                   <td className="p-3 text-slate-300 font-medium">سند رسمی خودرو یا کالای تملیکی</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-bold text-blue-400">حراج مزایده تقسیم ترکه</td>
                   <td className="p-3">دادگاه صلح / شعبه حقوقی جهت تقسیم ارث</td>
                   <td className="p-3">سامانه ستاد ایران</td>
-                  <td className="p-3 text-emerald-400 font-bold">۱۰ درصد بهای کارشناسی</td>
+                  <td className="p-3 text-slate-300">طبق مقررات و آگهی مربوط</td>
                   <td className="p-3 text-emerald-400 font-bold">انتقال سند و تقسیم وجوه میان وراث</td>
                 </tr>
               </tbody>
@@ -404,10 +404,10 @@ export function JudiciaryAuctionGuideSection() {
             <div className="p-5 rounded-2xl bg-[#070B15] border border-rose-900/30 space-y-2">
               <div className="flex items-center gap-2 text-rose-400 font-bold text-sm">
                 <AlertOctagon className="w-4 h-4 shrink-0" />
-                <h4>تاخیر در پرداخت ۹۰ درصد باقیمانده (ماده ۱۲۹)</h4>
+                <h4>تاخیر در پرداخت بهای باقی مانده طبق آگهی</h4>
               </div>
               <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                حتی یک روز تاخیر پس از مهلت آگهی، موجب ابطال خرید و ضبط سپرده ۱۰ درصدی به نفع صندوق دولت پس از کسر هزینه ها می شود. قبل از پیشنهاد از نقدینگی خود مطمئن شوید.
+                مهلت و ضمانت اجرای عدم پرداخت تابع آگهی و مقررات قابل اعمال است. ضبط سپرده موضوع ماده ۱۲۹ فقط در فرض خاص پرداخت بها به وعده توسط دادورز مطرح می شود؛ پیش از پیشنهاد، توان پرداخت را بررسی کنید.
               </p>
             </div>
 
