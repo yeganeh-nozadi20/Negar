@@ -120,7 +120,13 @@ export const sampleImpoundedAssetsHandoverChecklistData: SampleLandingData = {
   ],
   relatedSamples: [{ title: 'نمونه درخواست پیگیری تایید پرداخت و مجوز خروج', href: '/samples/impounded-assets-payment-approval-release-request', desc: 'الگوی اداری برای پیگیری پرداخت موفق و نمایش مجوز خروج.', badge: 'درخواست اداری' }],
   relatedServices: [{ title: 'پیگیری امور اداری و تحویل اموال پس از مزایده', href: '/services/impounded-assets-auction-delivery', desc: 'بررسی مدارک، پیگیری مجوز خروج و هماهنگی تحویل.', badge: 'خدمت مرتبط' }],
-  relatedArticles: [{ title: 'راهنمای جامع مزایده و سامانه ستاد ایران', href: '/knowledge/government-auction-guide', desc: 'راهنمای مراحل سامانه و تفکیک مزایده های مختلف.', badge: 'راهنمای مزایده' }],
+  relatedArticles: [
+    {
+      title: 'هاب راهنمای مزایده و اموال تملیکی',
+      href: '/samples/auctions',
+      desc: 'دسترسی یکجا به راهنماها، نمونه درخواست ها و خدمات انواع مزایده.',
+      badge: 'هاب مزایده',
+    },{ title: 'راهنمای جامع مزایده و سامانه ستاد ایران', href: '/knowledge/government-auction-guide', desc: 'راهنمای مراحل سامانه و تفکیک مزایده های مختلف.', badge: 'راهنمای مزایده' }],
   serviceLink: { title: 'پیگیری امور اداری و تحویل اموال تملیکی پس از مزایده', href: '/services/impounded-assets-auction-delivery', badge: 'خدمت مرتبط', desc: 'بررسی وضعیت پرداخت، پیگیری مجوز خروج و هماهنگی تحویل.' },
   ctaTitle: 'برای بررسی روند تحویل کالای مزایده کمک می خواهید؟',
   ctaDescription: 'آگهی، مجوز خروج و مشخصات مال را ارسال کنید تا حدود پیگیری اداری و هماهنگی قابل انجام بررسی شود.',

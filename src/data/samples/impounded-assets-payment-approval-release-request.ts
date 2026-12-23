@@ -114,7 +114,13 @@ export const sampleImpoundedAssetsPaymentApprovalRequestData: SampleLandingData 
   ],
   relatedSamples: [{ title: 'چک لیست تحویل و صورت برداری کالای مزایده', href: '/samples/impounded-assets-handover-checklist', desc: 'کنترل اقلام، شماره سریال، وضعیت ظاهری و ثبت مغایرت هنگام تحویل.', badge: 'چک لیست تحویل' }],
   relatedServices: [{ title: 'پیگیری امور اداری و تحویل اموال پس از مزایده', href: '/services/impounded-assets-auction-delivery', desc: 'خدمت تخصصی بررسی وضعیت پرداخت، مجوز خروج و هماهنگی تحویل.', badge: 'خدمت مرتبط' }],
-  relatedArticles: [{ title: 'راهنمای جامع مزایده و سامانه ستاد ایران', href: '/knowledge/government-auction-guide', desc: 'تفکیک انواع مزایده و آشنایی با مراحل سامانه ستاد.', badge: 'راهنمای مزایده' }],
+  relatedArticles: [
+    {
+      title: 'هاب راهنمای مزایده و اموال تملیکی',
+      href: '/samples/auctions',
+      desc: 'دسترسی یکجا به راهنماها، نمونه درخواست ها و خدمات انواع مزایده.',
+      badge: 'هاب مزایده',
+    },{ title: 'راهنمای جامع مزایده و سامانه ستاد ایران', href: '/knowledge/government-auction-guide', desc: 'تفکیک انواع مزایده و آشنایی با مراحل سامانه ستاد.', badge: 'راهنمای مزایده' }],
   serviceLink: { title: 'پیگیری امور اداری و تحویل اموال تملیکی پس از مزایده', href: '/services/impounded-assets-auction-delivery', badge: 'خدمت مرتبط', desc: 'بررسی مدارک، پیگیری تایید پرداخت و هماهنگی مجوز خروج و تحویل.' },
   ctaTitle: 'نیاز به تنظیم درخواست متناسب با پرونده خود دارید؟',
   ctaDescription: 'اگر وضعیت پرداخت یا مجوز خروج پیچیده است، آگهی و مدارک را برای بررسی و تنظیم متن متناسب ارسال کنید.',

@@ -362,6 +362,12 @@ export const sampleAuctionCancellationObjectionData: SampleLandingData = {
 
   relatedArticles: [
     {
+      title: 'هاب راهنمای مزایده و اموال تملیکی',
+      href: '/samples/auctions',
+      desc: 'دسترسی یکجا به راهنماها، نمونه درخواست ها و خدمات انواع مزایده.',
+      badge: 'هاب مزایده',
+    },
+    {
       title: 'سامانه مزایده املاک قوه قضاییه و سایت رسمی مزایده دادگستری (ستاد ایران)',
       href: '/knowledge/government-auction-guide',
       desc: 'آموزش گام به گام مواد ۱۱۴ تا ۱۴۷ ق.ا.ا.م و ضوابط سامانه ستاد ایران.',
