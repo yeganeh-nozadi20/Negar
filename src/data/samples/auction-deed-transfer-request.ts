@@ -285,7 +285,7 @@ export const sampleAuctionDeedTransferRequestData: SampleLandingData = {
 };
 
 export const sampleAuctionDeedTransferRequestMetadata: Metadata = {
-  title: 'نمونه درخواست انتقال سند رسمی ملک مزایده ای (ماده ۱۴۳) | نگارش یار',
+  title: 'نمونه درخواست انتقال سند رسمی ملک مزایده ای (ماده ۱۴۳)',
   description: 'نمونه درخواست انتقال سند رسمی ملک مزایده ای و معرفی نامه به دفترخانه پس از احراز صحت مزایده، با توضیح حدود مواد ۱۴۳ تا ۱۴۵ قانون اجرای احکام مدنی.',
   keywords: [
     'درخواست انتقال سند مزایده',

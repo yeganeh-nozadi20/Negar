@@ -77,7 +77,7 @@ export const impoundedAssetsAuctionData: ServiceLandingData = {
  ctaPrimaryBtnText:'ثبت درخواست جستجوی کالا و مزایده', ctaPrimaryHref:'/request?service=impounded-assets-auction',
 };
 export const impoundedAssetsAuctionMetadata: Metadata = {
- title:'پیدا کردن کالای مورد نیاز و مزایده اموال تملیکی با نظارت آنلاین | نگارش یار',
+ title:'پیدا کردن کالای مورد نیاز و مزایده اموال تملیکی با نظارت آنلاین',
  description:'جستجوی کالای مورد نیاز بر اساس مشخصات و بودجه، بررسی آگهی های اموال تملیکی و همراهی آنلاین در مراحل مزایده؛ ثبت پیشنهاد و پرداخت فقط با تایید متقاضی و در چارچوب دسترسی مجاز.',
  alternates:{canonical:'https://www.negaresh-yar.ir/services/impounded-assets-auction'},
  openGraph:{title:'پیدا کردن کالای مورد نیاز و مزایده اموال تملیکی با نظارت آنلاین | نگارش یار',description:'جستجوی کالا بر اساس نیاز و بودجه، بررسی آگهی و نظارت آنلاین سفارش دهنده بر مراحل مزایده.',url:'https://www.negaresh-yar.ir/services/impounded-assets-auction',siteName:'نگارش یار',type:'website',locale:'fa_IR'},

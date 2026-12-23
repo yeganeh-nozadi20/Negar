@@ -289,7 +289,7 @@ export const judiciaryAuctionData: ServiceLandingData = {
 };
 
 export const judiciaryAuctionMetadata: Metadata = {
-  title: 'خدمات سامانه مزایده املاک قوه قضاییه و اجرای احکام | نگارش یار',
+  title: 'خدمات سامانه مزایده املاک قوه قضاییه و اجرای احکام',
   description: 'خدمات بررسی آگهی، مدارک و همراهی در ثبت نام سامانه مزایده املاک قوه قضاییه و تشریفات اجرای احکام؛ برنده شدن یا نتیجه رسیدگی تضمین نمی شود.',
   keywords: [
     'شرکت در مزایده قوه قضاییه',

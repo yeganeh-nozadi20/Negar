@@ -246,7 +246,7 @@ export const governmentAuctionsData: ServiceLandingData = {
 };
 
 export const governmentAuctionsMetadata: Metadata = {
- title: 'پشتیبانی ثبت نام و پیشنهاد در مزایده های دولتی | نگارش یار',
+ title: 'پشتیبانی ثبت نام و پیشنهاد در مزایده های دولتی',
  description: 'بررسی آگهی و راهنمایی مراحل فنی ثبت نام و ثبت پیشنهاد در مزایده های دستگاه های دولتی سامانه ستاد؛ شرایط هر مزایده از آگهی همان مورد احراز می شود.',
  keywords: [
  'ثبت نام مزایده ستاد ایران',

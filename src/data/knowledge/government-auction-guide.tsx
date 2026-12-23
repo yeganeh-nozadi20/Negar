@@ -428,7 +428,7 @@ export const governmentAuctionGuideData: KnowledgeArticleData = {
 };
 
 export const governmentAuctionGuideMetadata: KnowledgeMetadata = {
-  title: 'سایت رسمی مزایده قوه قضاییه؛ نحوه مشاهده آگهی و شرکت در مزایده | نگارش یار',
+  title: 'سایت رسمی مزایده قوه قضاییه؛ نحوه مشاهده آگهی و شرکت در مزایده',
   description:
     'سایت رسمی مزایده قوه قضاییه در ستاد ایران؛ راهنمای مشاهده آگهی، نحوه ورود و شرکت در مزایده های اجرای احکام و پاسخ به پرسش اپلیکیشن مزایده دادگستری.',
   keywords: [
