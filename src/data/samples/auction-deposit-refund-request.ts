@@ -196,7 +196,7 @@ export const sampleAuctionDepositRefundRequestData: SampleLandingData = {
   messengerMessage: 'سلام، برای پیگیری استرداد وجه تضمین یا سپرده مزایده دادگستری یا سامانه ستاد درخواست راهنمایی دارم.',
 
   publishedAt: '2026-08-18T11:00:00.000Z',
-  updatedAt: '2026-11-07T00:00:00.000Z',
+  updatedAt: '2026-12-24T00:00:00.000Z',
   author: { name: 'تیم تحریریه و پژوهش حقوقی نگارش یار', role: 'دپارتمان مزایدات و اجرای احکام' },
   reviewer: { name: 'دپارتمان پژوهش حقوقی نگارش یار', role: 'بازبینی و نظارت حقوقی' },
   status: 'published',
