@@ -50,22 +50,22 @@ export function LawyerReferralGuideSection() {
 
  const relevantKnowledge = [
  {
- title: 'تفاوت دادخواست، لایحه دفاعیه و شکواییه در محاکم ایران',
- href: '/knowledge/petition-vs-complaint',
- badge: 'آیین دادرسی',
- desc: 'راهنمای تفکیک دعاوی مدنی و کیفری و انتخاب مسیر درست اقامه دعوا.',
+ title: 'جستجوی وکیل و استعلام اعتبار پروانه از مراجع رسمی',
+ href: '/knowledge/how-to-search-and-verify-lawyer-guide',
+ badge: 'استعلام پروانه',
+ desc: 'مسیرهای جاری جستجو در کانون وکلای مرکز و مرکز وکلای قوه قضائیه و نکات تطبیق هویت.',
  },
  {
- title: 'اعسار چیست و چگونه در دادگاه اثبات می شود؟',
- href: '/knowledge/what-is-insolvency',
- badge: 'قوانین مدنی',
- desc: 'مقررات عدم تمکن مالی، ارائه استشهادیه شهود و فهرست اموال در محاکم.',
+ title: 'قرارداد وکالت و حق الوکاله؛ بندهای مالی و حدود اختیار',
+ href: '/knowledge/lawyer-contract-and-fee-guide',
+ badge: 'قرارداد و هزینه',
+ desc: 'بررسی توافق مالی، حدود وکالت و نکات پیش از امضای قرارداد.',
  },
  {
- title: 'نحوه تجدیدنظرخواهی از آرای دادگاه و مهلت های قانونی',
- href: '/knowledge/how-to-appeal-court-decision',
- badge: 'اعتراض به آرا',
- desc: 'بررسی مواعد ۲۰ روزه تجدیدنظرخواهی، فرجام خواهی و جهات نقض دادنامه.',
+ title: 'وکیل تسخیری و معاضدتی؛ شرایط و تفاوت ها',
+ href: '/knowledge/free-lawyer-and-legal-aid-guide',
+ badge: 'معاضدت قضایی',
+ desc: 'آشنایی با شرایط قانونی دریافت وکیل تسخیری یا معاضدتی.',
  },
  ];
 
