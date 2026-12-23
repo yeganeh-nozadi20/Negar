@@ -110,6 +110,21 @@ export const sampleLawyerJustifiedAbsenceRequestData: SampleLandingData = {
       "badge": "ماده ۳۹ ق.آ.د.م"
     }
   ],
+  relatedArticles: [
+    {
+      title: 'جستجوی وکیل و استعلام اعتبار پروانه',
+      href: '/knowledge/how-to-search-and-verify-lawyer-guide',
+      badge: 'راهنمای دانشی',
+      desc: 'برای تطبیق هویت و اعتبار پروانه وکیل از مرجع صادرکننده استفاده کنید.',
+    },
+    {
+      title: 'قرارداد وکالت و حق الوکاله',
+      href: '/knowledge/lawyer-contract-and-fee-guide',
+      badge: 'راهنمای دانشی',
+      desc: 'محدوده اختیارات و تعهدات وکیل را در قرارداد بررسی کنید.',
+    },
+  ],
+
   "ctaTitle": "آیا نیازمند ثبت فوری لایحه اعلام عذر موجه و تجدید وقت دادگاه هستید؟",
   "ctaDescription": "لایحه مستند به ماده ۴۱ ق.آ.د.م را با تنظیم رسمی و دقیق حقوقی در نگارش یار دریافت کنید.",
   "ctaPrimaryBtnText": "سفارش تنظیم لایحه عذر موجه",

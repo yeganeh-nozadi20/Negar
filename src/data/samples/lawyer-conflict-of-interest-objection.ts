@@ -110,6 +110,21 @@ export const sampleLawyerConflictOfInterestObjectionData: SampleLandingData = {
       "badge": "ماده ۸۴ ق.آ.د.م"
     }
   ],
+  relatedArticles: [
+    {
+      title: 'جستجوی وکیل و استعلام اعتبار پروانه',
+      href: '/knowledge/how-to-search-and-verify-lawyer-guide',
+      badge: 'راهنمای دانشی',
+      desc: 'پیش از واگذاری پرونده، مشخصات پروانه را از مرجع صادرکننده بررسی کنید.',
+    },
+    {
+      title: 'قرارداد وکالت و حق الوکاله',
+      href: '/knowledge/lawyer-contract-and-fee-guide',
+      badge: 'راهنمای دانشی',
+      desc: 'حدود اختیار، مبلغ و شرایط قرارداد را پیش از امضا روشن کنید.',
+    },
+  ],
+
   "ctaTitle": "آیا وکیل سابق شما وکالت طرف مقابل پرونده‌تان را بر عهده گرفته است؟",
   "ctaDescription": "با تقدیم لایحه مستند به ماده ۴۵ ق.آ.د.م از افشای اسرار و تضییع حقوق دفاعی خود جلوگیری نمایید.",
   "ctaPrimaryBtnText": "سفارش تنظیم لایحه ماده ۴۵",

@@ -172,12 +172,6 @@ export const sampleLawyerDismissalNoticeRequestData: SampleLandingData = {
 
   relatedServices: [
     {
-      title: "معرفی وکیل منصف و انتخاب وکیل جدید",
-      href: "/lawyer-referral",
-      badge: "معرفی وکیل",
-      desc: "راهنمای انتخاب وکیل دادگستری با دستمزد عادلانه و متناسب با شرایط مالی موکل.",
-    },
-    {
       title: 'تنظیم لایحه قضایی تخصصی',
       href: '/services/legal-brief',
       badge: 'خدمت تخصصی',
@@ -203,6 +197,21 @@ export const sampleLawyerDismissalNoticeRequestData: SampleLandingData = {
       href: '/samples/case-proceedings-expedite-request',
       badge: 'تسریع پرونده',
       desc: 'الگوی تقاضای تعیین وقت رسیدگی در پرونده.',
+    },
+  ],
+
+  relatedArticles: [
+    {
+      title: 'جستجوی وکیل و استعلام اعتبار پروانه',
+      href: '/knowledge/how-to-search-and-verify-lawyer-guide',
+      badge: 'استعلام وکیل',
+      desc: 'پیش از انتخاب وکیل جدید، مسیر جستجو در مراجع رسمی و تطبیق مشخصات پروانه را بررسی کنید.',
+    },
+    {
+      title: 'قرارداد وکالت و حق الوکاله',
+      href: '/knowledge/lawyer-contract-and-fee-guide',
+      badge: 'قرارداد وکالت',
+      desc: 'نکات مالی و حدود اختیار را پیش از انعقاد قرارداد جدید بررسی کنید.',
     },
   ],
 

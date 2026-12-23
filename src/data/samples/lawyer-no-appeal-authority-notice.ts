@@ -110,6 +110,15 @@ export const sampleLawyerNoAppealAuthorityNoticeData: SampleLandingData = {
       "badge": "ماده ۳۹ ق.آ.د.م"
     }
   ],
+  relatedArticles: [
+    {
+      title: 'جستجوی وکیل و استعلام اعتبار پروانه',
+      href: '/knowledge/how-to-search-and-verify-lawyer-guide',
+      badge: 'راهنمای دانشی',
+      desc: 'مرجع صادرکننده پروانه را تشخیص دهید و اطلاعات وکیل را تطبیق دهید.',
+    },
+  ],
+
   "ctaTitle": "آیا نیازمند اعلام عدم اختیار در مرحله تجدیدنظر و ابلاغ به موکل هستید؟",
   "ctaDescription": "لایحه استاندارد موضوع مواد ۴۴ و ۴۷ قانون آیین دادرسی مدنی را جهت مصونیت از مسئولیت انتظامی دریافت کنید.",
   "ctaPrimaryBtnText": "سفارش تنظیم لایحه ماده ۴۴",
