@@ -22,7 +22,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   const staticArticle = ALL_KNOWLEDGE_ARTICLES.find((a) => a.slug === slug);
-  const isStaticNewer = isStaticArticleNewer(staticArticle?.dateModified, article.updatedAt);
+  // These two guides have approved GSC-led SEO metadata in the repository.
+  // Keep their title and description aligned with the reviewed static metadata,
+  // even when the database article content has a newer updatedAt timestamp.
+  const forceStaticSeoMetadata =
+    slug === 'how-to-search-and-verify-lawyer-guide' ||
+    slug === 'free-lawyer-and-legal-aid-guide';
+  const isStaticNewer =
+    forceStaticSeoMetadata || isStaticArticleNewer(staticArticle?.dateModified, article.updatedAt);
 
   const staticMeta = KNOWLEDGE_METADATA_MAP[slug as keyof typeof KNOWLEDGE_METADATA_MAP];
   const staticTitle =
