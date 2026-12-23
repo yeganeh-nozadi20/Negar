@@ -40,7 +40,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
               : 0.9,
   }));
 
-  // Lawyer Referral City Landing Pages (31 Provincial Capitals)
+  // Lawyer Referral City Landing Pages (all configured city routes)
   const lawyerCityRoutes = ALL_LAWYER_CITIES.map((city) => ({
     url: `${baseUrl}/lawyer-referral/${city.slug}`,
     changeFrequency: 'weekly' as const,

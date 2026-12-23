@@ -91,6 +91,9 @@ export function LawyerPillarTemplate() {
   ];
 
   const baseUrl = 'https://www.negaresh-yar.ir';
+  const siteUrl = `${baseUrl}/`;
+  const organizationId = `${siteUrl}#organization`;
+  const websiteId = `${siteUrl}#website`;
   const pageUrl = `${baseUrl}/lawyer-referral`;
 
   const jsonLdGraph = {
@@ -98,9 +101,9 @@ export function LawyerPillarTemplate() {
     '@graph': [
       {
         '@type': 'Organization',
-        '@id': `${baseUrl}#organization`,
+        '@id': organizationId,
         name: 'نگارش یار',
-        url: baseUrl,
+        url: siteUrl,
         telephone: '+989915147789',
         address: {
           '@type': 'PostalAddress',
@@ -116,31 +119,24 @@ export function LawyerPillarTemplate() {
       },
       {
         '@type': 'WebSite',
-        '@id': `${baseUrl}#website`,
+        '@id': websiteId,
         name: 'نگارش یار',
-        url: baseUrl,
-        publisher: {
-          '@id': `${baseUrl}#organization`,
-        },
+        url: siteUrl,
+        publisher: { '@id': organizationId },
         inLanguage: 'fa-IR',
       },
       {
         '@type': 'WebPage',
         '@id': `${pageUrl}#webpage`,
         url: pageUrl,
-        name: 'معرفی وکیل منصف و انتخاب وکیل مناسب پرونده | هزینه و دستمزد منصفانه - نگارش یار',
+        name: 'معرفی وکیل منصف | انتخاب وکیل متناسب با پرونده',
         description:
-          'راهنمای جامع انتخاب وکیل مناسب پرونده و معرفی وکیل منصف در تهران، مشهد، کرج، اصفهان و سراسر کشور با حق الوکاله عادلانه متناسب با توان مالی موکل.',
+          'برای انتخاب وکیل متناسب با پرونده، اعتبار پروانه، تجربه مرتبط و شفافیت حق الوکاله را بررسی کنید. برای بررسی امکان معرفی، شهر و موضوع پرونده را اعلام کنید.',
         inLanguage: 'fa-IR',
-        isPartOf: {
-          '@id': `${baseUrl}#website`,
-        },
-        breadcrumb: {
-          '@id': `${pageUrl}#breadcrumb`,
-        },
-        mainEntity: {
-          '@id': `${pageUrl}#service`,
-        },
+        isPartOf: { '@id': websiteId },
+        about: { '@id': organizationId },
+        breadcrumb: { '@id': `${pageUrl}#breadcrumb` },
+        mainEntity: { '@id': `${pageUrl}#service` },
       },
       {
         '@type': 'BreadcrumbList',
@@ -150,7 +146,7 @@ export function LawyerPillarTemplate() {
             '@type': 'ListItem',
             position: 1,
             name: 'صفحه اصلی',
-            item: baseUrl,
+            item: siteUrl,
           },
           {
             '@type': 'ListItem',
@@ -161,27 +157,19 @@ export function LawyerPillarTemplate() {
         ],
       },
       {
-        '@type': 'LegalService',
+        '@type': 'Service',
         '@id': `${pageUrl}#service`,
-        name: 'خدمات تنظیم اوراق قضایی و راهنمای معرفی وکیل دادگستری',
+        name: 'بررسی امکان معرفی وکیل متناسب با پرونده',
         description:
-          'سامانه تخصصی تنظیم لوایح دفاعیه و دادخواست توسط نگارش یار و راهنمای پیوند موکلان با وکلای پایه یک دادگستری متعهد و منصف جهت اعلام وکالت مستقیم در پرونده های قضایی.',
-        provider: {
-          '@id': `${baseUrl}#organization`,
-        },
-        areaServed: {
-          '@type': 'Country',
-          name: 'Iran',
-        },
-        serviceType: 'تنظیم لایحه، دادخواست و ارجاع به وکیل دادگستری',
+          'پس از دریافت شهر، موضوع پرونده و مرحله رسیدگی، امکان معرفی با توجه به نیاز اعلام شده و ظرفیت همکاری بررسی می شود. ثبت درخواست، تضمین معرفی، دسترسی به وکیل یا انعقاد قرارداد وکالت نیست.',
+        provider: { '@id': organizationId },
+        serviceType: 'بررسی امکان معرفی وکیل دادگستری',
         url: pageUrl,
       },
       {
         '@type': 'FAQPage',
         '@id': `${pageUrl}#faq`,
-        isPartOf: {
-          '@id': `${pageUrl}#webpage`,
-        },
+        isPartOf: { '@id': `${pageUrl}#webpage` },
         mainEntity: pillarFaqs.map((faq) => ({
           '@type': 'Question',
           name: faq.question,
@@ -193,7 +181,6 @@ export function LawyerPillarTemplate() {
       },
     ],
   };
-
   const legalCategories = [
     {
       title: 'دعاوی ملکی و ثبتی',

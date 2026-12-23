@@ -37,12 +37,40 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
   };
 
   const baseUrl = 'https://www.negaresh-yar.ir';
+  const siteUrl = `${baseUrl}/`;
+  const organizationId = `${siteUrl}#organization`;
+  const websiteId = `${siteUrl}#website`;
   const pageUrl = `${baseUrl}/lawyer-referral/${cityData.slug}`;
 
-  // Structured Data Schema Graph (WebPage, BreadcrumbList, FAQPage)
   const jsonLdGraph = {
     '@context': 'https://schema.org',
     '@graph': [
+      {
+        '@type': 'Organization',
+        '@id': organizationId,
+        name: 'نگارش یار',
+        url: siteUrl,
+        telephone: '+989915147789',
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'مشهد',
+          addressRegion: 'خراسان رضوی',
+          addressCountry: 'IR',
+        },
+        geo: {
+          '@type': 'GeoCoordinates',
+          latitude: '36.2972',
+          longitude: '59.6067',
+        },
+      },
+      {
+        '@type': 'WebSite',
+        '@id': websiteId,
+        name: 'نگارش یار',
+        url: siteUrl,
+        publisher: { '@id': organizationId },
+        inLanguage: 'fa-IR',
+      },
       {
         '@type': 'WebPage',
         '@id': `${pageUrl}#webpage`,
@@ -58,15 +86,8 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
           },
         },
         inLanguage: 'fa-IR',
-        isPartOf: {
-          '@type': 'WebSite',
-          '@id': `${baseUrl}#website`,
-          name: 'نگارش یار',
-          url: baseUrl,
-        },
-        breadcrumb: {
-          '@id': `${pageUrl}#breadcrumb`,
-        },
+        isPartOf: { '@id': websiteId },
+        breadcrumb: { '@id': `${pageUrl}#breadcrumb` },
       },
       {
         '@type': 'BreadcrumbList',
@@ -76,7 +97,7 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
             '@type': 'ListItem',
             position: 1,
             name: 'صفحه اصلی',
-            item: baseUrl,
+            item: siteUrl,
           },
           {
             '@type': 'ListItem',
@@ -95,6 +116,7 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
       {
         '@type': 'FAQPage',
         '@id': `${pageUrl}#faq`,
+        isPartOf: { '@id': `${pageUrl}#webpage` },
         mainEntity: cityData.faqs.map((faq) => ({
           '@type': 'Question',
           name: faq.q,
@@ -104,43 +126,8 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
           },
         })),
       },
-      ...(cityData.slug === 'tehran'
-        ? [
-            {
-              '@type': 'LegalService',
-              '@id': `${pageUrl}#legalservice`,
-              name: 'ارجاع به وکیل در تهران - نگارش یار',
-              description: 'خدمات آنلاین نگارش اوراق قضایی و راهنمای تسهیل ارتباط با وکلای دادگستری در تهران',
-              url: pageUrl,
-              telephone: '+989915147789',
-              address: {
-                '@type': 'PostalAddress',
-                addressLocality: 'مشهد',
-                addressRegion: 'خراسان رضوی',
-                addressCountry: 'IR',
-              },
-              geo: {
-                '@type': 'GeoCoordinates',
-                latitude: '36.2972',
-                longitude: '59.6067',
-              },
-              areaServed: {
-                '@type': 'AdministrativeArea',
-                name: 'تهران',
-              },
-              serviceType: [
-                'ارجاع به وکیل در تهران',
-                'وکیل ملکی در تهران',
-                'وکیل خانواده و طلاق در تهران',
-                'وکیل قرارداد و شرکت ها در تهران',
-                'معرفی وکیل منصف در تهران',
-              ],
-            },
-          ]
-        : []),
     ],
   };
-
   return (
     <div className="min-h-screen bg-[#070B15] text-slate-100 selection:bg-[#E5C158]/30 selection:text-white pb-20 md:pb-0" dir="rtl">
       {/* Unified Schema Graph */}
