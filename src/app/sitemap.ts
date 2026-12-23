@@ -19,6 +19,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/samples/bail',
     '/samples/contracts',
     '/samples/administrative-letters',
+    '/samples/auctions',
     '/knowledge',
     '/request',
     '/contact',

@@ -32,7 +32,7 @@ export function JudiciaryAuctionGuideSection() {
             راهنمای تخصصی مزایده های اجرای احکام، سامانه ستاد، انتقال سند و ابطال حراج
           </h2>
           <p className="text-slate-400 text-sm sm:text-base max-w-3xl mx-auto leading-relaxed">
-            بررسی مواد ۱۱۴ تا ۱۴۷ قانون اجرای احکام مدنی، ضوابط ودیعه ۱۰ درصدی، مهلت تسویه ثمن، مواد ۱۳۶ و ۱۴۲، دستور انتقال سند رسمی و رأی وحدت رویه شماره ۸۴۵ دیوان عالی کشور.
+            بررسی مواد ۱۱۴ تا ۱۴۷ قانون اجرای احکام مدنی، قلمرو خاص ماده ۱۲۹، مهلت تسویه ثمن، مواد ۱۳۶ و ۱۴۲، دستور انتقال سند رسمی و رأی وحدت رویه شماره ۸۴۵ دیوان عالی کشور.
           </p>
         </div>
 
@@ -52,7 +52,7 @@ export function JudiciaryAuctionGuideSection() {
               در نظام دادرسی حقوقی و کیفری ایران، هنگامی که حکم قطعی مبنی بر محکومیت مالی یا دستور فروش صادر می شود (نظیر مطالبه مهریه، دیه، چک، تقسیم ترکه موروثی یا مطالبات تجاری) و بدهکار از پرداخت داوطلبانه محکوم به امتناع می کند، دایره اجرای احکام دادگستری به تقاضای محکوم له اقدام به توقیف اموال منقول یا غیرمنقول وی می نماید.
             </p>
             <p>
-              بر اساس <strong>ماده ۱۱۴ قانون اجرای احکام مدنی</strong>، فروش اموال توقیف شده صرفا از طریق مزایده عمومی و رقابتی امکان پذیر است. طبق تکالیف قانونی و ماده ۱۰۸ قانون برنامه هفتم، تمامی مزایدات اجرای احکام دادگستری سراسر کشور به صورت الکترونیکی از طریق بخش حراج سامانه تدارکات الکترونیکی دولت (ستاد ایران به نشانی setadiran.ir) برگزار می شود.
+              بر اساس <strong>ماده ۱۱۴ قانون اجرای احکام مدنی</strong>، فروش اموال توقیف شده صرفا از طریق مزایده عمومی و رقابتی امکان پذیر است. بند «الف» ماده ۱۰۸ برنامه هفتم، مزایده های الکترونیکی را در قلمرو مشخص شده در همان حکم پوشش می دهد؛ از جمله موارد مقرر درباره اموال غیر فاسدشدنی در مراجع اجرای احکام و ثبت، تصفیه امور ورشکستگی و اموال موضوع ماده ۳۰ قانون مبارزه با مواد مخدر. این حکم را نباید به همه مزایده های دولتی و اموال تملیکی تعمیم داد؛ سامانه هر آگهی باید از مرجع برگزارکننده احراز شود.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
               <div className="p-4 rounded-2xl bg-[#070B15] border border-slate-800 space-y-2">
@@ -111,7 +111,7 @@ export function JudiciaryAuctionGuideSection() {
               <div className="p-4 rounded-2xl bg-[#070B15] border border-slate-800 space-y-2">
                 <span className="text-xs font-bold text-[#E5C158] block">ماده ۱۴۲ و ۱۴۳ ق.ا.ا.م (شکایت و دستور انتقال)</span>
                 <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                  شکایت از تنظیم صورت ملک، ارزیابی، تخلف از مقررات مزایده و سایر اقدامات دادورز ظرف یک هفته از تاریخ وقوع به دادگاهی که دادورز در آنجا ماموریت دارد داده می شود و قبل از رسیدگی و اتخاذ تصمیم دادگاه، سند انتقال داده نمی شود. دادگاه پیش از صدور دستور انتقال، صحت کل فرآیند را بررسی می نماید.
+                  شکایت از تنظیم صورت ملک، ارزیابی، تخلف از مقررات مزایده و سایر اقدامات دادورز باید ظرف یک هفته از تاریخ وقوع اقدام مورد اعتراض به دادگاه مربوط تسلیم شود. پیش از اظهارنظر دادگاه درباره شکایت، سند انتقال صادر نمی شود. پس از احراز صحت جریان مزایده، دستور انتقال طبق ماده ۱۴۳ صادر می شود و در صورت امتناع مالک از امضا، نماینده دادگاه مطابق ماده ۱۴۵ سند را امضا می کند.
                 </p>
               </div>
             </div>
@@ -215,10 +215,10 @@ export function JudiciaryAuctionGuideSection() {
             <div className="p-4 rounded-2xl bg-[#070B15] border border-slate-800 space-y-2">
               <h4 className="font-bold text-[#E5C158] flex items-center gap-2">
                 <FileText className="w-4 h-4" />
-                <span>۲. فیش یا واریز آنلاین ۱۰ درصد تضمین ورودی</span>
+                <span>۲. تودیع تضمین طبق شرایط آگهی</span>
               </h4>
               <p className="text-slate-400 leading-relaxed">
-                واریز سیستمی ۱۰ درصد قیمت پایه کارشناسی ملک یا خودرو قبل از سررسید زمان پایانی پیشنهاد قیمت در سامانه ستاد.
+                تودیع مبلغ و نوع تضمین اعلام شده در آگهی و سامانه؛ درصد ثابت عمومی برای همه مزایده ها قابل فرض نیست.
               </p>
             </div>
 
@@ -261,7 +261,7 @@ export function JudiciaryAuctionGuideSection() {
                 ۱
               </span>
               <div className="space-y-1">
-                <h4 className="text-base font-bold text-white">انتخاب آگهی و بازدید فیزیکی در مهلت ۵ روزه</h4>
+                <h4 className="text-base font-bold text-white">انتخاب آگهی و بررسی امکان بازدید در پنج روز پیش از فروش</h4>
                 <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
                   جستجوی آگهی در سامانه ستاد ایران و انجام بازدید حضوری از مال توقیفی با هماهنگی دادورز اجرای احکام مستند به ماده ۱۲۶ قانون اجرای احکام مدنی.
                 </p>
@@ -273,7 +273,7 @@ export function JudiciaryAuctionGuideSection() {
                 ۲
               </span>
               <div className="space-y-1">
-                <h4 className="text-base font-bold text-white">واریز ودیعه ۱۰ درصدی و ثبت پیشنهاد قیمت</h4>
+                <h4 className="text-base font-bold text-white">تودیع تضمین طبق آگهی و ثبت پیشنهاد قیمت</h4>
                 <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
                   واریز سیستمی ودیعه از طریق درگاه بانکی سامانه و درج رقم پیشنهادی با امضای الکترونیک قبل از زمان اتمام حراج.
                 </p>
@@ -297,7 +297,7 @@ export function JudiciaryAuctionGuideSection() {
                 ۴
               </span>
               <div className="space-y-1">
-                <h4 className="text-base font-bold text-white">واریز باقیمانده ثمن معامله در مهلت مقرر (حداکثر ۱ ماه)</h4>
+                <h4 className="text-base font-bold text-white">انجام پرداخت طبق مهلت و شرایط آگهی</h4>
                 <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
                   برنده اول موظف است ۹۰ درصد مابقی را طبق مهلت مقرر در آگهی به حساب اجرای احکام واریز کرده و فیش نهایی را تحویل دهد.
                 </p>
@@ -349,14 +349,14 @@ export function JudiciaryAuctionGuideSection() {
                   <td className="p-3 font-bold text-amber-400">مزایده نوبت اول اجرای احکام</td>
                   <td className="p-3">شعبه اجرای احکام مدنی دادگستری</td>
                   <td className="p-3">سامانه ستاد ایران (setadiran.ir)</td>
-                  <td className="p-3 text-emerald-400 font-bold">۱۰ درصد قیمت پایه</td>
-                  <td className="p-3 text-emerald-400 font-bold">توسط نماینده دادگاه (ماده ۱۴۳)</td>
+                  <td className="p-3 text-slate-300">طبق آگهی و مقررات</td>
+                  <td className="p-3 text-emerald-400 font-bold">توسط نماینده دادگاه (ماده ۱۴۵)</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-bold text-sky-400">مزایده نوبت دوم اجرای احکام</td>
                   <td className="p-3">شعبه اجرای احکام (در صورت نبود خریدار در نوبت اول)</td>
                   <td className="p-3">سامانه ستاد ایران</td>
-                  <td className="p-3 text-emerald-400 font-bold">۱۰ درصد قیمت پایه</td>
+                  <td className="p-3 text-slate-300">طبق آگهی و مقررات</td>
                   <td className="p-3 text-emerald-400 font-bold">فروش به بالاترین قیمت پیشنهادی</td>
                 </tr>
                 <tr>
@@ -459,13 +459,13 @@ export function JudiciaryAuctionGuideSection() {
             <div className="p-4 rounded-xl bg-[#070B15] border border-slate-800 space-y-1">
               <h4 className="font-bold text-[#E5C158]">۲. تنظیم لایحه و پشتیبانی نگارش یار</h4>
               <p className="text-slate-400">
-                نگارش فوری لوایح اعتراض به مزایده، لایحه ابطال حراج، تقاضای استرداد ۱۰ درصد و ثبت درخواست انتقال سند رسمی ظرف چند ساعت با هزینه منصفانه.
+                تنظیم لایحه اعتراض یا درخواست ابطال مزایده، پیگیری استرداد تضمین و آماده سازی درخواست انتقال سند متناسب با مدارک و وضعیت پرونده.
               </p>
             </div>
             <div className="p-4 rounded-xl bg-[#070B15] border border-slate-800 space-y-1">
               <h4 className="font-bold text-sky-400">۳. معرفی وکیل منصف</h4>
               <p className="text-slate-400">
-                برای دعاوی پیچیده ابطال سند انتقال، اعتراض ثالث اجرایی و دادخواست های بدوی ماده ۱۴۳ که نیاز به حضور وکیل در دادگاه دارند، از بخش <Link href="/lawyer-referral" className="text-[#E5C158] underline font-bold">معرفی وکیل منصف</Link> اقدام نمایید.
+                برای دعاوی پیچیده ابطال سند انتقال، اعتراض ثالث اجرایی و دعاوی مستقل ابطال مزایده و سند انتقال اجرایی که نیاز به حضور وکیل در دادگاه دارند، از بخش <Link href="/lawyer-referral" className="text-[#E5C158] underline font-bold">معرفی وکیل منصف</Link> اقدام نمایید.
               </p>
             </div>
           </div>
