@@ -58,7 +58,7 @@ export function InsolvencyCourtFeeGuideSection() {
                   <tr>
                     <td className="p-4 font-medium text-slate-900">نتیجه پذیرش</td>
                     <td className="p-4 text-slate-600 bg-brand-50/30">معافیت موقت از پرداخت هزینه و شروع رسیدگی</td>
-                    <td className="p-4 text-slate-600">تقسیط بدهی و جلوگیری از جلب بدهکار</td>
+                    <td className="p-4 text-slate-600">درخواست مهلت یا تقسیط محکوم به؛ آثار ماده ۳ فقط با رعایت شروط قانونی</td>
                   </tr>
                 </tbody>
               </table>
