@@ -111,6 +111,7 @@ export function trackLawyerConversion({
         utm_medium: utm.utm_medium || 'website',
         utm_campaign: effectiveCampaign,
         utm_content: utm.utm_content || '',
+        ...extra,
       });
     }
   } catch {

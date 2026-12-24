@@ -5,6 +5,7 @@ import { motion } from 'motion/react';
 import Image from 'next/image';
 import { Container } from '@/components/ui/container';
 import { MessengerConfig, DEFAULT_MESSENGERS } from '@/lib/messengers-types';
+import { trackLawyerConversion } from '@/lib/analytics';
 import {
   Lock,
   Zap,
@@ -14,7 +15,7 @@ import {
 } from 'lucide-react';
 
 type RequestPageClientProps = {
-  selectedService?: { title: string; description: string };
+  selectedService?: { slug: string; title: string; description: string };
 };
 
 export function RequestPageClient({ selectedService }: RequestPageClientProps) {
@@ -59,6 +60,14 @@ export function RequestPageClient({ selectedService }: RequestPageClientProps) {
   const handleMessengerClick = (messenger: MessengerConfig) => {
     setActiveRipple(messenger.id);
     setTimeout(() => setActiveRipple(null), 600);
+
+    trackLawyerConversion({
+      messenger_name: messenger.id,
+      source: 'service_request',
+      page_url: window.location.href,
+      service_slug: selectedService?.slug ?? 'general_request',
+      service_title: selectedService?.title ?? 'درخواست عمومی',
+    });
 
     // Immediate navigation to messenger URL in new tab without confirmation dialog
     if (messenger.url && messenger.url !== '#') {
@@ -267,6 +276,13 @@ export function RequestPageClient({ selectedService }: RequestPageClientProps) {
             <a
               id="request-direct-call-btn"
               href="tel:09915147789"
+              onClick={() => trackLawyerConversion({
+                messenger_name: 'phone',
+                source: 'service_request',
+                          page_url: window.location.href,
+                service_slug: selectedService?.slug ?? 'general_request',
+                service_title: selectedService?.title ?? 'درخواست عمومی',
+              })}
               className="inline-flex items-center justify-center gap-2.5 px-6 py-3 rounded-xl bg-slate-900/90 hover:bg-slate-850 border border-slate-700 hover:border-[#E5C158]/50 text-slate-200 hover:text-white transition-all shadow-md group active:scale-95"
             >
               <Phone className="w-4 h-4 text-emerald-400 group-hover:scale-110 transition-transform" />

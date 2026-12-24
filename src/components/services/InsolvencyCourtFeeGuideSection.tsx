@@ -16,15 +16,15 @@ export function InsolvencyCourtFeeGuideSection() {
             </h2>
             <div className="prose prose-slate max-w-none prose-p:leading-relaxed prose-headings:text-slate-900">
               <p>
-                <strong>اعسار از هزینه دادرسی</strong> وضعیت حقوقی شخصی است که برای دفاع از حقوق خود نیاز به طرح دعوا (یا تجدیدنظرخواهی) در دادگاه دارد، اما به دلیل عدم تمکن مالی کافی یا دسترسی نداشتن به اموال خود، توانایی پرداخت <strong>هزینه تمبر دادرسی (۳.۵٪ تا ۴.۵٪ ارزش خواسته)</strong> را ندارد. با تقدیم دادخواست اعسار، قانون‌گذار این حق را به شخص می‌دهد که بدون پرداخت هزینه اولیه، پرونده خود را به جریان بیندازد.
+                <strong>اعسار از هزینه دادرسی</strong> وضعیت حقوقی شخصی است که برای دفاع از حقوق خود نیاز به طرح دعوا (یا تجدیدنظرخواهی) در دادگاه دارد، اما به دلیل عدم تمکن مالی کافی یا دسترسی نداشتن به اموال خود، توانایی پرداخت <strong>هزینه دادرسی</strong> را ندارد. طبق جدول تعرفه سال ۱۴۰۵ در دعاوی مالی بدوی، تا ۲۰۰ میلیون ریال نرخ ۲.۵ درصد و برای مازاد آن ۳.۵ درصد است؛ نرخ تجدیدنظر ۴.۵ درصد و فرجام خواهی ۵.۵ درصد است. دعاوی غیرمالی و موارد خاص تعرفه جداگانه دارند. معافیت پس از اثبات اعسار موقت است و به تصمیم مرجع قضایی وابسته است.
               </p>
               <div className="bg-brand-50 border border-brand-100 rounded-2xl p-6 my-8">
                 <h3 className="text-lg font-bold text-brand-900 flex items-center gap-2 mt-0 mb-4">
                   <Scale className="w-5 h-5 text-brand-600" />
-                  چه کسانی می‌توانند درخواست اعسار کنند؟
+                  چه کسانی میتوانند درخواست اعسار کنند؟
                 </h3>
                 <p className="text-brand-800 mb-0 text-sm leading-relaxed">
-                  تنها <strong>اشخاص حقیقی (افراد عادی)</strong> می‌توانند دادخواست اعسار دهند. اشخاص حقوقی (شرکت‌ها) و همچنین تجار برای معافیت از هزینه دادرسی باید دعوای <strong>ورشکستگی</strong> مطرح کنند و اعسار از آن‌ها پذیرفته نمی‌شود.
+                  تنها طبق ماده ۵۱۲ قانون آیین دادرسی مدنی، از <strong>تاجر</strong> دادخواست اعسار از هزینه دادرسی پذیرفته نمی شود و تاجر باید مطابق قانون تجارت اقدام کند؛ <strong>کسبه جزء</strong> از شمول این محدودیت مستثنا هستند. درباره اشخاص حقوقی باید وضعیت شخصیت و مقررات خاص آنها جداگانه بررسی شود و نمی توان صرفا با استناد به ماده ۵۱۲ حکم یکسانی برای همه شرکت ها صادر کرد.
                 </p>
               </div>
             </div>
@@ -33,7 +33,7 @@ export function InsolvencyCourtFeeGuideSection() {
           {/* Section 2: Comparison (vs insolvency from judgment) */}
           <section className="space-y-6">
             <h2 className="text-2xl font-bold text-slate-900">
-              تفاوت اعسار از هزینه دادرسی با اعسار از محکوم‌به
+              تفاوت اعسار از هزینه دادرسی با اعسار از محکومبه
             </h2>
             <div className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
               <table className="w-full text-right text-sm">
@@ -41,7 +41,7 @@ export function InsolvencyCourtFeeGuideSection() {
                   <tr>
                     <th className="p-4 font-bold text-slate-900 w-1/3">ویژگی</th>
                     <th className="p-4 font-bold text-brand-700 w-1/3">اعسار از هزینه دادرسی</th>
-                    <th className="p-4 font-bold text-slate-700 w-1/3">اعسار از محکوم‌به (پرداخت دین)</th>
+                    <th className="p-4 font-bold text-slate-700 w-1/3">اعسار از محکومبه (پرداخت دین)</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100 bg-white">
@@ -52,13 +52,13 @@ export function InsolvencyCourtFeeGuideSection() {
                   </tr>
                   <tr>
                     <td className="p-4 font-medium text-slate-900">موضوع معافیت</td>
-                    <td className="p-4 text-slate-600 bg-brand-50/30">هزینه‌های دولتی دادگستری (تمبر)</td>
-                    <td className="p-4 text-slate-600">پولی که باید به شخص طلبکار (محکوم‌له) پرداخت شود</td>
+                    <td className="p-4 text-slate-600 bg-brand-50/30">هزینههای دولتی دادگستری (تمبر)</td>
+                    <td className="p-4 text-slate-600">پولی که باید به شخص طلبکار (محکومله) پرداخت شود</td>
                   </tr>
                   <tr>
                     <td className="p-4 font-medium text-slate-900">نتیجه پذیرش</td>
                     <td className="p-4 text-slate-600 bg-brand-50/30">معافیت موقت از پرداخت هزینه و شروع رسیدگی</td>
-                    <td className="p-4 text-slate-600">تقسیط بدهی و جلوگیری از جلب بدهکار</td>
+                    <td className="p-4 text-slate-600">درخواست مهلت یا تقسیط محکوم به؛ آثار ماده ۳ فقط با رعایت شروط قانونی</td>
                   </tr>
                 </tbody>
               </table>
@@ -74,19 +74,19 @@ export function InsolvencyCourtFeeGuideSection() {
               {[
                 {
                   title: 'استشهادیه کتبی (شهود)',
-                  desc: 'مهم‌ترین مدرک اعسار، فرم استشهادیه است که باید به امضای ۲ نفر شاهد مرد (یا یک مرد و دو زن) برسد.',
+                  desc: 'اگر دلیل اثبات اعسار شهادت شهود باشد، طبق ماده ۵۰۶ شهادت کتبی حداقل دو نفر از اشخاص مطلع از وضعیت مالی و زندگی مدعی باید ضمیمه شود. این شرط در همه پرونده ها به صورت یکسان وجود ندارد.',
                   icon: <Users className="w-5 h-5 text-emerald-600" />,
                   bg: 'bg-emerald-50'
                 },
                 {
                   title: 'صورت جامع اموال',
-                  desc: 'لیست کامل دارایی‌ها، موجودی حساب‌های بانکی و نقل و انتقالات یک سال گذشته (فرم مخصوص قوه قضاییه).',
+                  desc: 'لیست کامل داراییها، موجودی حسابهای بانکی و نقل و انتقالات یک سال گذشته (فرم مخصوص قوه قضاییه).',
                   icon: <FileText className="w-5 h-5 text-emerald-600" />,
                   bg: 'bg-emerald-50'
                 },
                 {
                   title: 'مدارک هویتی و ثنا',
-                  desc: 'ثبت‌نام در سامانه ثنا و به همراه داشتن کارت ملی برای ثبت در دفاتر خدمات الکترونیک قضایی.',
+                  desc: 'ثبتنام در سامانه ثنا و به همراه داشتن کارت ملی برای ثبت در دفاتر خدمات الکترونیک قضایی.',
                   icon: <CheckCircle2 className="w-5 h-5 text-emerald-600" />,
                   bg: 'bg-emerald-50'
                 },
@@ -120,14 +120,14 @@ export function InsolvencyCourtFeeGuideSection() {
                   <div className="w-8 h-8 rounded-full bg-white flex items-center justify-center border border-slate-200 shrink-0 font-bold text-slate-700 shadow-sm">۱</div>
                   <div>
                     <h3 className="font-bold text-slate-900 text-lg mb-1">مرحله بدوی (ثبت اولیه)</h3>
-                    <p className="text-slate-600 text-sm leading-relaxed">باید در همان <strong>دادخواست اصلی</strong> تیک مربوط به اعسار زده شود و استشهادیه ضمیمه گردد تا دادگاه ابتدا به اعسار رسیدگی کرده و در صورت پذیرش، وارد ماهیت دعوا شود.</p>
+                    <p className="text-slate-600 text-sm leading-relaxed">ادعای اعسار می تواند طبق ماده ۵۰۵ ضمن <strong>درخواست نخستین</strong> مطرح شود. اگر دلیل اثبات اعسار شهادت شهود باشد، شهادت نامه کتبی حداقل دو نفر مطابق ماده ۵۰۶ ضمیمه می شود؛ در غیر این صورت نوع مدارک باید با وضعیت پرونده تطبیق داده شود.</p>
                   </div>
                 </li>
                 <li className="flex items-start gap-4">
                   <div className="w-8 h-8 rounded-full bg-white flex items-center justify-center border border-slate-200 shrink-0 font-bold text-slate-700 shadow-sm">۲</div>
                   <div>
-                    <h3 className="font-bold text-slate-900 text-lg mb-1">مرحله تجدیدنظر و فرجام‌خواهی</h3>
-                    <p className="text-slate-600 text-sm leading-relaxed">اگر برای تجدیدنظرخواهی (۴.۵٪ هزینه) پول ندارید، باید ظرف <strong>مهلت ۲۰ روزه</strong> دادخواست تجدیدنظر به همراه اعسار را ثبت کنید. <strong>توجه:</strong> اگر فقط اعسار بدهید، مهلت تجدیدنظرخواهی شما حفظ نمی‌شود.</p>
+                    <h3 className="font-bold text-slate-900 text-lg mb-1">مرحله تجدیدنظر و فرجامخواهی</h3>
+                    <p className="text-slate-600 text-sm leading-relaxed">اگر برای تجدیدنظرخواهی (۴.۵٪ هزینه) پول ندارید، باید ظرف <strong>مهلت ۲۰ روزه</strong> دادخواست تجدیدنظر به همراه اعسار را ثبت کنید. <strong>توجه:</strong> اگر فقط اعسار بدهید، مهلت تجدیدنظرخواهی شما حفظ نمیشود.</p>
                   </div>
                 </li>
               </ul>
@@ -146,7 +146,7 @@ export function InsolvencyCourtFeeGuideSection() {
                   'نقص در استشهادیه (عدم ذکر دقیق شغل، درآمد و میزان بدهی در فرم)',
                   'حاضر نکردن شهود در جلسه رسیدگی دادگاه (شهود باید شخصاً حاضر شوند)',
                   'کشف اموال، خودرو یا حساب بانکی دارای موجودی از فرد مدعی اعسار',
-                  'طرح دعوای اعسار توسط تاجر یا اشخاص حقوقی (شرکت‌ها)',
+                  'استناد کلی به ماده ۵۱۲ بدون بررسی وضعیت تاجر، کسبه جزء و نوع شخصیت حقوقی',
                   'عدم تکمیل دقیق و کامل فرم «صورت جامع اموال»'
                 ].map((item, idx) => (
                   <li key={idx} className="flex items-start gap-3">
@@ -172,7 +172,7 @@ export function InsolvencyCourtFeeGuideSection() {
                 </div>
                 <h4 className="text-lg font-bold text-slate-900 mb-3">مطالعه راهنمای رایگان</h4>
                 <p className="text-sm text-slate-600 leading-relaxed mb-6 flex-grow">
-                  برای درک عمیق‌تر مفاهیم و مراحل، مقالات آموزشی ما را به صورت رایگان مطالعه کنید.
+                  برای درک عمیقتر مفاهیم و مراحل، مقالات آموزشی ما را به صورت رایگان مطالعه کنید.
                 </p>
                 <Link href="/knowledge/what-is-insolvency" className="inline-flex items-center text-sm font-bold text-slate-900 hover:text-brand-600 transition-colors">
                   اعسار چیست؟ <ArrowLeft className="w-4 h-4 mr-1" />
@@ -203,7 +203,7 @@ export function InsolvencyCourtFeeGuideSection() {
                 </div>
                 <h4 className="text-lg font-bold text-white mb-3">معرفی وکیل منصف</h4>
                 <p className="text-sm text-slate-400 leading-relaxed mb-6 flex-grow">
-                  اگر پرونده پیچیده‌ای دارید (مانند فرجام‌خواهی)، از وکلای پایه یک ارزیابی شده توسط نگارش یار مشاوره بگیرید.
+                  اگر پرونده پیچیدهای دارید (مانند فرجامخواهی)، از وکلای پایه یک ارزیابی شده توسط نگارش یار مشاوره بگیرید.
                 </p>
                 <Link href="/lawyer-referral" className="inline-flex items-center justify-center w-full px-4 py-2.5 rounded-xl bg-slate-800 text-white text-sm font-bold hover:bg-slate-700 transition-colors border border-slate-700 hover:border-slate-600">
                   معرفی وکیل متخصص
