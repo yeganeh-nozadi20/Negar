@@ -64,7 +64,6 @@ export function RequestPageClient({ selectedService }: RequestPageClientProps) {
     trackLawyerConversion({
       messenger_name: messenger.id,
       source: 'service_request',
-      campaign: selectedService?.slug ?? 'general_request',
       page_url: window.location.href,
       service_slug: selectedService?.slug ?? 'general_request',
       service_title: selectedService?.title ?? 'درخواست عمومی',
@@ -280,8 +279,7 @@ export function RequestPageClient({ selectedService }: RequestPageClientProps) {
               onClick={() => trackLawyerConversion({
                 messenger_name: 'phone',
                 source: 'service_request',
-                campaign: selectedService?.slug ?? 'general_request',
-                page_url: window.location.href,
+                          page_url: window.location.href,
                 service_slug: selectedService?.slug ?? 'general_request',
                 service_title: selectedService?.title ?? 'درخواست عمومی',
               })}
