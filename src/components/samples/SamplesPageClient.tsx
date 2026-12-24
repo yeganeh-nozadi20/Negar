@@ -251,6 +251,32 @@ export function SamplesPageClient() {
             </div>
           </Link>
 
+          {/* Insolvency and installments samples hub */}
+          <Link
+            href="/samples/insolvency-and-installments"
+            className="p-6 rounded-3xl bg-gradient-to-br from-[#0C1425] via-slate-900 to-slate-950 border border-violet-500/30 hover:border-violet-400 transition-all duration-300 group shadow-xl hover:shadow-violet-500/10 flex flex-col justify-between"
+          >
+            <div className="space-y-3">
+              <div className="flex items-center justify-between">
+                <span className="px-3 py-1 rounded-full bg-violet-500/10 text-violet-300 border border-violet-500/20 text-xs font-bold flex items-center gap-1.5">
+                  <Scale className="w-3.5 h-3.5" />
+                  <span>هاب اعسار و تقسیط</span>
+                </span>
+                <span className="text-xs text-slate-400 font-medium">۵ مسیر نمونه</span>
+              </div>
+              <h3 className="text-lg sm:text-xl font-black text-white group-hover:text-violet-300 transition-colors">
+                بانک نمونه های اعسار و تقسیط
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                انتخاب نمونه متناسب با اعسار از هزینه دادرسی، محکوم به مدنی یا درخواست تقسیط جزای نقدی؛ با تفکیک مسیرهای قانونی.
+              </p>
+            </div>
+            <div className="pt-4 mt-4 border-t border-slate-800/80 flex items-center justify-between text-xs font-bold text-violet-300">
+              <span>انتخاب مسیر مناسب</span>
+              <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
+            </div>
+          </Link>
+
           {/* Auctions and impounded assets hub */}
           <Link href="/samples/auctions" className="p-6 rounded-3xl bg-gradient-to-br from-[#0C1425] via-slate-900 to-slate-950 border border-emerald-500/30 hover:border-emerald-400 transition-all duration-300 group shadow-xl hover:shadow-emerald-500/10 flex flex-col justify-between">
             <div className="space-y-3"><div className="flex items-center justify-between"><span className="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-300 border border-emerald-500/20 text-xs font-bold flex items-center gap-1.5"><Scale className="w-3.5 h-3.5"/><span>هاب تخصصی مزایده</span></span><span className="text-xs text-slate-400 font-medium">قضایی و دولتی</span></div><h3 className="text-lg sm:text-xl font-black text-white group-hover:text-emerald-300 transition-colors">راهنمای مزایده و اموال تملیکی</h3><p className="text-xs sm:text-sm text-slate-300 leading-relaxed">دسترسی یکپارچه به راهنماهای آموزشی، نمونه درخواست ها و خدمات مزایده قضایی، دولتی و اموال تملیکی.</p></div>

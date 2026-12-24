@@ -102,6 +102,12 @@ export const sampleLitigationCostInsolvencyPetitionData: SampleLandingData = {
   relatedArticles: [
     { title: 'اعسار چیست؟ تفاوت اعسار از هزینه دادرسی و محکوم به', href: '/knowledge/what-is-insolvency', badge: 'راهنمای مرجع', desc: 'تفاوت مسیرهای اعسار و مدارک مرتبط با هر کدام.' },
     { title: 'دادخواست چیست و چگونه تنظیم می شود؟', href: '/knowledge/what-is-petition', badge: 'مقاله آموزشی', desc: 'آشنایی با اجزای دادخواست و روند ثبت آن.' },
+    {
+      title: 'بانک نمونه های اعسار و تقسیط',
+      href: '/samples/insolvency-and-installments',
+      desc: 'انتخاب مسیر میان اعسار از هزینه دادرسی، محکوم به مدنی و تقسیط جزای نقدی.',
+      badge: 'هاب اعسار و تقسیط',
+    },
   ],
   ctaTitle: 'توان مالی پرداخت هزینه سنگین تمبر دادرسی بدوی را ندارید؟',
   ctaDescription: 'برای تنظیم متن اختصاصی متناسب با اخطار رفع نقص، مهلت ابلاغ و وضعیت مالی خود درخواست بدهید. شهادت نامه ماده ۵۰۶ فقط در صورت استناد به شهادت شهود تهیه می شود.',
