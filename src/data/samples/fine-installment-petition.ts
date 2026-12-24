@@ -122,7 +122,7 @@ export const sampleFineInstallmentPetitionData: SampleLandingData = {
     { title: 'نمونه درخواست مهلت برای اجرای حکم', href: '/samples/judgment-enforcement-grace-period', desc: 'نمونه مستقل درخواست مهلت در مرحله اجرای احکام مدنی؛ آثار آن با تقسیط جزای نقدی متفاوت است.', badge: 'مهلت اجرا' },
   ],
   relatedArticles: [
-    { title: 'راهنمای تقاضای تقسیط جزای نقدی و تشریفات اجرای حکم', href: '/knowledge/what-is-insolvency', desc: 'تفاوت تقاضای کیفری ماده ۵۲۹ با دعوای اعسار مدنی و مسیر رسیدگی هر کدام.', badge: 'راهنمای حقوقی' },
+    { title: 'راهنمای عمومی اعسار مدنی و تفاوت آن با تقسیط جزای نقدی', href: '/knowledge/what-is-insolvency', desc: 'این راهنما به تفکیک اعسار از هزینه دادرسی و محکوم به مدنی می پردازد؛ تقاضای تقسیط جزای نقدی بر اساس ماده ۵۲۹ مسیر کیفری جداگانه دارد.', badge: 'تفاوت مسیرهای قانونی' },
     { title: 'حکم قطعی دادگاه چیست و چگونه اجرا می شود؟', href: '/knowledge/what-is-final-court-judgment', desc: 'مراحل صدور اجراییه و اجرای حکم.', badge: 'اجرای حکم' },
     {
       title: 'بانک نمونه های اعسار و تقسیط',
