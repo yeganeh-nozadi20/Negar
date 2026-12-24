@@ -76,6 +76,7 @@ export const insolvencyPetitionData: ServiceLandingData = {
   relatedSamples: [
     { title: 'نمونه دادخواست اعسار از هزینه دادرسی', href: '/samples/court-fee-insolvency', desc: 'الگوی عمومی اعسار از هزینه دادرسی در مرحله بدوی.', badge: 'هزینه دادرسی' },
     { title: 'نمونه دادخواست اعسار از پرداخت محکوم به', href: '/samples/insolvency', desc: 'الگوی اعسار از محکومیت مالی مدنی و تقسیط آن.', badge: 'محکوم به' },
+    { title: 'بانک نمونه های اعسار و تقسیط', href: '/samples/insolvency-and-installments', desc: 'برای انتخاب فرم و نمونه متناسب با مرحله پرونده و تفکیک مسیرهای مدنی و کیفری، بانک نمونه ها را ببینید.', badge: 'بانک نمونه ها' },
   ],
   relatedArticles: [
     { title: 'اعسار چیست؟ تفاوت اعسار از هزینه دادرسی و محکوم به', href: '/knowledge/what-is-insolvency', desc: 'راهنمای تشخیص دو مسیر اصلی اعسار و مدارک آنها.', badge: 'راهنمای مرجع' },

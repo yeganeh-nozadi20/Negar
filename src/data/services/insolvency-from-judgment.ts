@@ -81,6 +81,7 @@ export const insolvencyFromJudgmentData: ServiceLandingData = {
   relatedSamples: [
     { title: 'نمونه دادخواست اعسار از پرداخت محکوم به', href: '/samples/insolvency', desc: 'الگوی اعسار از محکومیت مالی مدنی، صورت اموال و مدارک مرتبط.', badge: 'اعسار محکوم به' },
     { title: 'نمونه درخواست مهلت پرداخت محکوم به در اجرای احکام', href: '/samples/judgment-enforcement-grace-period', desc: 'الگوی مستقل درخواست مهلت در مرحله اجرای حکم؛ متفاوت از دعوای اعسار.', badge: 'مهلت اجرا' },
+    { title: 'بانک نمونه های اعسار و تقسیط', href: '/samples/insolvency-and-installments', desc: 'برای مشاهده نمونه اعسار از محکوم به و مقایسه آن با فرم های هزینه دادرسی و درخواست های تقسیط مستقل، بانک نمونه ها را ببینید.', badge: 'بانک نمونه ها' },
   ],
   relatedArticles: [
     { title: 'اعسار چیست؟ تفاوت اعسار از هزینه دادرسی و محکوم به', href: '/knowledge/what-is-insolvency', desc: 'راهنمای انواع اعسار و مدارک مورد نیاز.', badge: 'راهنمای مرجع' },

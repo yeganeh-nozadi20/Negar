@@ -83,6 +83,7 @@ export const insolvencyCourtFeeData: ServiceLandingData = {
     { title: 'نمونه دادخواست اعسار از هزینه دادرسی ضمن دادخواست اصلی', href: '/samples/court-fee-insolvency', desc: 'الگوی عمومی مرحله بدوی و شهادت نامه در فرض استفاده از شهادت شهود.', badge: 'نمونه دادخواست' },
     { title: 'فرم اعسار از هزینه دادرسی مرحله تجدیدنظر', href: '/samples/insolvency-appeal-court-fee-form', desc: 'فرم و الگوی جداگانه مرتبط با مرحله تجدیدنظر و فایل های قابل دریافت.', badge: 'فرم تجدیدنظر' },
     { title: 'نمونه دادخواست جداگانه اعسار پس از اخطار رفع نقص', href: '/samples/litigation-cost-insolvency-petition', desc: 'الگوی متمرکز بر طرح جداگانه ادعای اعسار در مرحله بدوی.', badge: 'دادخواست جداگانه' },
+    { title: 'بانک نمونه های اعسار و تقسیط', href: '/samples/insolvency-and-installments', desc: 'برای مقایسه فرم تجدیدنظر، نمونه بدوی و دادخواست جداگانه پس از اخطار رفع نقص، همه نمونه ها را یکجا ببینید.', badge: 'بانک نمونه ها' },
   ],
   relatedArticles: [
     { title: 'اعسار چیست؟ تفاوت اعسار هزینه دادرسی و محکوم به', href: '/knowledge/what-is-insolvency', desc: 'راهنمای انتخاب مسیر درست و شناخت تفاوت دو نوع اعسار.', badge: 'راهنمای اعسار' },
