@@ -19,8 +19,8 @@ export function LawyerMessengerCTA({
   variant = 'bottom',
 }: LawyerMessengerCTAProps) {
   const defaultMsg = cityName
-    ? `سلام. برای دریافت معرفی وکیل مناسب در ${cityName} نیاز به راهنمایی دارم. موضوع پرونده من: `
-    : 'سلام. برای دریافت راهنمایی و معرفی وکیل منصف نیاز به مشاوره دارم. موضوع پرونده من: ';
+    ? `سلام. برای بررسی امکان معرفی وکیل در ${cityName} راهنمایی می خواهم. موضوع و مرحله پرونده من: `
+    : 'سلام. برای بررسی امکان معرفی وکیل متناسب با پرونده راهنمایی می خواهم. شهر و موضوع پرونده من: ';
 
   const message = customMessage || defaultMsg;
   const messengers = generateMessengerLinks(message);
@@ -58,11 +58,11 @@ export function LawyerMessengerCTA({
             <div>
               <h3 className="text-base sm:text-lg font-black text-white leading-snug">
                 {cityName
-                  ? `بررسی شرایط پرونده و دریافت وکیل منصف در ${cityName}`
-                  : 'بررسی شرایط پرونده و دریافت راهنمایی انتخاب وکیل'}
+                  ? `بررسی امکان معرفی وکیل در ${cityName}`
+                  : 'بررسی امکان معرفی و دریافت راهنمای انتخاب وکیل'}
               </h3>
               <p className="text-xs sm:text-sm text-slate-300 mt-1 leading-relaxed">
-                برای بررسی شرایط پرونده و دریافت راهنمایی مناسب با نگارش یار در ارتباط باشید.
+                شهر، موضوع و مرحله پرونده بررسی می شود؛ ارائه درخواست، دسترسی قطعی به وکیل یا پذیرش وکالت را تضمین نمی کند.
               </p>
             </div>
           </div>

@@ -21,7 +21,6 @@ import {
   Users,
 } from 'lucide-react';
 import { LawyerCityData } from '@/data/lawyers/types';
-import { ALL_LAWYER_CITIES } from '@/data/lawyers/lawyer-referral-cities';
 import { LawyerMessengerCTA } from './LawyerMessengerCTA';
 import { LawyerStickyMobileCTA } from './LawyerStickyMobileCTA';
 import { TehranLawyerGuideSection } from './TehranLawyerGuideSection';
@@ -37,16 +36,41 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
     setOpenFaq(openFaq === index ? null : index);
   };
 
-  // Select other cities for cross-linking
-  const otherCities = ALL_LAWYER_CITIES.filter((c) => c.slug !== cityData.slug).slice(0, 8);
-
   const baseUrl = 'https://www.negaresh-yar.ir';
+  const siteUrl = `${baseUrl}/`;
+  const organizationId = `${siteUrl}#organization`;
+  const websiteId = `${siteUrl}#website`;
   const pageUrl = `${baseUrl}/lawyer-referral/${cityData.slug}`;
 
-  // Structured Data Schema Graph (WebPage, BreadcrumbList, FAQPage)
   const jsonLdGraph = {
     '@context': 'https://schema.org',
     '@graph': [
+      {
+        '@type': 'Organization',
+        '@id': organizationId,
+        name: 'نگارش یار',
+        url: siteUrl,
+        telephone: '+989915147789',
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'مشهد',
+          addressRegion: 'خراسان رضوی',
+          addressCountry: 'IR',
+        },
+        geo: {
+          '@type': 'GeoCoordinates',
+          latitude: '36.2972',
+          longitude: '59.6067',
+        },
+      },
+      {
+        '@type': 'WebSite',
+        '@id': websiteId,
+        name: 'نگارش یار',
+        url: siteUrl,
+        publisher: { '@id': organizationId },
+        inLanguage: 'fa-IR',
+      },
       {
         '@type': 'WebPage',
         '@id': `${pageUrl}#webpage`,
@@ -62,15 +86,8 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
           },
         },
         inLanguage: 'fa-IR',
-        isPartOf: {
-          '@type': 'WebSite',
-          '@id': `${baseUrl}#website`,
-          name: 'نگارش یار',
-          url: baseUrl,
-        },
-        breadcrumb: {
-          '@id': `${pageUrl}#breadcrumb`,
-        },
+        isPartOf: { '@id': websiteId },
+        breadcrumb: { '@id': `${pageUrl}#breadcrumb` },
       },
       {
         '@type': 'BreadcrumbList',
@@ -80,7 +97,7 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
             '@type': 'ListItem',
             position: 1,
             name: 'صفحه اصلی',
-            item: baseUrl,
+            item: siteUrl,
           },
           {
             '@type': 'ListItem',
@@ -99,6 +116,7 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
       {
         '@type': 'FAQPage',
         '@id': `${pageUrl}#faq`,
+        isPartOf: { '@id': `${pageUrl}#webpage` },
         mainEntity: cityData.faqs.map((faq) => ({
           '@type': 'Question',
           name: faq.q,
@@ -108,43 +126,8 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
           },
         })),
       },
-      ...(cityData.slug === 'tehran'
-        ? [
-            {
-              '@type': 'LegalService',
-              '@id': `${pageUrl}#legalservice`,
-              name: 'ارجاع به وکیل در تهران - نگارش یار',
-              description: 'خدمات آنلاین نگارش اوراق قضایی و راهنمای تسهیل ارتباط با وکلای دادگستری در تهران',
-              url: pageUrl,
-              telephone: '+989915147789',
-              address: {
-                '@type': 'PostalAddress',
-                addressLocality: 'مشهد',
-                addressRegion: 'خراسان رضوی',
-                addressCountry: 'IR',
-              },
-              geo: {
-                '@type': 'GeoCoordinates',
-                latitude: '36.2972',
-                longitude: '59.6067',
-              },
-              areaServed: {
-                '@type': 'AdministrativeArea',
-                name: 'تهران',
-              },
-              serviceType: [
-                'ارجاع به وکیل در تهران',
-                'وکیل ملکی در تهران',
-                'وکیل خانواده و طلاق در تهران',
-                'وکیل قرارداد و شرکت ها در تهران',
-                'معرفی وکیل منصف در تهران',
-              ],
-            },
-          ]
-        : []),
     ],
   };
-
   return (
     <div className="min-h-screen bg-[#070B15] text-slate-100 selection:bg-[#E5C158]/30 selection:text-white pb-20 md:pb-0" dir="rtl">
       {/* Unified Schema Graph */}
@@ -261,7 +244,6 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
                 </div>
 
                 <div className="rounded-2xl bg-slate-900/40 border border-slate-800 p-6 space-y-4 text-slate-300 text-sm sm:text-base leading-relaxed">
-                  <p>{cityData.intro}</p>
                   {cityData.localJudicialContext && (
                     <p>{cityData.localJudicialContext}</p>
                   )}
@@ -554,7 +536,7 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
                   <span>خدمات نگارش لایحه و دادخواست</span>
                 </div>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  اگر مایل هستید بدون تحمیل هزینه های سنگین دادرسی، لوایح و دادخواست های خود را به صورت تخصصی تنظیم کنید:
+                  اگر به تنظیم یا بازبینی دادخواست، لایحه یا متن حقوقی نیاز دارید، دامنه سفارش و هزینه پیش از شروع مشخص می شود:
                 </p>
                 <div className="space-y-2 pt-1">
                   {cityData.relatedServices && cityData.relatedServices.length > 0 ? (
@@ -631,28 +613,44 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
                 </div>
               </div>
 
-              {/* Box 3: Quick Navigation to Other Provincial Capitals */}
-              <div className="rounded-2xl bg-slate-900/60 border border-slate-800 p-5 space-y-4">
-                <div className="flex items-center gap-2 text-white font-bold text-base border-b border-slate-800 pb-3">
+              {/* Box 3: Curated Related Knowledge */}
+              {cityData.relatedKnowledge && cityData.relatedKnowledge.length > 0 && (
+                <div className="rounded-2xl bg-slate-900/60 border border-slate-800 p-5 space-y-4">
+                  <div className="flex items-center gap-2 text-white font-bold text-base border-b border-slate-800 pb-3">
+                    <BookOpen className="w-4 h-4 text-[#E5C158]" />
+                    <span>راهنماهای دانشی مرتبط با انتخاب وکیل</span>
+                  </div>
+                  <div className="space-y-2">
+                    {cityData.relatedKnowledge.map((article, idx) => (
+                      <Link
+                        key={`${article.href}-${idx}`}
+                        href={article.href}
+                        className="block p-2.5 rounded-xl bg-slate-800/50 hover:bg-slate-800 text-xs text-slate-200 hover:text-[#E5C158] transition-colors"
+                      >
+                        <span className="font-semibold">{article.title}</span>
+                        {article.desc && (
+                          <span className="block mt-1 text-[11px] leading-relaxed text-slate-400">{article.desc}</span>
+                        )}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {/* Box 4: Return to the lawyer-referral hub */}
+              <div className="rounded-2xl bg-slate-900/60 border border-slate-800 p-5 space-y-3">
+                <div className="flex items-center gap-2 text-white font-bold text-base">
                   <MapPin className="w-4 h-4 text-[#E5C158]" />
-                  <span>راهنمای وکیل در سایر استان ها</span>
+                  <span>راهنمای انتخاب وکیل در شهرها</span>
                 </div>
-                <div className="grid grid-cols-2 gap-2 text-xs">
-                  {otherCities.map((city) => (
-                    <Link
-                      key={city.slug}
-                      href={`/lawyer-referral/${city.slug}`}
-                      className="p-2 rounded-lg bg-slate-800/50 hover:bg-slate-800 text-slate-300 hover:text-[#E5C158] transition-colors truncate"
-                    >
-                      وکیل در {city.city}
-                    </Link>
-                  ))}
-                </div>
+                <p className="text-xs text-slate-300 leading-relaxed">
+                  برای مقایسه راهنماهای شهرهای دیگر، فهرست شهرها را از صفحه اصلی معرفی وکیل ببینید. وجود صفحه برای یک شهر به معنی تضمین ظرفیت معرفی وکیل در آن شهر نیست.
+                </p>
                 <Link
                   href="/lawyer-referral"
                   className="block text-center text-xs text-[#E5C158] font-semibold pt-1 hover:underline"
                 >
-                  مشاهده راهنمای وکیل در همه شهرهای پوشش داده شده ←
+                  مشاهده راهنمای اصلی معرفی وکیل و فهرست شهرها ←
                 </Link>
               </div>
 

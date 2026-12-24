@@ -70,6 +70,7 @@ export interface ServiceLandingData {
   relatedServices: { title: string; href: string; desc: string; badge: string }[];
   relatedSamples?: { title: string; href: string; desc: string; badge: string }[];
   showLawyerReferral?: boolean;
+  showServiceDiscovery?: boolean;
   schemaServiceType?: string;
   relatedArticles?: { title: string; href: string; desc: string; badge: string }[];
   customGuideContent?: React.ReactNode;
@@ -786,14 +787,16 @@ export function LandingPageTemplate({ data }: { data: ServiceLandingData }) {
       {/* ---------------------------------------------------- */}
       {/* 9.5. THREE-SERVICE DISCOVERY (WRITING, FAIR LAWYER, ONLINE CAFE) */}
       {/* ---------------------------------------------------- */}
-      <section className="relative">
-        <Container>
-          <ThreeServiceDiscovery
-            currentService={data.slug === 'online-cafe' ? 'cafe' : 'writing'}
-            contextTitle={data.h1Title}
-          />
-        </Container>
-      </section>
+      {data.showServiceDiscovery !== false && (
+        <section className="relative">
+          <Container>
+            <ThreeServiceDiscovery
+              currentService={data.slug === 'online-cafe' ? 'cafe' : 'writing'}
+              contextTitle={data.h1Title}
+            />
+          </Container>
+        </section>
+      )}
 
       {/* ---------------------------------------------------- */}
       {/* 10. GOLDEN CTA (دعوت به اقدام پایانی) */}

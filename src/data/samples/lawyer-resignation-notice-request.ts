@@ -114,6 +114,21 @@ export const sampleLawyerResignationNoticeRequestData: SampleLandingData = {
       "badge": "ماده ۳۷ ق.آ.د.م"
     }
   ],
+  relatedArticles: [
+    {
+      title: 'جستجوی وکیل و استعلام اعتبار پروانه',
+      href: '/knowledge/how-to-search-and-verify-lawyer-guide',
+      badge: 'راهنمای دانشی',
+      desc: 'پیش از انتخاب وکیل جایگزین، مسیر جستجوی رسمی و تطبیق پروانه را ببینید.',
+    },
+    {
+      title: 'قرارداد وکالت و حق الوکاله',
+      href: '/knowledge/lawyer-contract-and-fee-guide',
+      badge: 'راهنمای دانشی',
+      desc: 'شرایط پایان همکاری و مبانی حق الوکاله را در قرارداد بررسی کنید.',
+    },
+  ],
+
   "ctaTitle": "آیا نیازمند اعلام رسمی استعفای وکیل با رعایت موازین انتظامی هستید؟",
   "ctaDescription": "فرم اعلام استعفای وکیل را منطبق با ماده ۳۹ و ۴۲ ق.آ.د.م به همراه تمهیدات ابلاغ به موکل دریافت کنید.",
   "ctaPrimaryBtnText": "سفارش تنظیم لایحه استعفای وکیل",
