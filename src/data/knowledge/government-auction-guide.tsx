@@ -10,8 +10,8 @@ export const governmentAuctionGuideData: KnowledgeArticleData = {
   heroSubtitle:
     'راهنمای ورود به سامانه های معرفی شده در آگهی مزایده، مشاهده آگهی های دادگستری، ثبت پیشنهاد برای املاک و خودرو و بررسی شرایط تضمین، پرداخت و انتقال مال.',
   readTime: '۱۸ دقیقه مطالعه تخصصی',
-  lastUpdated: '۱۴۰۵/۱۰/۰۳',
-  dateModified: '2026-12-24',
+  lastUpdated: '۱۴۰۵/۱۰/۰۵',
+  dateModified: '2026-12-26',
   heroTrustChips: [
     'راهنمای تشخیص سامانه معتبر از روی آگهی مزایده',
     'نحوه اطلاع از مزایده های دادگستری',
@@ -21,6 +21,13 @@ export const governmentAuctionGuideData: KnowledgeArticleData = {
     'رای وحدت رویه ۸۴۵ دیوان عالی کشور',
     'اعتراض ثالث اجرایی (مواد ۱۴۶ و ۱۴۷)',
   ],
+
+  featuredImage: {
+    url: 'https://www.negaresh-yar.ir/images/seo/government-auction-guide.webp',
+    width: 1200,
+    height: 675,
+    alt: 'راهنمای سایت رسمی مزایده قوه قضاییه و مشاهده آگهی مزایده دادگستری برای املاک و خودرو',
+  },
 
   // Official Government / Judicial Portal Access (Direct Link Section)
   officialPortalSection: {
@@ -335,7 +342,7 @@ export const governmentAuctionGuideData: KnowledgeArticleData = {
   ],
 
   relatedServices: [
-    { title: 'هاب راهنمای مزایده و اموال تملیکی', href: '/samples/auctions', desc: 'دسترسی یکجا به راهنماها، نمونه ها و خدمات انواع مزایده.', badge: 'هاب مزایده' },
+    { title: 'بانک راهنماها و نمونه های انواع مزایده', href: '/samples/auctions', desc: 'دسترسی یکجا به راهنماها، نمونه ها و خدمات انواع مزایده.', badge: 'هاب مزایده' },
     {
       title: 'پیگیری امور اداری و تحویل اموال تملیکی پس از مزایده',
       href: '/services/impounded-assets-auction-delivery',
@@ -343,7 +350,7 @@ export const governmentAuctionGuideData: KnowledgeArticleData = {
       badge: 'پس از برنده شدن',
     },
     {
-      title: 'شرکت در مزایده قوه قضاییه و اجرای احکام دادگستری',
+      title: 'خدمات تخصصی پیگیری و پشتیبانی مزایده قضایی',
       href: '/services/judiciary-auction',
       desc: 'بررسی آگهی و مدارک مزایده قضایی، همراهی در حدود مقررات و تنظیم درخواست های مرتبط؛ حکم ده درصد ماده ۱۲۹ فقط در فرض پرداخت بها به وعده مطرح است.',
       badge: 'مزایده قضایی',
@@ -391,13 +398,13 @@ export const governmentAuctionGuideData: KnowledgeArticleData = {
  
 
     {
-      title: 'نمونه دادخواست ابطال مزایده اجرای احکام و لایحه اعتراض',
+      title: 'نمونه دادخواست ابطال مزایده اجرای احکام',
       href: '/samples/auction-cancellation-objection',
       desc: 'متن اعتراض به مزایده مستند به مواد ۱۳۶ و ۱۴۲ ق.ا.ا.م و رای وحدت رویه ۸۴۵ دیوان عالی کشور.',
       badge: 'ابطال مزایده',
     },
     {
-      title: 'نمونه درخواست پیگیری استرداد تضمین مزایده',
+      title: 'نمونه درخواست استرداد تضمین مزایده',
       href: '/samples/auction-deposit-refund-request',
       desc: 'متن اداری برای پیگیری وضعیت آزادسازی وجه تضمین طبق شرایط آگهی.',
       badge: 'استرداد تضمین',
@@ -409,9 +416,9 @@ export const governmentAuctionGuideData: KnowledgeArticleData = {
       badge: 'انتقال سند رسمی',
     },
     {
-      title: 'نمونه دادخواست اعتراض ثالث اجرایی و رفع توقیف مال (مواد ۱۴۶ و ۱۴۷)',
+      title: 'نمونه دادخواست اعتراض ثالث اجرایی نسبت به توقیف ملک',
       href: '/samples/third-party-objection-to-execution',
-      desc: 'دادخواست اثبات مالکیت شخص ثالث بر مال در آستانه مزایده و صدور دستور توقف مزایده.',
+      desc: 'الگوی دادخواست برای طرح حق شخص ثالث نسبت به ملک توقیف شده و درخواست توقف عملیات اجرایی با توجه به شرایط مواد ۱۴۶ و ۱۴۷.',
       badge: 'اعتراض ثالث',
     },
     {
@@ -458,7 +465,7 @@ export const governmentAuctionGuideData: KnowledgeArticleData = {
   ctaTitle: 'نیاز به ثبت نام در مزایده قوه قضاییه، تنظیم لایحه ابطال یا انتقال سند دارید؟',
   ctaDescription:
     'تیم متخصصان حقوقی و کارشناسان کافی نت نگارش یار آماده ارائه کلیه خدمات شرکت در مزایده قوه قضاییه در سامانه ستاد ایران، تنظیم لوایح اعتراض به مزایده و تقاضای انتقال سند رسمی هستند.',
-  ctaPrimaryBtnText: 'درخواست خدمات مزایده قوه قضاییه',
+  ctaPrimaryBtnText: 'درخواست پشتیبانی و پیگیری مزایده قضایی',
   ctaPrimaryHref: '/services/judiciary-auction',
   messengerMessage:
     'سلام، درباره شرکت در مزایده قوه قضاییه، سامانه ستاد ایران، اعتراض به مزایده یا نحوه انتقال سند خودرو و ملک سوال دارم. لطفا راهنمایی بفرمایید.',
@@ -506,11 +513,20 @@ export const governmentAuctionGuideMetadata: KnowledgeMetadata = {
     siteName: 'نگارش یار',
     type: 'article',
     locale: 'fa_IR',
+    images: [
+      {
+        url: 'https://www.negaresh-yar.ir/images/seo/government-auction-guide.webp',
+        width: 1200,
+        height: 675,
+        alt: 'راهنمای سایت رسمی مزایده قوه قضاییه و مشاهده آگهی مزایده دادگستری برای املاک و خودرو',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'سایت رسمی مزایده قوه قضاییه؛ اپلیکیشن مزایده دادگستری | نگارش یار',
     description:
       'ورود به سایت رسمی مزایده قوه قضاییه و ستاد ایران؛ نحوه اطلاع از آگهی ها، شرکت در مزایده و وضعیت اپلیکیشن مزایده دادگستری، املاک و خودرو.',
+    images: ['https://www.negaresh-yar.ir/images/seo/government-auction-guide.webp'],
   },
 };
