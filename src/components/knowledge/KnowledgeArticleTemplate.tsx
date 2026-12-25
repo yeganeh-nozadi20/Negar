@@ -811,7 +811,7 @@ export function KnowledgeArticleTemplate({ data }: { data: KnowledgeArticleData 
 
           {/* G. FREQUENTLY ASKED QUESTIONS (FAQ ACCORDION) */}
           {data.faqs && data.faqs.length > 0 && (
-            <section className="p-6 md:p-8 rounded-2xl bg-[#0D1424] border border-slate-800 shadow-lg space-y-6">
+            <section id="faq-section" className="scroll-mt-24 p-6 md:p-8 rounded-2xl bg-[#0D1424] border border-slate-800 shadow-lg space-y-6">
               <div className="flex items-center gap-3 border-b border-slate-800 pb-4">
                 <div className="p-2 rounded-lg bg-[#E5C158]/10 text-[#E5C158]">
                   <HelpCircle className="w-5 h-5" />
