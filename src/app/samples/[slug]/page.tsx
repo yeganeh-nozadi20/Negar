@@ -1,6 +1,7 @@
 import React from 'react';
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+import Image from 'next/image';
 import { SampleLandingPageTemplate } from '@/components/samples/SampleLandingPageTemplate';
 import {
   getSampleBySlug,
@@ -59,6 +60,16 @@ export async function generateMetadata({
   }
 
   const canonicalUrl = `https://www.negaresh-yar.ir/samples/${sample.slug}`;
+  const featuredImage =
+    slug === 'auction-cancellation-objection'
+      ? {
+          url: 'https://www.negaresh-yar.ir/images/auction-cancellation-objection.webp',
+          width: 1600,
+          height: 900,
+          alt: 'تصویر شاخص ابطال مزایده اجرای احکام با چکش حراج، اسناد حقوقی، کلید ملک و شماره تماس ۰۹۹۱۵۱۴۷۷۸۹',
+          type: 'image/webp',
+        }
+      : null;
 
   return {
     title: {
@@ -92,7 +103,7 @@ export async function generateMetadata({
       modifiedTime: sample.updatedAt,
       authors: [sample.author?.name || 'تیم حقوقی نگارش یار'],
       images: [
-        {
+        featuredImage || {
           url: 'https://www.negaresh-yar.ir/og-image.png',
           width: 1200,
           height: 630,
@@ -105,7 +116,9 @@ export async function generateMetadata({
       card: 'summary_large_image',
       title: fullSeoTitle,
       description,
-      images: ['https://www.negaresh-yar.ir/og-image.png'],
+      images: featuredImage
+        ? [{ url: featuredImage.url, alt: featuredImage.alt }]
+        : ['https://www.negaresh-yar.ir/og-image.png'],
     },
   };
 }
@@ -196,6 +209,15 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
   const normalizedCategory = normalizeCategory(sample.category || sample.categoryName);
 
   const canonicalUrl = `https://www.negaresh-yar.ir/samples/${sample.slug}`;
+  const featuredImage =
+    slug === 'auction-cancellation-objection'
+      ? {
+          url: 'https://www.negaresh-yar.ir/images/auction-cancellation-objection.webp',
+          width: 1600,
+          height: 900,
+          alt: 'تصویر شاخص ابطال مزایده اجرای احکام با چکش حراج، اسناد حقوقی، کلید ملک و شماره تماس ۰۹۹۱۵۱۴۷۷۸۹',
+        }
+      : null;
 
   const faqItems =
     sample.faq && sample.faq.length > 0
@@ -264,7 +286,23 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
       breadcrumb: {
         '@id': `${canonicalUrl}#breadcrumb`,
       },
+      ...(featuredImage
+        ? { primaryImageOfPage: { '@id': `${canonicalUrl}#primaryimage` } }
+        : {}),
     },
+    ...(featuredImage
+      ? [{
+          '@type': 'ImageObject',
+          '@id': `${canonicalUrl}#primaryimage`,
+          url: featuredImage.url,
+          contentUrl: featuredImage.url,
+          caption: featuredImage.alt,
+          width: featuredImage.width,
+          height: featuredImage.height,
+          representativeOfPage: true,
+          inLanguage: 'fa-IR',
+        }]
+      : []),
     {
       '@type': 'BreadcrumbList',
       '@id': `${canonicalUrl}#breadcrumb`,
@@ -308,12 +346,14 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
       '@id': `${canonicalUrl}#article`,
       headline: title,
       description: description,
-      image: {
-        '@type': 'ImageObject',
-        url: 'https://www.negaresh-yar.ir/og-image.png',
-        width: 1200,
-        height: 630,
-      },
+      image: featuredImage
+        ? { '@id': `${canonicalUrl}#primaryimage` }
+        : {
+            '@type': 'ImageObject',
+            url: 'https://www.negaresh-yar.ir/og-image.png',
+            width: 1200,
+            height: 630,
+          },
       url: canonicalUrl,
       datePublished: sample.publishedAt || '2026-01-15T08:00:00.000Z',
       dateModified: sample.updatedAt || '2026-08-16T12:00:00.000Z',
@@ -380,6 +420,19 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdGraph) }}
       />
+      {slug === 'auction-cancellation-objection' && (
+        <figure className="mx-auto mt-4 w-full max-w-6xl px-4">
+          <Image
+            src="/images/auction-cancellation-objection.webp"
+            alt="تصویر شاخص ابطال مزایده اجرای احکام با چکش حراج، اسناد حقوقی، کلید ملک و شماره تماس ۰۹۹۱۵۱۴۷۷۸۹"
+            width={1600}
+            height={900}
+            priority
+            sizes="(max-width: 768px) 100vw, 1152px"
+            className="h-auto w-full rounded-2xl object-cover"
+          />
+        </figure>
+      )}
       <SampleLandingPageTemplate data={sample} />
       {slug === 'nafaqah-claim-petition' && (
         <section
