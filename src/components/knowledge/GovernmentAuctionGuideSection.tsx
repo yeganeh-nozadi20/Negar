@@ -125,14 +125,9 @@ export function GovernmentAuctionGuideSection() {
           criticalWarning:
             'هزینه پارکینگ توقیفی، خلافی انباشته و عوارض شهرداری ممکن است طبق شرایط آگهی بر عهده خریدار باشد؛ حتماً قبل از ثبت قیمت این مبالغ را از اجرای احکام استعلام کنید.',
           serviceLink: {
-            title: 'سفارش ثبت نام و پیشنهاد قیمت در مزایده ستاد',
+            title: 'درخواست همراهی در ثبت نام و ثبت پیشنهاد مزایده',
             href: '/services/judiciary-auction',
             badge: 'مزایده قضایی',
-          },
-          sampleLink: {
-            title: 'نمونه درخواست صدور دستور تعویض پلاک و انتقال سند',
-            href: '/samples/auction-deed-transfer-request',
-            badge: 'نمونه درخواست',
           },
         };
 
@@ -158,12 +153,12 @@ export function GovernmentAuctionGuideSection() {
           criticalWarning:
             'در صورت مسکونی بودن و حضور متصرف، اگر در آگهی تصریح به تخلیه نشده باشد، تحویل کلید و خلع ید به عهده برنده است که ممکن است چند ماه زمان ببرد.',
           serviceLink: {
-            title: 'خدمات شرکت در مزایده املاک دادگستری',
+            title: 'درخواست پشتیبانی برای شرکت در مزایده ملک',
             href: '/services/judiciary-auction',
             badge: 'مزایده قضایی',
           },
           sampleLink: {
-            title: 'نمونه لایحه درخواست انتقال سند رسمی ملک مزایده ای',
+            title: 'نمونه درخواست انتقال سند رسمی ملک مزایده ای',
             href: '/samples/auction-deed-transfer-request',
             badge: 'دستور انتقال سند',
           },
@@ -196,7 +191,7 @@ export function GovernmentAuctionGuideSection() {
             badge: 'تنظیم لایحه رسمی',
           },
           sampleLink: {
-            title: 'نمونه درخواست صدور دستور انتقال سند رسمی به نام برنده',
+            title: 'نمونه درخواست انتقال سند رسمی ملک مزایده ای به نام برنده',
             href: '/samples/auction-deed-transfer-request',
             badge: 'انتقال سند رسمی',
           },
@@ -224,7 +219,7 @@ export function GovernmentAuctionGuideSection() {
           criticalWarning:
             'شماره شبای اعلامی و مالکیت حساب باید با ضوابط سامانه و مرجع برگزارکننده تطبیق داشته باشد؛ شرایط استرداد را از آگهی و مرجع مربوط احراز کنید.',
           serviceLink: {
-            title: 'تنظیم درخواست کتبی استرداد سپرده به اجرای احکام',
+            title: 'تنظیم درخواست استرداد تضمین مزایده',
             href: '/services/legal-brief',
             badge: 'خدمات لایحه',
           },
@@ -257,12 +252,12 @@ export function GovernmentAuctionGuideSection() {
           criticalWarning:
             'طبق ماده ۱۴۲ مهلت شکایت یک هفته است؛ دادگاه تا رسیدگی به شکایت دستور انتقال سند نمی دهد. همچنین به موجب رأی وحدت رویه شماره ۸۴۵ دیوان عالی کشور، حتی در صورت تایید صحت مزایده و صدور سند رسمی، اقامه دعوای مستقل ابطال مزایده و سند انتقال در دادگاه صلاحیت دار مسموع است.',
           serviceLink: {
-            title: 'تنظیم فوری لایحه تخصصی ابطال مزایده دادگاه',
+            title: 'تنظیم لایحه اعتراض به عملیات مزایده و درخواست ابطال',
             href: '/services/legal-brief',
             badge: 'تنظیم تخصصی لایحه',
           },
           sampleLink: {
-            title: 'نمونه لایحه اعتراض به مزایده و تقاضای ابطال آن',
+            title: 'نمونه لایحه اعتراض به مزایده و تقاضای ابطال',
             href: '/samples/auction-cancellation-objection',
             badge: 'نمونه لایحه ابطال',
           },
