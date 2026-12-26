@@ -198,7 +198,7 @@ export const judiciaryAuctionData: ServiceLandingData = {
     }
   ],
   relatedServices: [
-    { title: 'بانک نمونه اسناد و راهنماهای مزایده', href: '/samples/auctions', desc: 'دسترسی یکجا به راهنماها، نمونه درخواست ها و خدمات انواع مزایده.', badge: 'هاب مزایده' },
+    { title: 'بانک نمونه اسناد و راهنماهای انواع مزایده', href: '/samples/auctions', desc: 'دسترسی یکجا به راهنماها، نمونه درخواست ها و خدمات انواع مزایده.', badge: 'هاب مزایده' },
     {
       title: 'همراهی در مزایده های دولتی سامانه ستاد',
       href: '/services/government-auctions',
@@ -212,13 +212,13 @@ export const judiciaryAuctionData: ServiceLandingData = {
       badge: 'اموال تملیکی',
     },
     {
-      title: 'تنظیم لایحه اعتراض و ابطال مزایده',
+      title: 'تنظیم لایحه اعتراض به مزایده و درخواست ابطال آن',
       href: '/services/legal-brief',
       desc: 'تنظیم لایحه حقوقی متناسب با مدارک پرونده برای اعتراض، ابطال مزایده یا پیگیری انتقال سند.',
       badge: 'لایحه رسمی',
     },
     {
-      title: 'معرفی وکیل برای دعاوی پیچیده مزایده',
+      title: 'معرفی وکیل برای اعتراض به مزایده و دعاوی مرتبط',
       href: '/lawyer-referral',
       desc: 'دریافت معرفی وکیل برای رسیدگی قضایی به دعاوی ابطال سند انتقال یا اعتراض ثالث اجرایی.',
       badge: 'وکیل متخصص',
@@ -239,13 +239,13 @@ export const judiciaryAuctionData: ServiceLandingData = {
       badge: 'استرداد ودیعه',
     },
     {
-      title: 'نمونه درخواست انتقال سند رسمی ملک مزایده ای',
+      title: 'نمونه درخواست انتقال سند رسمی ملک پس از مزایده',
       href: '/samples/auction-deed-transfer-request',
       desc: 'تقاضای صدور دستور انتقال سند رسمی و تخلیه ملک مستند به مواد ۱۴۳ و ۱۴۴.',
       badge: 'انتقال سند',
     },
     {
-      title: 'نمونه دادخواست اعتراض ثالث اجرایی برای رفع توقیف مال',
+      title: 'نمونه دادخواست اعتراض ثالث اجرایی برای رفع توقیف ملک یا خودرو',
       href: '/samples/third-party-objection-to-execution',
       desc: 'اثبات مالکیت شخص ثالث بر ملک یا خودرو در آستانه مزایده مستند به مواد ۱۴۶ و ۱۴۷.',
       badge: 'اعتراض ثالث',
@@ -266,7 +266,7 @@ export const judiciaryAuctionData: ServiceLandingData = {
 
   relatedArticles: [
     {
-      title: 'راهنمای مراحل و مقررات مزایده دادگستری',
+      title: 'راهنمای مراحل شرکت در مزایده دادگستری و مقررات آن',
       href: '/knowledge/government-auction-guide',
       desc: 'آموزش مراحل سامانه ستاد، مقررات مزایده اجرای احکام و نکات حقوقی مواد ۱۱۴ تا ۱۴۷ قانون اجرای احکام مدنی.',
       badge: 'راهنمای مرجع',
@@ -278,7 +278,7 @@ export const judiciaryAuctionData: ServiceLandingData = {
       badge: 'کارشناسی دادگاه',
     },
     {
-      title: 'ابلاغیه الکترونیکی ثنا و عدل ایران؛ مشاهده و مدت زمان مهلت ها',
+      title: 'راهنمای مشاهده ابلاغیه های اجرای احکام در سامانه ثنا',
       href: '/knowledge/what-is-e-notification',
       desc: 'نحوه دریافت اخطاریه های اجرای احکام و اطلاعیه های مزایده در عدل ایران.',
       badge: 'سامانه ثنا',
