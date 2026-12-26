@@ -11,8 +11,8 @@ export const judiciaryAuctionData: ServiceLandingData = {
   h1Title: 'سامانه مزایده املاک قوه قضاییه؛ همراهی در ثبت نام و شرکت',
   heroSubtitle: 'اگر به دنبال سایت رسمی مزایده قوه قضاییه یا سایت مزایده قوه قضاییه خودرو هستید، ابتدا مرجع و نشانی سامانه را از متن آگهی احراز کنید. نگارش یار در بررسی آگهی، ثبت نام در سامانه معرفی شده، مشورت درباره قیمت پیشنهادی و پیگیری تا اعلام نتیجه همراه شماست؛ ثبت پیشنهاد فقط با تایید شما انجام می شود.',
   heroImage: {
-    src: '/images/seo/judiciary-auction-hero.webp',
-    alt: 'مشاور حقوقی در حال بررسی آگهی مزایده املاک قوه قضاییه و مدارک ثبت نام در مزایده آنلاین',
+    src: '/images/judiciary-auction-service.webp',
+    alt: 'چکش حراج و اسناد مزایده در کنار کلید ملک و خودرو؛ تصویر خدمات همراهی در مزایده قضایی',
     width: 1600,
     height: 900,
   },
@@ -232,7 +232,7 @@ export const judiciaryAuctionData: ServiceLandingData = {
       badge: 'ستاد ایران',
     },
     {
-      title: 'جستجو و شرکت در مزایده اموال تملیکی',
+      title: 'خدمات مزایده اموال تملیکی؛ جستجو و شرکت',
       href: '/services/impounded-assets-auction',
       desc: 'جستجوی کالا و همراهی آنلاین در مزایده های سازمان جمع آوری و فروش اموال تملیکی.',
       badge: 'اموال تملیکی',
@@ -244,7 +244,7 @@ export const judiciaryAuctionData: ServiceLandingData = {
       badge: 'لایحه رسمی',
     },
     {
-      title: 'معرفی وکیل برای اعتراض به مزایده و دعاوی مرتبط',
+      title: 'معرفی وکیل برای اعتراض به مزایده قضایی',
       href: '/lawyer-referral',
       desc: 'دریافت معرفی وکیل برای رسیدگی قضایی به دعاوی ابطال سند انتقال یا اعتراض ثالث اجرایی.',
       badge: 'وکیل متخصص',
@@ -350,10 +350,10 @@ export const judiciaryAuctionMetadata: Metadata = {
     siteName: 'نگارش یار',
     type: 'website',
     images: [{
-      url: 'https://www.negaresh-yar.ir/images/seo/judiciary-auction-hero.webp',
+      url: 'https://www.negaresh-yar.ir/images/judiciary-auction-service.webp',
       width: 1600,
       height: 900,
-      alt: 'مشاور حقوقی در حال بررسی آگهی مزایده املاک قوه قضاییه و مدارک ثبت نام در مزایده آنلاین',
+      alt: 'چکش حراج و اسناد مزایده در کنار کلید ملک و خودرو؛ تصویر خدمات همراهی در مزایده قضایی',
     }],
   },
   twitter: {
@@ -361,8 +361,8 @@ export const judiciaryAuctionMetadata: Metadata = {
     title: 'سامانه مزایده املاک قوه قضاییه | سایت مزایده خودرو و دادگستری',
     description: 'سامانه مزایده املاک قوه قضاییه و سایت مزایده قوه قضاییه خودرو را از آگهی معتبر شناسایی کنید. همراهی در ثبت نام و شرکت در مزایده دادگستری با تایید شما.',
     images: [{
-      url: 'https://www.negaresh-yar.ir/images/seo/judiciary-auction-hero.webp',
-      alt: 'مشاور حقوقی در حال بررسی آگهی مزایده املاک قوه قضاییه و مدارک ثبت نام در مزایده آنلاین',
+      url: 'https://www.negaresh-yar.ir/images/judiciary-auction-service.webp',
+      alt: 'چکش حراج و اسناد مزایده در کنار کلید ملک و خودرو؛ تصویر خدمات همراهی در مزایده قضایی',
     }],
   },
 };

@@ -429,7 +429,7 @@ export function JudiciaryAuctionGuideSection() {
                 <tr>
                   <td className="p-3 font-bold text-rose-400">
                     <Link href="/services/impounded-assets-auction" className="hover:underline">
-                      مزایده سازمان اموال تملیکی
+                      خدمات مزایده اموال تملیکی
                     </Link>
                   </td>
                   <td className="p-3">سازمان جمع آوری و فروش اموال تملیکی</td>
@@ -523,9 +523,9 @@ export function JudiciaryAuctionGuideSection() {
               </p>
             </div>
             <div className="p-4 rounded-xl bg-[#070B15] border border-slate-800 space-y-1">
-              <h4 className="font-bold text-sky-400">۳. معرفی وکیل منصف</h4>
+              <h4 className="font-bold text-sky-400">۳. معرفی وکیل برای اعتراض به مزایده</h4>
               <p className="text-slate-400">
-                برای دعاوی پیچیده ابطال سند انتقال، اعتراض ثالث اجرایی و دعاوی مستقل ابطال مزایده و سند انتقال اجرایی که نیاز به حضور وکیل در دادگاه دارند، از بخش <Link href="/lawyer-referral" className="text-[#E5C158] underline font-bold">معرفی وکیل منصف</Link> اقدام نمایید.
+                برای دعاوی پیچیده ابطال سند انتقال، اعتراض ثالث اجرایی و دعاوی مستقل ابطال مزایده و سند انتقال اجرایی که نیاز به حضور وکیل در دادگاه دارند، از بخش <Link href="/lawyer-referral" className="text-[#E5C158] underline font-bold">معرفی وکیل برای اعتراض به مزایده</Link> اقدام نمایید.
               </p>
             </div>
           </div>
