@@ -174,7 +174,7 @@ export function JudiciaryAuctionGuideSection() {
                 <h4>حقوق اشخاص ثالث (مواد ۱۴۶ و ۱۴۷)</h4>
               </div>
               <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                چنانچه شخص ثالث نسبت به مال توقیف شده اظهار حقی نماید، طبق ماده ۱۴۶ ق.ا.ا.م در صورت استناد به حکم قطعی یا سند رسمی با تاریخ مقدم بر توقیف، رفع توقیف به عمل می آید؛ در غیر این صورت عملیات اجرایی تعقیب می گردد و مدعی حق می تواند به دادگاه شکایت کند که بر اساس ماده ۱۴۷، در صورت قوی یافتن دلایل، دادگاه قرار توقیف عملیات اجرایی را تا تعیین تکلیف نهایی صادر می نماید.
+                چنانچه شخص ثالث نسبت به مال توقیف شده اظهار حقی نماید، طبق ماده ۱۴۶ ق.ا.ا.م در صورت استناد به حکم قطعی یا سند رسمی با تاریخ مقدم بر توقیف، رفع توقیف به عمل می آید؛ در غیر این صورت عملیات اجرایی تعقیب می گردد و مدعی حق می تواند به دادگاه شکایت کند که بر اساس ماده ۱۴۷، در صورت قوی یافتن دلایل، دادگاه قرار توقیف عملیات اجرایی را تا تعیین تکلیف نهایی صادر می نماید. برای مشاهده ساختار یک متن کاربردی، <Link href="/samples/third-party-objection-to-execution" className="text-[#E5C158] underline font-bold">نمونه دادخواست اعتراض ثالث اجرایی</Link> را ببینید.
               </p>
             </div>
 
@@ -459,7 +459,7 @@ export function JudiciaryAuctionGuideSection() {
             <div className="p-4 rounded-xl bg-[#070B15] border border-slate-800 space-y-1">
               <h4 className="font-bold text-[#E5C158]">۲. تنظیم لایحه و پشتیبانی نگارش یار</h4>
               <p className="text-slate-400">
-                تنظیم لایحه اعتراض یا درخواست ابطال مزایده، پیگیری استرداد تضمین و آماده سازی درخواست انتقال سند متناسب با مدارک و وضعیت پرونده.
+                تنظیم <Link href="/services/legal-brief" className="text-[#E5C158] underline font-bold">لایحه اعتراض یا ابطال مزایده</Link>، پیگیری استرداد تضمین و آماده سازی درخواست انتقال سند متناسب با مدارک و وضعیت پرونده.
               </p>
             </div>
             <div className="p-4 rounded-xl bg-[#070B15] border border-slate-800 space-y-1">
@@ -484,7 +484,7 @@ export function JudiciaryAuctionGuideSection() {
               href="/request?service=judiciary-auction"
               className="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-gradient-to-r from-[#D4AF37] via-[#E5C158] to-[#D4AF37] text-[#070B15] font-black text-sm shadow-lg shadow-[#E5C158]/20 hover:scale-105 transition-all flex items-center justify-center gap-2"
             >
-              <span>درخواست خدمات مزایده و تنظیم لایحه</span>
+              <span>درخواست همراهی در ثبت نام و شرکت در مزایده</span>
               <ArrowLeft className="w-4 h-4" />
             </Link>
             <Link

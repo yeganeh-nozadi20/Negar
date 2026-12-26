@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { motion, AnimatePresence } from 'motion/react';
 import { Container } from '@/components/ui/container';
 import { ThreeServiceDiscovery } from '@/components/common/ThreeServiceDiscovery';
@@ -30,6 +31,7 @@ export interface ServiceLandingData {
   badge: string;
   h1Title: string;
   heroSubtitle: string;
+  heroImage?: { src: string; alt: string; width: number; height: number };
   heroTrustChips: string[];
   
   // What is this service
@@ -131,6 +133,7 @@ export function LandingPageTemplate({ data }: { data: ServiceLandingData }) {
         '@id': canonicalUrl,
         url: canonicalUrl,
         name: data.h1Title,
+        ...(data.heroImage ? { primaryImageOfPage: { '@type': 'ImageObject', url: new URL(data.heroImage.src, 'https://www.negaresh-yar.ir').toString(), caption: data.heroImage.alt, width: data.heroImage.width, height: data.heroImage.height } } : {}),
         ...(data.lastUpdated ? { dateModified: data.lastUpdated } : {}),
         isPartOf: {
           '@id': 'https://www.negaresh-yar.ir/#website',
@@ -265,6 +268,19 @@ export function LandingPageTemplate({ data }: { data: ServiceLandingData }) {
             >
               {data.heroSubtitle}
             </motion.p>
+            {data.heroImage && (
+              <div className="relative mx-auto w-full max-w-5xl overflow-hidden rounded-2xl border border-slate-800 shadow-2xl">
+                <Image
+                  src={data.heroImage.src}
+                  alt={data.heroImage.alt}
+                  width={data.heroImage.width}
+                  height={data.heroImage.height}
+                  priority
+                  sizes="(max-width: 768px) 100vw, 1024px"
+                  className="h-auto w-full object-cover"
+                />
+              </div>
+            )}
             {data.lastUpdatedDisplay && (
               <p className="text-xs text-slate-500" dir="rtl">
                 آخرین به‌روزرسانی: {data.lastUpdatedDisplay}
