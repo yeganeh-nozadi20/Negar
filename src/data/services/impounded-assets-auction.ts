@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { createElement } from 'react';
 import type { ServiceLandingData } from '@/components/services/LandingPageTemplate';
 import { ImpoundedAssetsAuctionGuide } from '@/components/services/ImpoundedAssetsAuctionGuide';
 export const impoundedAssetsAuctionData: ServiceLandingData = {
@@ -51,7 +52,7 @@ export const impoundedAssetsAuctionData: ServiceLandingData = {
   {mistake:'نادیده گرفتن محدودیت های کالا',impact:'ممکن است کالا از نظر وضعیت، مجوز، کاربری یا تحویل با نیاز خریدار سازگار نباشد.',solution:'توضیحات آگهی، امکان بازدید و مدارک کالا را پیش از پیشنهاد بررسی کنید.'},
   {mistake:'واگذاری رمز یا کد تایید',impact:'امنیت حساب و مسئولیت اقدامات انجام شده به خطر می افتد.',solution:'رمز، کد یکبارمصرف و توکن امضای خود را در اختیار دیگران قرار ندهید.'},
  ],
- customGuideContent: <ImpoundedAssetsAuctionGuide />,
+ customGuideContent: createElement(ImpoundedAssetsAuctionGuide),
  faqTitle:'پرسش های متداول درباره مزایده اموال تملیکی و شرایط شرکت',
  faqs:[
   {q:'چگونه در مزایده اموال تملیکی شرکت کنیم؟',a:'ابتدا آگهی موردنظر و شرایط اختصاصی آن را بررسی کنید؛ سپس مدارک، مبلغ و روش سپرده، مهلت و شیوه ارائه پیشنهاد را مطابق همان آگهی انجام دهید. شرایط همه مزایده ها یکسان نیست.'},
