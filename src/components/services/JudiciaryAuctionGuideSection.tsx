@@ -29,7 +29,7 @@ export function JudiciaryAuctionGuideSection() {
             <span>راهنمای جامع، کاربردی و قانونی مزایدات دادگستری و اجرای احکام</span>
           </div>
           <h2 className="text-2xl sm:text-4xl font-black text-white">
-            راهنمای تخصصی مزایده های اجرای احکام، سامانه ستاد، انتقال سند و ابطال حراج
+            راهنمای سامانه مزایده قوه قضاییه و مزایده های اجرای احکام؛ مراحل و مقررات
           </h2>
           <p className="text-slate-400 text-sm sm:text-base max-w-3xl mx-auto leading-relaxed">
             بررسی مواد ۱۱۴ تا ۱۴۷ قانون اجرای احکام مدنی، قلمرو خاص ماده ۱۲۹، مهلت تسویه ثمن، مواد ۱۳۶ و ۱۴۲، دستور انتقال سند رسمی و رأی وحدت رویه شماره ۸۴۵ دیوان عالی کشور.
@@ -76,6 +76,66 @@ export function JudiciaryAuctionGuideSection() {
               </div>
             </div>
           </div>
+        </div>
+
+        {/* Search-intent section: official source, property and vehicle notices */}
+        <div id="judiciary-auction-platform" className="bg-[#0D1424] border border-slate-800 rounded-3xl p-6 sm:p-10 space-y-5 mb-8">
+          <div className="space-y-3">
+            <h3 className="text-xl sm:text-2xl font-black text-white">
+              سامانه مزایده املاک قوه قضاییه و سایت رسمی مزایده را چگونه پیدا کنیم؟
+            </h3>
+            <p className="text-slate-300 text-sm sm:text-base leading-relaxed text-justify">
+              برای شناسایی سامانه معتبر، ابتدا مرجع برگزارکننده و متن آگهی را بررسی کنید. عنوان «مزایده قوه قضاییه» به تنهایی نشانی یک سامانه واحد را مشخص نمی کند؛ برخی آگهی های الکترونیکی به سامانه تدارکات الکترونیکی دولت (ستاد ایران) ارجاع می دهند و مسیر سایر آگهی ها باید از مرجع درج شده در همان اطلاعیه احراز شود. پیش از ثبت نام یا پرداخت تضمین، شناسه آگهی، نام مرجع، مهلت ها و نشانی سامانه را با هم تطبیق دهید.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="p-5 rounded-2xl bg-[#070B15] border border-slate-800 space-y-2">
+              <h4 className="font-bold text-[#E5C158]">سایت رسمی مزایده قوه قضاییه کدام است؟</h4>
+              <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                نشانی معتبر را باید از آگهی و مرجع برگزارکننده دریافت کرد. اگر آگهی، ستاد ایران را معرفی کرده باشد، جزئیات همان مزایده را در سامانه ستاد پیگیری کنید؛ از ورود به درگاه های ناشناس یا پرداخت به حساب اعلام نشده خودداری کنید.
+              </p>
+            </div>
+
+            <div className="p-5 rounded-2xl bg-[#070B15] border border-slate-800 space-y-2">
+              <h4 className="font-bold text-[#E5C158]">سایت مزایده قوه قضاییه خودرو و املاک چه تفاوتی دارد؟</h4>
+              <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                نوع مال به تنهایی سامانه برگزارکننده را تعیین نمی کند. برای خودرو، آپارتمان، زمین یا ملک تجاری، مرجع و سامانه معرفی شده در آگهی را ملاک قرار دهید و شرایط بازدید، وضعیت مال و تضمین را جداگانه بررسی کنید.
+              </p>
+            </div>
+
+            <div className="p-5 rounded-2xl bg-[#070B15] border border-slate-800 space-y-2">
+              <h4 className="font-bold text-[#E5C158]">نحوه اطلاع از مزایده های دادگستری چگونه است؟</h4>
+              <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                آگهی را از مرجع اجرای احکام یا واحد برگزارکننده و سامانه ای که در اطلاعیه معرفی شده پیگیری کنید. ابلاغیه های مربوط به پرونده خود را نیز از مسیر رسمی ابلاغ الکترونیک بررسی کنید؛ ابلاغیه پرونده و آگهی عمومی مزایده دو موضوع جداگانه اند.
+              </p>
+            </div>
+
+            <div className="p-5 rounded-2xl bg-[#070B15] border border-slate-800 space-y-2">
+              <h4 className="font-bold text-[#E5C158]">شرایط شرکت در مزایده ملک دادگستری چیست؟</h4>
+              <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                شرایط هر ملک در آگهی همان مزایده درج می شود؛ از جمله مهلت ثبت پیشنهاد، مدارک، مبلغ و شیوه تودیع تضمین و امکان بازدید. وضعیت ثبتی، تصرف و محدودیت های اعلام شده را پیش از تعیین قیمت بررسی کنید.
+              </p>
+            </div>
+
+            <div className="p-5 rounded-2xl bg-[#070B15] border border-slate-800 space-y-2">
+              <h4 className="font-bold text-[#E5C158]">سایت مزایده اجرای احکام دادگستری کدام است؟</h4>
+              <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                سامانه را از آگهی رسمی و واحد اجرای احکام مربوط احراز کنید. برای همه پرونده ها یک نشانی مستقل و یکسان فرض نکنید و پیش از اقدام، شناسه آگهی و مرجع برگزارکننده را تطبیق دهید.
+              </p>
+            </div>
+
+            <div className="p-5 rounded-2xl bg-[#070B15] border border-slate-800 space-y-2">
+              <h4 className="font-bold text-[#E5C158]">نحوه شرکت در مزایده قوه قضاییه چگونه است؟</h4>
+              <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                پس از احراز آگهی، شرایط و مهلت ها را بخوانید، مدارک و تضمین لازم را طبق همان اطلاعیه آماده کنید و ثبت نام و پیشنهاد را در سامانه معرفی شده انجام دهید. ثبت پیشنهاد باید با رعایت زمان بندی و الزامات آگهی باشد.
+              </p>
+            </div>
+          </div>
+
+          <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
+            برای مطالعه جزئیات مراحل و مقررات، <Link href="/knowledge/government-auction-guide" className="text-[#E5C158] hover:underline font-bold">راهنمای مراحل شرکت در مزایده دادگستری و مقررات آن</Link> را ببینید. نگارش یار سامانه رسمی برگزارکننده نیست و خدمات همراهی را بر اساس اطلاعات همان آگهی ارائه می کند.
+          </p>
         </div>
 
         {/* Section 2: Legal Basis */}
@@ -369,7 +429,7 @@ export function JudiciaryAuctionGuideSection() {
                 <tr>
                   <td className="p-3 font-bold text-rose-400">
                     <Link href="/services/impounded-assets-auction" className="hover:underline">
-                      مزایده سازمان اموال تملیکی
+                      خدمات مزایده اموال تملیکی
                     </Link>
                   </td>
                   <td className="p-3">سازمان جمع آوری و فروش اموال تملیکی</td>
@@ -463,9 +523,9 @@ export function JudiciaryAuctionGuideSection() {
               </p>
             </div>
             <div className="p-4 rounded-xl bg-[#070B15] border border-slate-800 space-y-1">
-              <h4 className="font-bold text-sky-400">۳. معرفی وکیل منصف</h4>
+              <h4 className="font-bold text-sky-400">۳. معرفی وکیل برای اعتراض به مزایده</h4>
               <p className="text-slate-400">
-                برای دعاوی پیچیده ابطال سند انتقال، اعتراض ثالث اجرایی و دعاوی مستقل ابطال مزایده و سند انتقال اجرایی که نیاز به حضور وکیل در دادگاه دارند، از بخش <Link href="/lawyer-referral" className="text-[#E5C158] underline font-bold">معرفی وکیل منصف</Link> اقدام نمایید.
+                برای دعاوی پیچیده ابطال سند انتقال، اعتراض ثالث اجرایی و دعاوی مستقل ابطال مزایده و سند انتقال اجرایی که نیاز به حضور وکیل در دادگاه دارند، از بخش <Link href="/lawyer-referral" className="text-[#E5C158] underline font-bold">معرفی وکیل برای اعتراض به مزایده</Link> اقدام نمایید.
               </p>
             </div>
           </div>
