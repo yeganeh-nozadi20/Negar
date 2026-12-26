@@ -62,62 +62,74 @@ export function ImpoundedAssetsAuctionDeliveryGuideSection() {
         <div className="max-w-5xl mx-auto space-y-12 text-right">
           <header className="max-w-3xl mx-auto text-center space-y-3">
             <span className="inline-flex rounded-full border border-[#E5C158]/30 bg-[#E5C158]/10 px-3 py-1 text-xs font-bold text-[#E5C158]">راهنمای عملی پس از اعلام برنده</span>
-            <h2 className="text-2xl sm:text-3xl font-black text-white leading-relaxed">از اعلام برنده شدن تا دریافت کالا از انبار؛ چه مراحلی باقی می ماند؟</h2>
+            <h2 className="text-2xl sm:text-3xl font-black text-white leading-relaxed">تحویل کالا پس از برنده شدن در مزایده اموال تملیکی؛ از مجوز خروج تا مقصد</h2>
             <p className="text-sm sm:text-base leading-8 text-slate-300">این راهنما برای مرحله پس از برنده شدن در مزایده اموال تملیکی است. ترتیب اقدام و مهلت ها را باید با آگهی و اطلاعات تکمیلی همان پارتی تطبیق دهید؛ برای همه مزایده ها یک زمان یا جریمه ثابت وجود ندارد.</p>
           </header>
           <section className="space-y-5">
-            <h3 className="text-xl font-extrabold text-white">۱. این خدمت از کجا شروع می شود و چه چیزی را پوشش نمی دهد؟</h3>
-            <p className="text-sm leading-8 text-slate-300">این خدمت زمانی کاربرد دارد که نتیجه مزایده اعلام شده و شما برای پذیرش برنده بودن، پرداخت، تایید دستگاه اجرایی، مجوز خروج یا تحویل فیزیکی نیاز به پیگیری دارید. ثبت نام، احراز هویت و ارسال پیشنهاد قیمت مربوط به مرحله قبل از برنده شدن است و در <Link className="text-[#E5C158] underline underline-offset-4" href="/services/impounded-assets-auction">صفحه شرکت در مزایده اموال تملیکی</Link> توضیح داده شده است.</p>
+            <h3 className="text-xl font-extrabold text-white">۱. پیگیری تحویل کالا پس از برنده شدن در مزایده شامل چه مراحلی است؟</h3>
+            <p className="text-sm leading-8 text-slate-300">این خدمت زمانی کاربرد دارد که نتیجه مزایده اعلام شده و شما برای پذیرش برنده بودن، پرداخت، تایید دستگاه اجرایی، مجوز خروج یا تحویل فیزیکی نیاز به پیگیری دارید. ثبت نام، احراز هویت و ارسال پیشنهاد قیمت مربوط به مرحله قبل از برنده شدن است و در <Link className="text-[#E5C158] underline underline-offset-4" href="/services/impounded-assets-auction">خدمات همراهی در مزایده اموال تملیکی پیش از اعلام برنده شدن</Link> توضیح داده شده است.</p>
             <div className="grid sm:grid-cols-2 gap-4">
               <div className="rounded-2xl border border-slate-700 bg-slate-900/70 p-5"><h4 className="font-bold text-white mb-2">امور قابل پیگیری با توافق</h4><p className="text-sm leading-7 text-slate-300">بررسی آگهی و مدارک، استخراج اقدام باقی مانده، تنظیم درخواست اداری، پیگیری وضعیت پرداخت و مجوز از مسیر مجاز، هماهنگی زمان و محل تحویل و تهیه چک لیست تحویل.</p></div>
               <div className="rounded-2xl border border-amber-500/30 bg-amber-500/5 p-5"><h4 className="font-bold text-amber-200 mb-2">تصمیم هایی که در اختیار نگارش یار نیست</h4><p className="text-sm leading-7 text-slate-300">تایید پرداخت، صدور مجوز خروج، تعیین مهلت، اجازه ورود به انبار، تصمیم درباره مغایرت و تحویل نهایی بر عهده سازمان یا مرجع مسئول است. نگارش یار نماینده رسمی سازمان نیست و نتیجه را تضمین نمی کند.</p></div>
             </div>
           </section>
           <section className="space-y-5">
-            <h3 className="text-xl font-extrabold text-white">۲. مراحل واقعی پیگیری از اعلام برنده تا تحویل</h3>
+            <h3 className="text-xl font-extrabold text-white">۲. مراحل پیگیری از اعلام برنده شدن تا دریافت کالا</h3>
             <div className="space-y-3">{steps.map(([n,title,desc]) => <div key={n} className="flex gap-4 rounded-2xl border border-slate-800 bg-[#0D1728] p-4 sm:p-5"><span className="w-9 h-9 shrink-0 rounded-xl bg-[#E5C158]/10 text-[#E5C158] flex items-center justify-center font-black">{n}</span><div><h4 className="font-bold text-white mb-1">{title}</h4><p className="text-sm leading-7 text-slate-300">{desc}</p></div></div>)}</div>
           </section>
           <section className="rounded-2xl border border-[#E5C158]/30 bg-[#E5C158]/5 p-5 sm:p-7 space-y-4">
-            <h3 className="text-xl font-extrabold text-white">۳. پرداخت موفق است اما در «دریافت اقلام کالا از انبار» چیزی نمی بینید؟</h3>
+            <h3 className="text-xl font-extrabold text-white">۳. چرا با وجود پرداخت موفق، مجوز خروج کالا صادر نشده است؟</h3>
             <p className="text-sm leading-8 text-slate-200">این وضعیت لزوما به معنی ناموفق بودن پرداخت نیست. در راهنمای پرسش های متداول مزایدات سامانه ستاد توضیح داده شده که پرداخت باید توسط دستگاه اجرایی تایید شود و پس از تاییدهای لازم، مجوز خروج کالا صادر و در کارتابل «دریافت اقلام کالا از انبار» قابل مشاهده می شود.</p>
             <ol className="list-decimal pr-5 space-y-2 text-sm leading-7 text-slate-200"><li>شماره مزایده و شناسه پارتی را با رسید پرداخت تطبیق دهید.</li><li>وضعیت پرداخت و شناسه پیگیری تراکنش را نگهداری کنید.</li><li>از مرجع مربوط، وضعیت تایید پرداخت توسط دستگاه اجرایی را پیگیری کنید.</li><li>پس از تایید، دوباره کارتابل «دریافت اقلام کالا از انبار» را بررسی کنید.</li><li>پیش از مراجعه، مجوز خروج، محل انبار و مهلت تحویل را کنترل کنید.</li></ol>
             <p className="text-xs leading-6 text-slate-400">برای مشاهده توضیح پشتیبانی درباره این وضعیت، به <a className="text-[#E5C158] underline underline-offset-4" href="https://taminsetad.com/سوالات-متداول/سوالات-مزایدات/" target="_blank" rel="noreferrer">پرسش های متداول مزایدات در تامین ستاد</a> مراجعه کنید. این صفحه راهنمای پشتیبانی است؛ ملاک اقدام شما همچنان آگهی و اعلام مرجع مسئول در پرونده خودتان است.</p>
           </section>
           <section className="space-y-5">
-            <h3 className="text-xl font-extrabold text-white">۴. مهلت پرداخت و خروج کالا را از کجا بفهمیم؟</h3>
+            <h3 className="text-xl font-extrabold text-white">۴. مهلت پرداخت و خروج کالای مزایده را چگونه بررسی کنیم؟</h3>
             <p className="text-sm leading-8 text-slate-300">به عددهای عمومی در سایت ها یا تجربه یک مزایده دیگر اتکا نکنید. اطلاعات زمانی و شرایط هر پارتی ممکن است متفاوت باشد. این موارد را از آگهی و بخش اطلاعات تکمیلی همان مزایده استخراج کنید:</p>
             <div className="overflow-x-auto rounded-2xl border border-slate-700"><table className="w-full min-w-[580px] text-sm text-right"><thead className="bg-slate-800 text-white"><tr><th className="p-4">مورد</th><th className="p-4">چه چیزی را بررسی کنید؟</th></tr></thead><tbody className="divide-y divide-slate-800 text-slate-300">{deadlines.map(([title,desc]) => <tr key={title}><td className="p-4 font-bold text-white">{title}</td><td className="p-4 leading-7">{desc}</td></tr>)}</tbody></table></div>
           </section>
           <section className="space-y-5">
-            <h3 className="text-xl font-extrabold text-white">۵. مدارک و اطلاعاتی که برای شروع بررسی لازم است</h3>
+            <h3 className="text-xl font-extrabold text-white">۵. مدارک لازم برای دریافت کالای برنده شده در مزایده</h3>
             <p className="text-sm leading-8 text-slate-300">برای جلوگیری از رفت و برگشت، بهتر است مدارک زیر را یکجا آماده کنید. ممکن است مرجع تحویل مدارک دیگری هم مطالبه کند.</p>
             <ul className="grid sm:grid-cols-2 gap-3">{documents.map(item => <li key={item} className="rounded-xl border border-slate-800 bg-slate-900/60 p-4 text-sm leading-7 text-slate-200 flex gap-3"><span className="text-emerald-400 font-black">✓</span><span>{item}</span></li>)}</ul>
           </section>
           <section className="space-y-5">
-            <h3 className="text-xl font-extrabold text-white">۶. هنگام تحویل خودرو، ماشین آلات و کالا چه چیزهایی را کنترل کنیم؟</h3>
+            <h3 className="text-xl font-extrabold text-white">۶. هنگام تحویل خودرو، ماشین آلات و کالا چه مواردی را کنترل کنیم؟</h3>
             <div className="overflow-x-auto rounded-2xl border border-slate-700"><table className="w-full min-w-[720px] text-sm text-right"><thead className="bg-slate-800 text-white"><tr><th className="p-4">نوع مال</th><th className="p-4">موارد قابل تطبیق</th><th className="p-4">نکته مهم</th></tr></thead><tbody className="divide-y divide-slate-800 text-slate-300">{checks.map(([kind,detail,note]) => <tr key={kind}><td className="p-4 font-bold text-white">{kind}</td><td className="p-4 leading-7">{detail}</td><td className="p-4 leading-7">{note}</td></tr>)}</tbody></table></div>
             <p className="text-sm leading-8 text-slate-300">این کنترل، صورت برداری از مشخصات و وضعیت قابل مشاهده است و جایگزین کارشناسی فنی، تست عملکرد یا ارزیابی سلامت کالا نیست.</p>
           </section>
           <section className="space-y-5">
-            <h3 className="text-xl font-extrabold text-white">۷. اگر کالا با آگهی یا انتظار شما مغایرت داشت</h3>
+            <h3 className="text-xl font-extrabold text-white">۷. اگر کالای تحویلی با مشخصات آگهی مغایرت داشت چه کنیم؟</h3>
             <div className="grid md:grid-cols-3 gap-4">{risks.map(([title,impact,solution]) => <article key={title} className="rounded-2xl border border-slate-800 bg-slate-900/60 p-5 space-y-3"><h4 className="font-bold text-amber-200">{title}</h4><p className="text-sm leading-7 text-slate-300">{impact}</p><p className="text-sm leading-7 text-emerald-200"><strong>اقدام مناسب:</strong> {solution}</p></article>)}</div>
             <ul className="list-disc pr-5 space-y-2 text-sm leading-7 text-slate-300"><li>مغایرت را پیش از خروج و در محل تحویل به مسئول مربوط اعلام کنید.</li><li>شرح اختلاف، زمان، محل، شناسه پارتی و تصاویر مجاز را ثبت کنید.</li><li>از امضای عبارتی که تعداد یا وضعیت تحویل را خلاف واقع نشان می دهد خودداری کنید.</li><li>اگر اختلاف ماهیت فنی دارد، نظر کارشناس مستقل و واجد صلاحیت را جداگانه دریافت کنید.</li></ul>
           </section>
           <section className="space-y-4">
-            <h3 className="text-xl font-extrabold text-white">۸. نمونه متن کوتاه برای پیگیری تایید پرداخت و مجوز خروج</h3>
+            <h3 className="text-xl font-extrabold text-white">۸. نمونه درخواست پیگیری تایید پرداخت و مجوز خروج کالا</h3>
             <p className="text-sm leading-8 text-slate-300">این متن فقط الگوی شروع مکاتبه است. نسخه کامل تر و قابل ویرایش در نمونه های مرتبط قرار دارد.</p>
             <pre className="whitespace-pre-wrap rounded-2xl border border-slate-700 bg-slate-950 p-5 text-sm leading-8 text-slate-200 font-sans">{requestLines.join('\n')}</pre>
-            <div className="flex flex-wrap gap-3"><Link href="/samples/impounded-assets-payment-approval-release-request" className="rounded-xl border border-[#E5C158]/50 px-4 py-3 text-sm font-bold text-[#E5C158] hover:bg-[#E5C158]/10">مشاهده نمونه درخواست پیگیری پرداخت و مجوز خروج</Link><Link href="/samples/impounded-assets-handover-checklist" className="rounded-xl border border-slate-700 px-4 py-3 text-sm font-bold text-white hover:border-[#E5C158]/50">مشاهده چک لیست تحویل کالا</Link></div>
+            <div className="flex flex-wrap gap-3"><Link href="/samples/impounded-assets-payment-approval-release-request" className="rounded-xl border border-[#E5C158]/50 px-4 py-3 text-sm font-bold text-[#E5C158] hover:bg-[#E5C158]/10">نمونه درخواست پیگیری تایید پرداخت و صدور مجوز خروج کالا</Link><Link href="/samples/impounded-assets-handover-checklist" className="rounded-xl border border-slate-700 px-4 py-3 text-sm font-bold text-white hover:border-[#E5C158]/50">چک لیست تحویل کالای مزایده و ثبت مغایرت</Link></div>
+          </section>
+          <section className="space-y-5">
+            <h3 className="text-xl font-extrabold text-white">۹. بارگیری و حمل کالای برنده شده از انبار تا مقصد مورد نظر شما</h3>
+            <p className="text-sm leading-8 text-slate-300">پس از تکمیل تشریفات و صدور مجوز خروج، مرحله بعد انتقال مال از محل انبار به مقصدی است که شما تعیین می کنید. اگر امکان تامین خدمات در مبدا و مقصد وجود داشته باشد، نگارش یار می تواند هماهنگی بارگیری و حمل را متناسب با نوع مال، ابعاد، وزن، شرایط دسترسی و فاصله مسیر بررسی کند. این هماهنگی پس از مشخص شدن شرایط انبار، زمان مجاز خروج و توافق درباره هزینه و مسئولیت ها انجام می شود.</p>
+            <div className="grid sm:grid-cols-2 gap-4">
+              <div className="rounded-2xl border border-slate-700 bg-slate-900/70 p-5"><h4 className="font-bold text-white mb-2">حمل خودرو، ماشین آلات و محموله</h4><p className="text-sm leading-7 text-slate-300">برای خودرو، امکان بررسی و هماهنگی خودروبر یا وسیله مناسب حمل؛ برای ماشین آلات و کالاهای حجیم، بررسی نیاز به کامیون، تریلی، کفی یا وسیله متناسب با وزن و ابعاد مال انجام می شود.</p></div>
+              <div className="rounded-2xl border border-slate-700 bg-slate-900/70 p-5"><h4 className="font-bold text-white mb-2">تجهیزات بارگیری و تخلیه</h4><p className="text-sm leading-7 text-slate-300">در صورت نیاز، هماهنگی جرثقیل، لیفتراک، نیروی بارگیری و تجهیزات تخلیه بررسی می شود. ظرفیت و تناسب تجهیزات باید پیش از اعزام با مشخصات مال و شرایط محل تطبیق داده شود.</p></div>
+            </div>
+            <h4 className="font-bold text-white">هزینه بارگیری و حمل از انبار تا مقصد چگونه برآورد می شود؟</h4>
+            <p className="text-sm leading-8 text-slate-300">مبلغ نهایی به نوع و وزن مال، ابعاد و تعداد اقلام، فاصله انبار تا مقصد، نوع وسیله حمل، نیاز به جرثقیل یا لیفتراک، شرایط بارگیری و تخلیه و محدودیت های مسیر بستگی دارد. برای بررسی اولیه، نوع مال، محل دقیق انبار، مقصد، تصاویر یا مشخصات قابل اتکا و زمان مورد نظر را اعلام کنید تا امکان تامین خدمت و برآورد هزینه بررسی شود.</p>
+            <p className="text-sm leading-8 text-slate-300">هزینه خودروبر یا کامیون، جرثقیل و لیفتراک، بارگیری، تخلیه، عوارض مسیر و بیمه احتمالی جدا از حق الزحمه پیگیری اداری است. هیچ وسیله یا خدمت حملی پیش از بررسی امکان اجرا و توافق درباره مبلغ، زمان، بیمه و مسئولیت خسارت رزرو یا تضمین نمی شود.</p>
+            <ul className="grid sm:grid-cols-2 gap-3 text-sm leading-7 text-slate-200"><li className="rounded-xl border border-slate-800 bg-slate-900/60 p-4">هماهنگی خودروبر برای انتقال خودروی برنده شده</li><li className="rounded-xl border border-slate-800 bg-slate-900/60 p-4">هماهنگی کامیون یا تریلی برای کالا و ماشین آلات</li><li className="rounded-xl border border-slate-800 bg-slate-900/60 p-4">بررسی نیاز به جرثقیل، لیفتراک و تجهیزات بارگیری</li><li className="rounded-xl border border-slate-800 bg-slate-900/60 p-4">هماهنگی زمان خروج، بارگیری، مسیر و تحویل در مقصد</li></ul>
           </section>
           <section className="space-y-4">
-            <h3 className="text-xl font-extrabold text-white">۹. حدود خدمت، مراجعه حضوری و امنیت اطلاعات</h3>
+            <h3 className="text-xl font-extrabold text-white">۱۰. حدود خدمت، مراجعه حضوری و امنیت اطلاعات</h3>
             <p className="text-sm leading-8 text-slate-300">بررسی اسناد و تنظیم مکاتبه می تواند غیرحضوری انجام شود. مراجعه به انبار، حضور نماینده، بارگیری و حمل به شهر، محل نگهداری مال، ضوابط مرجع تحویل و امکان تامین نیروی محلی بستگی دارد؛ هر بخش پیش از شروع جداگانه بررسی و درباره هزینه و مسئولیت آن توافق می شود.</p>
             <p className="text-sm leading-8 text-slate-300">نگارش یار نماینده رسمی سازمان اموال تملیکی نیست. برای بررسی اولیه، آگهی، شناسه پارتی، رسید پرداخت و تصویر وضعیت کارتابل کافی است. رمز عبور، کد یکبارمصرف، اطلاعات کامل کارت بانکی یا توکن امضای دیجیتال را برای هیچ شخصی ارسال نکنید.</p>
           </section>
           <section className="rounded-2xl border border-slate-700 bg-[#0D1728] p-5 sm:p-7 space-y-3">
-            <h3 className="text-xl font-extrabold text-white">۱۰. پیش از پذیرش سفارش چه چیزی مشخص می شود؟</h3>
+            <h3 className="text-xl font-extrabold text-white">۱۱. پیش از پذیرش سفارش چه چیزی مشخص می شود؟</h3>
             <p className="text-sm leading-8 text-slate-300">پس از دریافت اطلاعات اولیه، موضوع قابل پیگیری، مرجع مخاطب، وضعیت پرداخت و مجوز، نیاز به مراجعه، حدود اختیار، هزینه و مدارک تکمیلی بررسی می شود. تا پیش از توافق روشن، تعهدی نسبت به مراجعه حضوری یا تحویل قطعی مال ایجاد نمی شود.</p>
-            <div className="flex flex-wrap gap-3"><Link href="/services/impounded-assets-auction" className="text-sm text-[#E5C158] underline underline-offset-4">خدمت ثبت نام و شرکت در مزایده اموال تملیکی</Link><Link href="/knowledge/government-auction-guide" className="text-sm text-[#E5C158] underline underline-offset-4">راهنمای جامع مزایده و سامانه ستاد ایران</Link><Link href="/services/government-auctions" className="text-sm text-[#E5C158] underline underline-offset-4">خدمات مزایده های دولتی</Link></div>
+            <div className="flex flex-wrap gap-3"><Link href="/samples/auctions" className="text-sm text-[#E5C158] underline underline-offset-4">بانک نمونه درخواست ها و راهنماهای مزایده</Link><Link href="/knowledge/government-auction-guide" className="text-sm text-[#E5C158] underline underline-offset-4">راهنمای مزایده های دولتی و سامانه ستاد ایران</Link><Link href="/services/government-auctions" className="text-sm text-[#E5C158] underline underline-offset-4">خدمات ثبت نام و پیشنهاد قیمت در سامانه ستاد</Link></div>
           </section>
           <section className="rounded-2xl border border-[#E5C158]/30 bg-[#E5C158]/5 p-6 sm:p-8 text-center space-y-3">
             <h3 className="text-xl sm:text-2xl font-black text-white">برای بررسی پرونده تحویل کالای مزایده درخواست ثبت کنید</h3>
