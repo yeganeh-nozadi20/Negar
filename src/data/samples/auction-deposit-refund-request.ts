@@ -134,19 +134,19 @@ export const sampleAuctionDepositRefundRequestData: SampleLandingData = {
 
   relatedServices: [
     {
-      title: 'خدمات همراهی در ثبت نام و شرکت در مزایده قضایی',
+      title: 'خدمات ثبت نام و شرکت در مزایده قضایی',
       href: '/services/judiciary-auction',
       desc: 'بررسی آگهی و همراهی در مراحل ثبت نام و شرکت در مزایده قضایی با تایید متقاضی.',
       badge: 'مزایده قضایی',
     },
     {
-      title: 'راهنمای مزایده های دولتی و ثبت نام در سامانه ستاد ایران',
+      title: 'خدمات مزایده دولتی و سامانه ستاد ایران',
       href: '/services/government-auctions',
       desc: 'بررسی آگهی های دولتی و شناخت مراحل شرکت در مزایده های ارجاع شده به سامانه ستاد.',
       badge: 'ستاد ایران',
     },
     {
-      title: 'راهنمای جستجو و شرکت در مزایده اموال تملیکی',
+      title: 'راهنمای شرکت در مزایده اموال تملیکی',
       href: '/services/impounded-assets-auction',
       desc: 'راهنمای جستجو و شرکت در مزایده کالاها و اموال تملیکی بر اساس آگهی مربوط.',
       badge: 'اموال تملیکی',
@@ -161,7 +161,7 @@ export const sampleAuctionDepositRefundRequestData: SampleLandingData = {
       badge: 'ابطال مزایده',
     },
     {
-      title: 'نمونه درخواست انتقال سند رسمی پس از برنده شدن در مزایده',
+      title: 'نمونه درخواست انتقال سند رسمی پس از مزایده',
       href: '/samples/auction-deed-transfer-request',
       desc: 'الگوی درخواست برنده مزایده برای صدور دستور انتقال سند رسمی ملک.',
       badge: 'انتقال سند',
@@ -170,13 +170,13 @@ export const sampleAuctionDepositRefundRequestData: SampleLandingData = {
 
   relatedArticles: [
     {
-      title: 'بانک نمونه درخواست ها و راهنماهای انواع مزایده',
+      title: 'بانک نمونه درخواست و راهنمای مزایده',
       href: '/samples/auctions',
       desc: 'دسترسی به نمونه اسناد و راهنماهای مزایده قضایی، دولتی و اموال تملیکی.',
       badge: 'هاب مزایده',
     },
     {
-      title: 'راهنمای مزایده قضایی؛ مشاهده آگهی و مراحل شرکت',
+      title: 'راهنمای مشاهده آگهی و شرکت در مزایده قضایی',
       href: '/knowledge/government-auction-guide',
       desc: 'شناخت مرجع برگزارکننده، بررسی آگهی و آشنایی با مراحل شرکت در مزایده قضایی.',
       badge: 'راهنمای مرجع',

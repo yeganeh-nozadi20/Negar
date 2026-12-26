@@ -71,10 +71,10 @@ export async function generateMetadata({
         }
       : slug === 'auction-deposit-refund-request'
       ? {
-          url: 'https://www.negaresh-yar.ir/images/auction-deposit-refund-request.webp',
+          url: 'https://www.negaresh-yar.ir/images/auction-deposit-refund-sample.webp',
           width: 1600,
           height: 900,
-          alt: 'درخواست برگشت پول مزایده و استرداد سپرده در کنار رسید بانکی، سند مزایده و تایید انتقال وجه',
+          alt: 'تصویر شاخص درخواست استرداد سپرده مزایده با چکش حراج، سند حقوقی، رسید بانکی و شماره تماس نگارش یار',
           type: 'image/webp',
         }
       : slug === 'auction-deed-transfer-request'
@@ -235,10 +235,10 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
         }
       : slug === 'auction-deposit-refund-request'
       ? {
-          url: 'https://www.negaresh-yar.ir/images/auction-deposit-refund-request.webp',
+          url: 'https://www.negaresh-yar.ir/images/auction-deposit-refund-sample.webp',
           width: 1600,
           height: 900,
-          alt: 'درخواست برگشت پول مزایده و استرداد سپرده در کنار رسید بانکی، سند مزایده و تایید انتقال وجه',
+          alt: 'تصویر شاخص درخواست استرداد سپرده مزایده با چکش حراج، سند حقوقی، رسید بانکی و شماره تماس نگارش یار',
         }
       : slug === 'auction-deed-transfer-request'
       ? {
@@ -466,8 +466,8 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
       {slug === 'auction-deposit-refund-request' && (
         <figure className="mx-auto mt-4 w-full max-w-6xl px-4">
           <Image
-            src="/images/auction-deposit-refund-request.webp"
-            alt="درخواست برگشت پول مزایده و استرداد سپرده در کنار رسید بانکی، سند مزایده و تایید انتقال وجه"
+            src="/images/auction-deposit-refund-sample.webp"
+            alt="تصویر شاخص درخواست استرداد سپرده مزایده با چکش حراج، سند حقوقی، رسید بانکی و شماره تماس نگارش یار"
             width={1600}
             height={900}
             priority
