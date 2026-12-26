@@ -69,6 +69,14 @@ export async function generateMetadata({
           alt: 'تصویر شاخص ابطال مزایده اجرای احکام با چکش حراج، اسناد حقوقی، کلید ملک و شماره تماس ۰۹۹۱۵۱۴۷۷۸۹',
           type: 'image/webp',
         }
+      : slug === 'auction-deposit-refund-request'
+      ? {
+          url: 'https://www.negaresh-yar.ir/images/auction-deposit-refund-request.webp',
+          width: 1600,
+          height: 900,
+          alt: 'درخواست برگشت پول مزایده و استرداد سپرده در کنار رسید بانکی، سند مزایده و تایید انتقال وجه',
+          type: 'image/webp',
+        }
       : null;
 
   return {
@@ -216,6 +224,13 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
           width: 1600,
           height: 900,
           alt: 'تصویر شاخص ابطال مزایده اجرای احکام با چکش حراج، اسناد حقوقی، کلید ملک و شماره تماس ۰۹۹۱۵۱۴۷۷۸۹',
+        }
+      : slug === 'auction-deposit-refund-request'
+      ? {
+          url: 'https://www.negaresh-yar.ir/images/auction-deposit-refund-request.webp',
+          width: 1600,
+          height: 900,
+          alt: 'درخواست برگشت پول مزایده و استرداد سپرده در کنار رسید بانکی، سند مزایده و تایید انتقال وجه',
         }
       : null;
 
@@ -425,6 +440,19 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
           <Image
             src="/images/auction-cancellation-objection.webp"
             alt="تصویر شاخص ابطال مزایده اجرای احکام با چکش حراج، اسناد حقوقی، کلید ملک و شماره تماس ۰۹۹۱۵۱۴۷۷۸۹"
+            width={1600}
+            height={900}
+            priority
+            sizes="(max-width: 768px) 100vw, 1152px"
+            className="h-auto w-full rounded-2xl object-cover"
+          />
+        </figure>
+      )}
+      {slug === 'auction-deposit-refund-request' && (
+        <figure className="mx-auto mt-4 w-full max-w-6xl px-4">
+          <Image
+            src="/images/auction-deposit-refund-request.webp"
+            alt="درخواست برگشت پول مزایده و استرداد سپرده در کنار رسید بانکی، سند مزایده و تایید انتقال وجه"
             width={1600}
             height={900}
             priority
