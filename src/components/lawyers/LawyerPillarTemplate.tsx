@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import { motion, AnimatePresence } from 'motion/react';
 import { Container } from '@/components/ui/container';
@@ -132,6 +133,7 @@ export function LawyerPillarTemplate() {
         name: 'معرفی وکیل منصف | انتخاب وکیل متناسب با پرونده',
         description:
           'برای انتخاب وکیل متناسب با پرونده، اعتبار پروانه، تجربه مرتبط و شفافیت حق الوکاله را بررسی کنید. برای بررسی امکان معرفی، شهر و موضوع پرونده را اعلام کنید.',
+        dateModified: '2026-12-27',
         inLanguage: 'fa-IR',
         isPartOf: { '@id': websiteId },
         about: { '@id': organizationId },
@@ -280,6 +282,17 @@ export function LawyerPillarTemplate() {
               </li>
             </ol>
           </nav>
+
+          <div className="relative mb-8 aspect-[16/7] w-full overflow-hidden rounded-2xl border border-slate-800 shadow-xl shadow-black/30">
+            <Image
+              src="/images/lawyer-referral-hero.webp"
+              alt="میز کار وکیل با ترازوی عدالت و پرونده های حقوقی در دفتر حقوقی"
+              fill
+              priority
+              sizes="(max-width: 768px) 100vw, 1200px"
+              className="object-cover"
+            />
+          </div>
 
           <div className="max-w-4xl space-y-6">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#E5C158]/10 border border-[#E5C158]/30 text-[#E5C158] text-xs sm:text-sm font-bold">
@@ -611,13 +624,13 @@ export function LawyerPillarTemplate() {
                   href="/services/legal-brief"
                   className="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold transition-colors"
                 >
-                  سفارش تنظیم لایحه
+                  تنظیم تخصصی لایحه دفاعیه
                 </Link>
                 <Link
                   href="/services/petition-writing"
                   className="px-4 py-2 rounded-xl bg-[#E5C158] hover:bg-[#d4af37] text-slate-950 font-black transition-colors"
                 >
-                  تنظیم دادخواست
+                  تنظیم دادخواست حقوقی
                 </Link>
               </div>
             </div>
@@ -704,13 +717,13 @@ export function LawyerPillarTemplate() {
                     <MapPin className="w-4 h-4 text-slate-500 group-hover:text-[#E5C158] transition-colors" />
                   </div>
                   <h3 className="text-lg font-bold text-white group-hover:text-[#E5C158] transition-colors">
-                    وکیل منصف در {c.city}
+                    راهنمای انتخاب وکیل در {c.city}
                   </h3>
                   <p className="text-xs text-slate-300 leading-relaxed">
                     {c.desc}
                   </p>
                   <div className="pt-2 text-xs text-[#E5C158] font-bold flex items-center gap-1">
-                    <span>مشاهده راهنمای وکیل {c.city}</span>
+                    <span>مطالعه راهنمای محلی {c.city}</span>
                     <ChevronLeft className="w-3.5 h-3.5" />
                   </div>
                 </Link>
@@ -754,7 +767,7 @@ export function LawyerPillarTemplate() {
                 >
                   <div className="flex items-center justify-between mb-1">
                     <span className="text-xs font-bold text-white group-hover:text-[#E5C158] transition-colors">
-                      وکیل در {city.city}
+                      راهنمای انتخاب وکیل در {city.city}
                     </span>
                     <MapPin className="w-3.5 h-3.5 text-slate-500 group-hover:text-[#E5C158] transition-colors shrink-0" />
                   </div>
@@ -917,7 +930,7 @@ export function LawyerPillarTemplate() {
                 href="/lawyer-partnership"
                 className="px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs sm:text-sm font-bold transition-colors shrink-0 shadow-lg shadow-blue-900/30"
               >
-                ثبت اطلاعات و فرم همکاری وکلا
+                فرم همکاری وکلای دادگستری
               </Link>
             </div>
           </section>
@@ -928,6 +941,10 @@ export function LawyerPillarTemplate() {
           <section className="max-w-4xl mx-auto">
             <LawyerMessengerCTA variant="bottom" />
           </section>
+
+          <p className="text-center text-xs text-slate-500">
+            آخرین به روزرسانی: <time dateTime="2026-12-27">۶ دی ۱۴۰۵</time>
+          </p>
         </Container>
       </main>
 

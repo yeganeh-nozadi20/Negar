@@ -27,6 +27,26 @@ export const metadata: Metadata = {
     siteName: 'نگارش یار',
     locale: 'fa_IR',
     type: 'website',
+    images: [
+      {
+        url: 'https://www.negaresh-yar.ir/images/lawyer-referral-hero.webp',
+        width: 1376,
+        height: 768,
+        alt: 'میز کار وکیل با ترازوی عدالت و پرونده های حقوقی در دفتر حقوقی',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'معرفی وکیل منصف | انتخاب وکیل متناسب با پرونده',
+    description:
+      'برای انتخاب وکیل متناسب با پرونده، اعتبار پروانه، تجربه مرتبط و شفافیت حق الوکاله را بررسی کنید. برای بررسی امکان معرفی، شهر و موضوع پرونده را اعلام کنید.',
+    images: [
+      {
+        url: 'https://www.negaresh-yar.ir/images/lawyer-referral-hero.webp',
+        alt: 'میز کار وکیل با ترازوی عدالت و پرونده های حقوقی در دفتر حقوقی',
+      },
+    ],
   },
 };
 

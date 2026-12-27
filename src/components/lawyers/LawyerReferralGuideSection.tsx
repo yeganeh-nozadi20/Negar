@@ -135,7 +135,7 @@ export function LawyerReferralGuideSection() {
  href="/samples"
  className="text-xs text-[#E5C158] hover:underline flex items-center gap-1 font-bold"
  >
- <span>مشاهده همه</span>
+ <span>مشاهده همه نمونه اسناد حقوقی</span>
  <ChevronLeft className="w-3.5 h-3.5" />
  </Link>
  </div>
@@ -171,7 +171,7 @@ export function LawyerReferralGuideSection() {
  href="/knowledge"
  className="text-xs text-[#E5C158] hover:underline flex items-center gap-1 font-bold"
  >
- <span>پایگاه دانش</span>
+ <span>مطالعه راهنماهای حقوقی</span>
  <ChevronLeft className="w-3.5 h-3.5" />
  </Link>
  </div>
