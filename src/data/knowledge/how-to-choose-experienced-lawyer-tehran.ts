@@ -26,12 +26,19 @@ export const howToChooseExperiencedLawyerTehranMetadata: Metadata = {
     siteName: 'نگارش یار',
     locale: 'fa_IR',
     type: 'article',
+    images: [{
+      url: '/images/experienced-lawyer-tehran-hero.webp',
+      width: 640,
+      height: 360,
+      alt: 'راهنمای انتخاب وکیل با تجربه در تهران؛ تصویر دفتر کار حقوقی در تهران',
+    }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'وکیل با تجربه در تهران؛ راهنمای انتخاب و بررسی سوابق',
     description:
       'برای انتخاب وکیل با تجربه در تهران، سابقه پروانه، تخصص در پرونده مشابه، شیوه ارزیابی مدارک و شفافیت قرارداد را با این راهنمای کاربردی بررسی کنید.',
+    images: ['/images/experienced-lawyer-tehran-hero.webp'],
   },
 };
 
@@ -45,6 +52,12 @@ export const howToChooseExperiencedLawyerTehranData: KnowledgeArticleData = {
   readTime: '۱۰ دقیقه مطالعه',
   lastUpdated: '۷ دی ۱۴۰۵',
   dateModified: '2026-12-28',
+  featuredImage: {
+    url: '/images/experienced-lawyer-tehran-hero.webp',
+    width: 640,
+    height: 360,
+    alt: 'راهنمای انتخاب وکیل با تجربه در تهران؛ تصویر دفتر کار حقوقی در تهران',
+  },
   heroTrustChips: [
     'معیارهای رسمی احراز سابقه و اعتبار پروانه',
     'چک لیست ۱۰ سوال کلیدی جلسه نخست مشاوره',
