@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import { motion, AnimatePresence } from 'motion/react';
 import { Container } from '@/components/ui/container';
@@ -181,6 +182,23 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
               {cityData.intro}
             </p>
 
+            {cityData.heroImage && (
+              <figure className="mb-6 overflow-hidden rounded-2xl border border-slate-800 bg-slate-900">
+                <Image
+                  src={cityData.heroImage}
+                  alt={cityData.heroImageAlt || `راهنمای انتخاب وکیل در ${cityData.city}`}
+                  width={1200}
+                  height={630}
+                  priority
+                  sizes="(max-width: 768px) 100vw, 896px"
+                  className="h-auto w-full object-cover"
+                />
+              </figure>
+            )}
+            {cityData.lastUpdated && (
+              <p className="mb-6 text-xs text-slate-400">آخرین بروزرسانی: {cityData.lastUpdated}</p>
+            )}
+
             {/* Direct Answer Box (Optimized for Quick Answer & AI Overviews) */}
             {cityData.directAnswer && (
               <div className="rounded-2xl border border-emerald-500/30 bg-emerald-950/20 p-5 sm:p-6 mb-8 backdrop-blur-sm shadow-sm">
@@ -291,7 +309,7 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
                         rel="noopener noreferrer"
                         className="inline-flex items-center justify-center rounded-xl border border-[#E5C158]/40 bg-[#E5C158]/10 px-4 py-2.5 text-xs sm:text-sm font-bold text-[#E5C158] transition-colors hover:bg-[#E5C158]/20"
                       >
-                        مشاهده تربت حیدریه در گوگل مپ
+                        مشاهده {cityData.city} در گوگل مپ
                       </a>
                       {cityData.courthouseMapsQuery && (
                         <a
@@ -300,7 +318,7 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
                           rel="noopener noreferrer"
                           className="inline-flex items-center justify-center rounded-xl border border-slate-700 bg-slate-800 px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-200 transition-colors hover:border-slate-500"
                         >
-                          جستجوی دادگستری تربت حیدریه در نقشه
+                          جستجوی دادگستری {cityData.city} در نقشه
                         </a>
                       )}
                     </div>
@@ -315,10 +333,10 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
                 <section id="local-judicial-resources" className="space-y-6" aria-labelledby="local-resources-heading">
                   <div className="space-y-2">
                     <h2 id="local-resources-heading" className="text-xl sm:text-2xl font-bold text-white">
-                      نشانی مراکز قضایی، انتظامی و دفاتر خدمات در تربت حیدریه
+                      نشانی مجتمع های قضایی و مراکز خدمات در {cityData.city}
                     </h2>
                     <p className="text-sm text-slate-300 leading-8">
-                      برای پیدا کردن دادگستری، دادسرا، مراکز انتظامی، دفاتر خدمات الکترونیک قضایی و پلیس +۱۰، از فهرست زیر و لینک نقشه هر مرکز استفاده کنید.
+                      برای یافتن برخی مجتمع های قضایی و مراکز خدمات مرتبط در {cityData.city}، نشانی، شماره تماس و لینک نقشه را بررسی کنید. مرجع رسیدگی و شعبه پرونده را فقط از روی ابلاغیه یا سامانه رسمی پیگیری کنید.
                     </p>
                   </div>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">

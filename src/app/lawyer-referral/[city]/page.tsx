@@ -47,6 +47,16 @@ export async function generateMetadata({
       siteName: 'نگارش یار',
       locale: 'fa_IR',
       type: 'article',
+      images: cityData.heroImage ? [{
+        url: `${baseUrl}${cityData.heroImage}`,
+        width: 1200,
+        height: 630,
+        alt: cityData.heroImageAlt || `راهنمای انتخاب وکیل در ${cityData.city}`,
+      }] : undefined,
+    },
+    twitter: {
+      card: cityData.heroImage ? 'summary_large_image' : 'summary',
+      images: cityData.heroImage ? [`${baseUrl}${cityData.heroImage}`] : undefined,
     },
   };
 }
