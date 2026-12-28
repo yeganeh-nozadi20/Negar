@@ -2,8 +2,8 @@ import { Metadata } from 'next';
 import { KnowledgeArticleData } from './types';
 
 const canonicalUrl = 'https://www.negaresh-yar.ir/knowledge/lawyer-in-gisha-tehran-courts-guide';
-const pageTitle = 'بهترین وکیل در گیشا؛ راهنمای انتخاب وکیل ملکی و دادگاه های غرب تهران';
-const pageDescription = 'برای انتخاب بهترین وکیل در گیشا و وکیل ملکی در غرب تهران، تخصص در نوع دعوا، تجربه مرتبط، اعتبار پروانه و قرارداد حق الوکاله را بسنجید؛ نکات صلاحیت دادگاه و مدارک لازم.';
+const pageTitle = 'بهترین وکیل ملکی در گیشا؛ راهنمای انتخاب وکیل';
+const pageDescription = 'برای انتخاب بهترین وکیل ملکی در گیشا یا وکیل در غرب تهران، تخصص، تجربه مرتبط، اعتبار پروانه و قرارداد حق الوکاله را بسنجید؛ نکات دادگاه و مدارک لازم.';
 
 export const lawyerInGishaTehranCourtsGuideMetadata: Metadata = {
   title: pageTitle,
@@ -35,7 +35,7 @@ export const lawyerInGishaTehranCourtsGuideData: KnowledgeArticleData = {
   slug: 'lawyer-in-gisha-tehran-courts-guide',
   category: 'راهنمای انتخاب وکیل',
   badge: 'راهنمای محلی انتخاب وکیل در گیشا',
-  h1Title: 'چگونه بهترین وکیل در گیشا را انتخاب کنیم؟ راهنمای وکیل ملکی و دادگاه های غرب تهران',
+  h1Title: 'بهترین وکیل در گیشا را چگونه انتخاب کنیم؟ معیارهای انتخاب وکیل ملکی',
   heroSubtitle: 'راهنمای بی طرفانه انتخاب وکیل در گیشا و غرب تهران؛ معیارهای سنجش تجربه در دعاوی ملکی، استعلام پروانه، قرارداد وکالت و تشخیص مرجع قضایی. این صفحه فهرست رتبه بندی یا معرفی تاییدنشده وکلا نیست.',
   readTime: '۱۰ دقیقه مطالعه',
   lastUpdated: '۱۴۰۵/۱۰/۰۸',
