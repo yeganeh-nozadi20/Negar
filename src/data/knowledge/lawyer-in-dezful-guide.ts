@@ -55,7 +55,7 @@ export const lawyerInDezfulGuideData: KnowledgeArticleData = {
   lastUpdated: '۸ دی ۱۴۰۵',
   dateModified: '2026-12-29',
   featuredImage: {
-    url: '/images/lawyer-in-dezful-guide-hero.webp',
+    url: 'https://www.negaresh-yar.ir/images/lawyer-in-dezful-guide-hero.webp',
     width: 1200,
     height: 630,
     alt: 'راهنمای انتخاب وکیل در دزفول؛ پرونده حقوقی در پیش زمینه و پل قدیم دزفول در پس زمینه',
