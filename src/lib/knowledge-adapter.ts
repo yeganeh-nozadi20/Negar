@@ -241,7 +241,8 @@ function splitBodyIntoParagraphs(bodyText: string): string[] {
 
 export function adaptArticleToKnowledgeData(article: Article): KnowledgeArticleData {
   const staticMatch = ALL_KNOWLEDGE_ARTICLES.find((s) => s.slug === article.slug);
-  const isStaticNewer = isStaticArticleNewer(staticMatch?.dateModified, article.updatedAt);
+  const forceStaticArticleData = article.slug === 'lawyer-in-dezful-guide';
+  const isStaticNewer = forceStaticArticleData || isStaticArticleNewer(staticMatch?.dateModified, article.updatedAt);
 
   // Parse sections from content string
   const rawContent = article.content || '';
