@@ -40,6 +40,9 @@ export interface LawyerCityData {
   practicalAdvice?: string;
   googleMapsQuery?: string;
   courthouseMapsQuery?: string;
+  heroImage?: string;
+  heroImageAlt?: string;
+  lastUpdated?: string;
   localResources?: LocalOfficeResource[];
   commonLegalNeeds: CommonLegalNeed[];
   faqs: LawyerFaqItem[];
