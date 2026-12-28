@@ -8,8 +8,8 @@ export const howToSearchAndVerifyLawyerGuideData: KnowledgeArticleData = {
   h1Title: 'جستجوی وکیل و استعلام پروانه وکالت با نام یا شماره پروانه',
   heroSubtitle: 'راهنمای جستجوی وکیل در سامانه های رسمی ICBar، حامی وکیل و مرکز وکلای قوه قضائیه؛ با روش جستجو بر اساس نام، نام خانوادگی یا شماره پروانه و نکات بررسی اعتبار و تطبیق هویت وکیل.',
   readTime: '۱۲ دقیقه مطالعه',
-  lastUpdated: '۷ دی ۱۴۰۵',
-  dateModified: '2026-12-28',
+  lastUpdated: '۸ دی ۱۴۰۵',
+  dateModified: '2026-12-29',
   featuredImage: {
     url: '/images/lawyer-search-license-verification-hero.webp',
     width: 1200,
@@ -240,6 +240,12 @@ export const howToSearchAndVerifyLawyerGuideData: KnowledgeArticleData = {
       href: '/knowledge/how-to-choose-experienced-lawyer-tehran',
       desc: 'بررسی سابقه، تخصص در پرونده مشابه و قرارداد؛ پس از احراز اعتبار پروانه وکیل.',
       category: 'انتخاب وکیل',
+    },
+    {
+      title: 'راهنمای انتخاب وکیل ملکی در گیشا و غرب تهران',
+      href: '/knowledge/lawyer-in-gisha-tehran-courts-guide',
+      desc: 'معیارهای انتخاب وکیل ملکی، بررسی صلاحیت دادگاه و دسترسی به نقشه و مراجع محلی گیشا.',
+      category: 'راهنمای محلی',
     },
   ],
 
