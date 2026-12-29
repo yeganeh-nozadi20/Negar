@@ -380,7 +380,7 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
                     <Briefcase className="w-4 h-4" />
                   </div>
                   <h2 className="text-xl sm:text-2xl font-bold text-white">
-                    مهم ترین زمینه های دعاوی قضایی در {cityData.city}
+                    {cityData.commonLegalNeedsTitle || `مهم ترین زمینه های دعاوی قضایی در ${cityData.city}`}
                   </h2>
                 </div>
 
