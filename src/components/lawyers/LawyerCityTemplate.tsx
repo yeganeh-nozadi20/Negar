@@ -30,6 +30,12 @@ interface LawyerCityTemplateProps {
   cityData: LawyerCityData;
 }
 
+const normalizePhoneForTel = (phone: string) =>
+  phone
+    .replace(/[۰-۹]/g, (digit) => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(digit)))
+    .replace(/[٠-٩]/g, (digit) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(digit)))
+    .replace(/[^0-9+]/g, '');
+
 export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
@@ -356,7 +362,7 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
                         <p className="text-sm text-slate-300 leading-7">{resource.address}</p>
                         {resource.phone && (
                           <p className="text-sm text-slate-300">
-                            تلفن: <a href={`tel:${resource.phone.replace(/[^0-9+]/g, '')}`} className="text-[#E5C158] hover:underline">{resource.phone}</a>
+                            تلفن: <a href={`tel:${normalizePhoneForTel(resource.phone)}`} className="text-[#E5C158] hover:underline">{resource.phone}</a>
                           </p>
                         )}
                         {resource.note && <p className="text-xs text-amber-200/80 leading-6">{resource.note}</p>}
