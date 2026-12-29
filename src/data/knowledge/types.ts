@@ -33,6 +33,7 @@ export interface KnowledgeArticleData {
     width?: number;
     height?: number;
     alt?: string;
+    caption?: string;
   };
 
   // Direct clear answer in first paragraph (SEO Feature Snippet optimized)
