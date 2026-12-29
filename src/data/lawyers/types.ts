@@ -36,6 +36,7 @@ export interface LawyerCityData {
   h1: string;
   intro: string;
   directAnswer: string;
+  commonLegalNeedsTitle?: string;
   localJudicialContext?: string;
   practicalAdvice?: string;
   googleMapsQuery?: string;
