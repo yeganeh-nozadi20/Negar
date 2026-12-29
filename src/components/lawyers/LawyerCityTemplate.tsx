@@ -406,6 +406,53 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
                 </div>
               </section>
 
+              {cityData.seoContentSections?.map((section, sectionIndex) => (
+                <section
+                  key={section.title}
+                  aria-labelledby={`city-seo-section-${sectionIndex}`}
+                  className="space-y-5"
+                >
+                  <div className="space-y-3">
+                    <h2
+                      id={`city-seo-section-${sectionIndex}`}
+                      className="text-xl sm:text-2xl font-bold text-white"
+                    >
+                      {section.title}
+                    </h2>
+                    {section.intro && (
+                      <p className="text-sm sm:text-base text-slate-300 leading-8">
+                        {section.intro}
+                      </p>
+                    )}
+                  </div>
+                  <div className="space-y-5">
+                    {section.subsections.map((subsection) => (
+                      <article
+                        key={subsection.title}
+                        className="rounded-xl border border-slate-800 bg-slate-900/40 p-5 space-y-3"
+                      >
+                        <h3 className="text-base sm:text-lg font-bold text-white">
+                          {subsection.title}
+                        </h3>
+                        <p className="text-sm text-slate-300 leading-8">
+                          {subsection.body}
+                        </p>
+                        {subsection.details?.map((detail) => (
+                          <div key={detail.title} className="border-r-2 border-[#E5C158]/40 pr-4 space-y-1.5">
+                            <h4 className="text-sm font-bold text-amber-200">
+                              {detail.title}
+                            </h4>
+                            <p className="text-sm text-slate-300 leading-8">
+                              {detail.body}
+                            </p>
+                          </div>
+                        ))}
+                      </article>
+                    ))}
+                  </div>
+                </section>
+              ))}
+
               {/* Tehran Specific Specialized Guide Section */}
               {cityData.slug === 'tehran' && <TehranLawyerGuideSection />}
 

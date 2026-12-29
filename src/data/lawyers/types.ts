@@ -9,6 +9,23 @@ export interface LawyerFaqItem {
   a: string;
 }
 
+export interface LawyerCitySeoContentDetail {
+  title: string;
+  body: string;
+}
+
+export interface LawyerCitySeoContentSubsection {
+  title: string;
+  body: string;
+  details?: LawyerCitySeoContentDetail[];
+}
+
+export interface LawyerCitySeoContentSection {
+  title: string;
+  intro?: string;
+  subsections: LawyerCitySeoContentSubsection[];
+}
+
 export interface RelatedItem {
   title: string;
   href: string;
@@ -37,6 +54,7 @@ export interface LawyerCityData {
   intro: string;
   directAnswer: string;
   commonLegalNeedsTitle?: string;
+  seoContentSections?: LawyerCitySeoContentSection[];
   localJudicialContext?: string;
   practicalAdvice?: string;
   googleMapsQuery?: string;
