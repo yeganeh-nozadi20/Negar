@@ -333,8 +333,8 @@ export const corporateSelfServicePortalData: KnowledgeArticleData = {
 };
 
 export const corporateSelfServicePortalMetadata: KnowledgeMetadata = {
-  title: 'سامانه خودکاربری اشخاص حقوقی؛ ورود به عدل ایران | نگارش یار',
-  description: 'راهنمای سامانه خودکاربری اشخاص حقوقی در عدل ایران؛ ورود با شناسه ملی، احراز سمت، ثبت دادخواست و ارسال لایحه شرکت ها را گام به گام بخوانید. نگارش یار',
+  title: 'سامانه خودکاربری اشخاص حقوقی ثنا؛ ورود به عدل ایران | نگارش یار',
+  description: 'راهنمای سامانه خودکاربری اشخاص حقوقی ثنا در عدل ایران؛ ورود، احراز سمت مدیرعامل، مدارک لازم، ثبت دادخواست و ارسال لایحه شرکت ها. نگارش یار',
   keywords: [
     'سامانه خودکاربری اشخاص حقوقی',
     'خودکاربری اشخاص حقوقی',
@@ -353,8 +353,8 @@ export const corporateSelfServicePortalMetadata: KnowledgeMetadata = {
     canonical: 'https://www.negaresh-yar.ir/knowledge/corporate-self-service-portal',
   },
   openGraph: {
-    title: 'سامانه خودکاربری اشخاص حقوقی؛ ورود به عدل ایران | نگارش یار',
-    description: 'راهنمای سامانه خودکاربری اشخاص حقوقی در عدل ایران؛ ورود با شناسه ملی، احراز سمت، ثبت دادخواست و ارسال لایحه شرکت ها را گام به گام بخوانید. نگارش یار',
+    title: 'سامانه خودکاربری اشخاص حقوقی ثنا؛ ورود به عدل ایران | نگارش یار',
+    description: 'راهنمای سامانه خودکاربری اشخاص حقوقی ثنا در عدل ایران؛ ورود، احراز سمت مدیرعامل، مدارک لازم، ثبت دادخواست و ارسال لایحه شرکت ها. نگارش یار',
     url: 'https://www.negaresh-yar.ir/knowledge/corporate-self-service-portal',
     siteName: 'نگارش یار',
     type: 'article',
