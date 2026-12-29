@@ -43,7 +43,7 @@ export const corporateSelfServicePortalData: KnowledgeArticleData = {
     { id: 'corporate-authority', title: '۵. احراز سمت و امضای مجاز در کارتابل اشخاص حقوقی' },
     { id: 'corporate-troubleshooting', title: '۶. خطاهای رایج ورود و ثبت درخواست' },
     { id: 'corporate-account-boundary', title: '۷. تفاوت ثنای شرکت با حساب شخصی مدیرعامل' },
-    { id: 'faqs', title: '۸. پرسش های متداول درباره سامانه خودکاربری اشخاص حقوقی' },
+    { id: 'faq-section', title: '۸. پرسش های متداول درباره سامانه خودکاربری اشخاص حقوقی' },
   ],
 
   sections: [
