@@ -275,6 +275,7 @@ export function KnowledgeArticleTemplate({ data }: { data: KnowledgeArticleData 
       url: data.featuredImage?.url || 'https://www.negaresh-yar.ir/og-image.png',
       width: data.featuredImage?.width || 1200,
       height: data.featuredImage?.height || 675,
+      caption: data.featuredImage?.caption,
     },
     inLanguage: 'fa-IR',
     mainEntityOfPage: {
@@ -564,17 +565,23 @@ export function KnowledgeArticleTemplate({ data }: { data: KnowledgeArticleData 
 
           {/* FEATURED IMAGE */}
           {data.featuredImage && (
-            <div className="relative w-full rounded-2xl overflow-hidden border border-slate-800 shadow-2xl bg-slate-900 mb-8">
+            <figure className="w-full rounded-2xl overflow-hidden border border-slate-800 shadow-2xl bg-slate-900 mb-8">
               <Image
                 src={data.featuredImage.url.replace(/^https?:\/\/(?:www\.)?negaresh-yar\.ir/, '')}
                 alt={data.featuredImage.alt || data.h1Title}
                 width={data.featuredImage.width || 1200}
                 height={data.featuredImage.height || 675}
+                sizes="(max-width: 1023px) 100vw, 760px"
                 className="w-full h-auto object-cover max-h-[460px]"
                 priority
                 referrerPolicy="no-referrer"
               />
-            </div>
+              {data.featuredImage.caption && (
+                <figcaption className="px-4 py-3 text-xs md:text-sm text-slate-300 bg-slate-950/80 leading-relaxed">
+                  {data.featuredImage.caption}
+                </figcaption>
+              )}
+            </figure>
           )}
 
           {/* A. QUICK FEATURED ANSWER BOX (SEO FEATURED SNIPPET) */}
