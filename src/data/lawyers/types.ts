@@ -65,6 +65,7 @@ export interface LawyerCityData {
   localResources?: LocalOfficeResource[];
   commonLegalNeeds: CommonLegalNeed[];
   faqs: LawyerFaqItem[];
+  enableLawyerReferral?: boolean;
   messengerMessage: string;
   relatedServices: RelatedItem[];
   relatedSamples: RelatedItem[];

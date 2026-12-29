@@ -30,6 +30,12 @@ interface LawyerCityTemplateProps {
   cityData: LawyerCityData;
 }
 
+const normalizePhoneForTel = (phone: string) =>
+  phone
+    .replace(/[۰-۹]/g, (digit) => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(digit)))
+    .replace(/[٠-٩]/g, (digit) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(digit)))
+    .replace(/[^0-9+]/g, '');
+
 export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
@@ -218,6 +224,8 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
               </div>
             )}
 
+          {cityData.enableLawyerReferral !== false && (
+            <>
             {/* Value Props Row */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-8">
               <div className="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-slate-900/60 border border-slate-800 text-xs text-slate-300">
@@ -240,6 +248,8 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
               customMessage={cityData.messengerMessage}
               variant="top"
             />
+            </>
+          )}
           </div>
         </Container>
       </header>
@@ -352,7 +362,7 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
                         <p className="text-sm text-slate-300 leading-7">{resource.address}</p>
                         {resource.phone && (
                           <p className="text-sm text-slate-300">
-                            تلفن: <a href={`tel:${resource.phone.replace(/[^0-9+]/g, '')}`} className="text-[#E5C158] hover:underline">{resource.phone}</a>
+                            تلفن: <a href={`tel:${normalizePhoneForTel(resource.phone)}`} className="text-[#E5C158] hover:underline">{resource.phone}</a>
                           </p>
                         )}
                         {resource.note && <p className="text-xs text-amber-200/80 leading-6">{resource.note}</p>}
@@ -456,7 +466,7 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
               {/* Tehran Specific Specialized Guide Section */}
               {cityData.slug === 'tehran' && <TehranLawyerGuideSection />}
 
-              {/* Section 3: 3-Step Process */}
+            {cityData.enableLawyerReferral !== false && (
               <section id="referral-process" className="space-y-6">
                 <div className="flex items-center gap-3">
                   <div className="w-8 h-8 rounded-lg bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400">
@@ -514,6 +524,7 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
                   </div>
                 </div>
               </section>
+            )}
 
               {/* Section 4: Notice on Responsible Legal Conduct */}
               <section id="ethical-notice" className="rounded-2xl border border-amber-500/30 bg-amber-950/20 p-5 sm:p-6 text-slate-200">
@@ -582,7 +593,7 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
                 </div>
               </section>
 
-              {/* Bottom Messenger CTA */}
+            {cityData.enableLawyerReferral !== false && (
               <section id="bottom-cta">
                 <LawyerMessengerCTA
                   cityName={cityData.city}
@@ -590,6 +601,7 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
                   variant="bottom"
                 />
               </section>
+            )}
             </div>
 
             {/* Sidebar Column */}
@@ -741,11 +753,12 @@ export function LawyerCityTemplate({ cityData }: LawyerCityTemplateProps) {
         </Container>
       </main>
 
-      {/* Sticky Mobile Bar & Messenger Drawer */}
+    {cityData.enableLawyerReferral !== false && (
       <LawyerStickyMobileCTA
         cityName={cityData.city}
         customMessage={cityData.messengerMessage}
       />
+    )}
     </div>
   );
 }
