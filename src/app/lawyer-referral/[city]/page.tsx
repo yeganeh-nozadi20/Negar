@@ -22,6 +22,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({
   params,
 }: LawyerCityPageProps): Promise<Metadata> {
+  const baseUrl = 'https://www.negaresh-yar.ir';
   const { city } = await params;
   const cityData = getLawyerCityBySlug(city);
 
