@@ -3,6 +3,8 @@ import { Metadata } from 'next';
 
 export const samplePromissoryNoteClaimData: SampleLandingData = {
   slug: 'promissory-note-claim',
+  metaTitle: 'نمونه دادخواست مطالبه وجه سفته | واخواست و خسارت',
+  metaDescription: 'نمونه دادخواست مطالبه وجه سفته واخواست شده یا عادی؛ همراه با درخواست تامین خواسته، خسارت تاخیر تادیه، مدارک لازم و فایل Word قابل ویرایش.',
   categoryName: 'اوراق و دادخواست‌های قضایی',
   badge: 'اسناد تجاری و مطالبات مالی',
   h1Title: 'نمونه دادخواست مطالبه وجه سفته، خسارت تأخیر و تأمین خواسته',
@@ -229,8 +231,8 @@ export const samplePromissoryNoteClaimData: SampleLandingData = {
 };
 
 export const samplePromissoryNoteClaimMetadata: Metadata = {
-  title: 'نمونه دادخواست مطالبه وجه سفته، خسارت تأخیر و تأمین خواسته | نگارش یار',
-  description: 'متن آماده دادخواست حقوقی مطالبه وجه سفته واخواست‌شده یا عادی با تقاضای تامین خواسته و توقیف اموال، خسارت تاخیر تادیه و مسئولیت تضامنی ضامن در ثنا.',
+  title: 'نمونه دادخواست مطالبه وجه سفته | واخواست و خسارت | نگارش یار',
+  description: 'نمونه دادخواست مطالبه وجه سفته واخواست شده یا عادی؛ همراه با درخواست تامین خواسته، خسارت تاخیر تادیه، مدارک لازم و فایل Word قابل ویرایش.',
   keywords: [
     'نمونه دادخواست مطالبه وجه سفته',
     'دادخواست سفته ثنا',
@@ -243,7 +245,7 @@ export const samplePromissoryNoteClaimMetadata: Metadata = {
     canonical: 'https://www.negaresh-yar.ir/samples/promissory-note-claim',
   },
   openGraph: {
-    title: 'نمونه دادخواست مطالبه وجه سفته، خسارت تأخیر و تأمین خواسته | نگارش یار',
+    title: 'نمونه دادخواست مطالبه وجه سفته | واخواست و خسارت | نگارش یار',
   description: 'متن آماده دادخواست حقوقی مطالبه وجه سفته واخواست‌شده با تامین خواسته و خسارت تاخیر در ثنا.',
     url: 'https://www.negaresh-yar.ir/samples/promissory-note-claim',
     siteName: 'نگارش یار',

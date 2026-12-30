@@ -3,6 +3,8 @@ import { Metadata } from 'next';
 
 export const sampleComplaintData: SampleLandingData = {
   slug: 'complaint',
+  metaTitle: 'نمونه شکواییه کیفری کلاهبرداری و خیانت در امانت',
+  metaDescription: 'دانلود نمونه شکواییه کیفری Word و PDF برای کلاهبرداری، خیانت در امانت، سرقت و توهین؛ همراه با ارکان شکایت، مدارک لازم و راهنمای ثبت در دفاتر خدمات قضایی.',
   categoryName: 'نمونه شکواییه‌های کیفری دادسرا',
   badge: 'الگوی رسمی شکایت کیفری ثنا',
   h1Title: 'نمونه شکواییه کیفری، کلاهبرداری، خیانت در امانت، سرقت و توهین',
@@ -357,8 +359,8 @@ export const sampleComplaintData: SampleLandingData = {
 };
 
 export const sampleComplaintMetadata: Metadata = {
-  title: 'نمونه شکواییه کیفری کلاهبرداری، خیانت در امانت و ثنا | نگارش یار',
-  description: 'دانلود و مشاهده کامل‌ترین الگوی متن شکواییه کیفری کلاهبرداری، سرقت، خیانت در امانت، فحاشی، نحوه تعیین دادسرای صالح و ثبت در ثنا.',
+  title: 'نمونه شکواییه کیفری کلاهبرداری و خیانت در امانت | نگارش یار',
+  description: 'دانلود نمونه شکواییه کیفری Word و PDF برای کلاهبرداری، خیانت در امانت، سرقت و توهین؛ همراه با ارکان شکایت، مدارک لازم و راهنمای ثبت در دفاتر خدمات قضایی.',
   keywords: [
     'نمونه شکواییه کیفری',
     'نمونه شکایت کلاهبرداری',
@@ -372,7 +374,7 @@ export const sampleComplaintMetadata: Metadata = {
     canonical: 'https://www.negaresh-yar.ir/samples/complaint',
   },
   openGraph: {
-    title: 'نمونه شکواییه کیفری کلاهبرداری، خیانت در امانت و ثنا | نگارش یار',
+    title: 'نمونه شکواییه کیفری کلاهبرداری و خیانت در امانت | نگارش یار',
   description: 'الگوی استاندارد و کامل شکایت کیفری جهت ارائه به دادسرا و دفاتر خدمات قضایی.',
     url: 'https://www.negaresh-yar.ir/samples/complaint',
     siteName: 'نگارش یار',

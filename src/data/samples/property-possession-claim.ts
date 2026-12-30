@@ -3,6 +3,8 @@ import { Metadata } from 'next';
 
 export const samplePropertyPossessionClaimData: SampleLandingData = {
   slug: 'property-possession-claim',
+  metaTitle: 'نمونه دادخواست رفع تصرف عدوانی و دستور موقت',
+  metaDescription: 'متن آماده دادخواست حقوقی رفع تصرف عدوانی ملک غیرمنقول با دستور موقت فوری و اعاده وضع به حال سابق مستند به ماده ۱۵۸ قانون آیین دادرسی مدنی در ثنا.',
   categoryName: 'اوراق و دادخواست‌های قضایی',
   badge: 'دعاوی ملکی و تصرف عدوانی',
   h1Title: 'نمونه دادخواست رفع تصرف عدوانی از ملک غیرمنقول و اعاده وضع به حال سابق',
