@@ -376,7 +376,6 @@ export const howToAppealCourtDecisionData: KnowledgeArticleData = {
       desc: 'تحلیل نقاط ضعف دادنامه، استخراج استدلال های ناقص و ارائه استراتژی نقض رای یا اعمال ماده ۴۴۲.',
       badge: 'تحلیل دادنامه',
     },
-    {
   ],
 
   relatedSamples: [
