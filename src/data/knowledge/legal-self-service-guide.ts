@@ -42,8 +42,8 @@ export const legalSelfServiceGuideData: KnowledgeArticleData = {
   dateModified: '2026-12-30',
   featuredImage: {
     url: 'https://www.negaresh-yar.ir/images/knowledge/legal-self-service-guide-hero.webp',
-    width: 1200,
-    height: 675,
+    width: 640,
+    height: 360,
     alt: 'تصویر شاخص راهنمای سامانه خودکاربری وکلا در عدل ایران؛ لپ تاپ با درگاه خدمات قضایی روی میز کار حقوقی',
     caption: 'تصویر مفهومی استفاده از خدمات الکترونیکی قضایی؛ این تصویر اسکرین شات رسمی یا نمای واقعی سامانه عدل ایران نیست.',
   },
@@ -444,8 +444,8 @@ export const legalSelfServiceGuideMetadata: KnowledgeMetadata = {
     type: 'article',
     images: [{
       url: 'https://www.negaresh-yar.ir/images/knowledge/legal-self-service-guide-hero.webp',
-      width: 1200,
-      height: 675,
+      width: 640,
+      height: 360,
       type: 'image/webp',
       alt: 'تصویر شاخص راهنمای سامانه خودکاربری وکلا در عدل ایران؛ لپ تاپ با درگاه خدمات قضایی روی میز کار حقوقی',
     }],
