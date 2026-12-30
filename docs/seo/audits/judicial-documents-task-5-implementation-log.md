@@ -193,3 +193,19 @@
 ## ۷. نتیجه
 
 مرحله پیاده سازی و QA Preview تسک ۵ تکمیل شده است. Build واقعی، بررسی lint/type validation، تولید ۳۸۰ صفحه استاتیک و کنترل HTML/Schema موفق بوده اند. انتشار Production هنوز پس از fast-forward مستقیم به main و راستی آزمایی Deployment دامنه اصلی باید ثبت شود.
+
+
+## الحاقیه نهایی پس از انتشار در Production
+
+- تاریخ انتشار: ۲۰۲۶-۱۲-۳۰.
+- مخزن: yeganeh-nozadi20/Negar، شاخه main.
+- SHA منتشرشده: 30f790f13311f6468be9cd34fa785bf37d803799.
+- انتقال از شاخه کاری به main با Fast-forward عادی، بدون Force و بدون Pull Request انجام شد؛ شاخه کاری و main اکنون روی همین SHA هستند.
+- Vercel project: negar؛ Production deployment ID: dpl_52N9NVGpVVwh1Eysxt2QhYfTQHL8؛ وضعیت READY.
+- Build production: Next.js 15.5.22؛ Compile، lint/type validation، تولید ۳۸۰ از ۳۸۰ صفحه استاتیک، ایجاد Serverless Functions و Deployment completion موفق.
+- دامنه www.negaresh-yar.ir روی همین deployment alias شد؛ دامنه negaresh-yar.ir نیز با ریدایرکت ۳۰۱ به www متصل است. هر دو در Vercel verified هستند.
+- صفحه خانه، هاب نمونه اسناد قضایی، راهنمای مادر، نمونه های تصرف عدوانی، اظهارنامه، استرداد ودیعه، دادخواست، شکواییه، لایحه و اعسار و نیز sitemap.xml و robots.txt از دامنه عمومی پاسخ HTTP 200 دادند.
+- canonical هاب و راهنمای مادر به مسیر صحیح www.negaresh-yar.ir اشاره می کند؛ هر صفحه بررسی شده یک JSON-LD script با یک @graph داشت.
+- پنج فایل محافظت شده P0 در diff با main اولیه بدون تغییر باقی ماندند.
+- نتیجه رتبه گوگل هنوز قابل اندازه گیری نیست؛ baseline سرچ کنسول پیش از انتشار در گزارش های همین تسک ثبت شده و باید پس از خزش مجدد با داده جدید مقایسه شود.
+- بررسی تصویری واقعی موبایل/RTL و آزمون تعاملی همه لینک های دانلود Word/Print-to-PDF در مرورگر واقعی به عنوان کنترل تکمیلی باقی است؛ Build و انتشار به معنی انجام این آزمون های دستی نیست.
