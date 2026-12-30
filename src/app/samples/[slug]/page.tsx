@@ -490,6 +490,46 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
         </figure>
       )}
       <SampleLandingPageTemplate data={sample} />
+      {slug === 'leader-office-letter' && (
+        <section
+          aria-labelledby="leader-letter-opening-guide"
+          dir="rtl"
+          className="mx-auto mt-8 w-full max-w-5xl px-4 pb-8"
+        >
+          <div className="rounded-2xl border border-slate-800 bg-slate-900/60 p-5 sm:p-7 space-y-4">
+            <h2 id="leader-letter-opening-guide" className="text-xl sm:text-2xl font-bold text-white">
+              نمونه شروع نامه به رهبری؛ عبارت های مناسب برای آغاز متن
+            </h2>
+            <p className="text-sm leading-8 text-slate-300">
+              عبارت آغازین باید رسمی و کوتاه باشد. پس از خطاب محترمانه، خودتان را معرفی کنید و موضوع درخواست را در یک جمله بنویسید؛ شرح جزئیات و مدارک را به بند بعد منتقل کنید.
+            </p>
+            <h3 className="text-base sm:text-lg font-bold text-white">
+              شروع نامه به بیت رهبری برای درخواست شخصی
+            </h3>
+            <p className="text-sm leading-8 text-slate-300">
+              نمونه عبارت: «محضر دفتر ارتباطات مردمی دفتر مقام معظم رهبری؛ با سلام و احترام، اینجانب [نام و نام خانوادگی] درباره [موضوع مشخص درخواست] و با هدف ارائه توضیح مستند و تقاضای بررسی، مطالب زیر را به استحضار می رسانم.»
+            </p>
+            <h4 className="text-sm sm:text-base font-bold text-white">
+              متن آغازین نامه به رهبری برای کمک مالی
+            </h4>
+            <p className="text-sm leading-8 text-slate-300">
+              «موضوع: درخواست بررسی وضعیت معیشتی و ارجاع به مرجع حمایتی ذی صلاح. اینجانب [نام] به دلیل [شرح کوتاه و واقعی وضعیت] و هزینه های [نوع هزینه] با محدودیت مالی روبه رو شده ام. مدارک مرتبط و سوابق مراجعه برای بررسی پیوست شده است.»
+            </p>
+            <h5 className="text-sm font-semibold text-slate-100">
+              پس از خطاب رسمی، موضوع نامه را در یک جمله مشخص کنید
+            </h5>
+            <p className="text-sm leading-8 text-slate-300">
+              از جمله هایی مانند «درخواست بررسی هزینه درمان» یا «تقاضای رسیدگی به وضعیت معیشتی» استفاده کنید. از عنوان های کلی مثل «درخواست مساعدت» بدون توضیح موضوع پرهیز کنید تا هدف نامه از ابتدا روشن باشد.
+            </p>
+            <h6 className="text-xs sm:text-sm font-semibold text-slate-200">
+              در پایان، مدارک و اطلاعات تماس را فهرست کنید
+            </h6>
+            <p className="text-sm leading-8 text-slate-300">
+              شماره تماس در دسترس، تاریخ، نام و فهرست پیوست های واقعی را درج کنید. کدهای یکبار مصرف، رمزهای بانکی و اطلاعات محرمانه غیرضروری را در متن نامه یا پیوست عمومی قرار ندهید.
+            </p>
+          </div>
+        </section>
+      )}
       {slug === 'nafaqah-claim-petition' && (
         <section
           aria-labelledby="temporary-marriage-reference-title"
