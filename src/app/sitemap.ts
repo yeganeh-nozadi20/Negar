@@ -19,6 +19,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/samples/bail',
     '/samples/contracts',
     '/samples/administrative-letters',
+    '/samples/judicial-documents',
     '/samples/auctions',
     '/knowledge',
     '/request',
@@ -32,7 +33,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority:
       route === ''
         ? 1.0
-        : route === '/samples/bail' || route === '/samples/contracts' || route === '/samples/administrative-letters'
+        : route === '/samples/bail' || route === '/samples/contracts' || route === '/samples/administrative-letters' || route === '/samples/judicial-documents'
           ? 0.95
           : route === '/lawyer-referral'
             ? 0.95
