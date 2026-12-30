@@ -172,6 +172,7 @@ export const judicialDocumentsGuideData: KnowledgeArticleData = {
     { title: 'تنظیم لایحه تجدیدنظرخواهی', href: '/services/appeal', desc: 'بررسی رای و تنظیم متن اعتراض متناسب با طریق قانونی.', badge: 'خدمت حقوقی' },
   ],
   relatedSamples: [
+    { title: 'بانک نمونه اسناد قضایی', href: '/samples/judicial-documents', desc: 'دسترسی دسته بندی شده به نمونه های دادخواست، شکواییه، لایحه و اظهارنامه.', badge: 'هاب نمونه ها' },
     { title: 'نمونه دادخواست حقوقی', href: '/samples/petition', desc: 'مشاهده ساختار دادخواست و نمونه های مطالبه حق.', badge: 'نمونه دادخواست' },
     { title: 'نمونه شکواییه کیفری', href: '/samples/complaint', desc: 'آشنایی با اجزای متن شکایت و اطلاعات لازم.', badge: 'نمونه شکواییه' },
     { title: 'نمونه لایحه دفاعیه', href: '/samples/legal-brief', desc: 'مشاهده نمونه متن دفاع در پرونده حقوقی و کیفری.', badge: 'نمونه لایحه' },
