@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   twitter: { card: 'summary_large_image', title: 'بانک نمونه اسناد قضایی | نگارش یار', description: 'نمونه های کاربردی دادخواست، شکواییه، لایحه و اظهارنامه.' },
 };
 
-const coreSlugs = ['petition', 'complaint', 'legal-brief', 'legal-notice', 'appeal', 'check-civil-claim', 'promissory-note-claim', 'eviction-expired-lease', 'eviction-nonpayment-rent', 'rent-deposit-claim', 'property-possession-claim'];
+const coreSlugs = ['petition', 'complaint', 'legal-brief', 'legal-notice', 'appeal'];
 const normalizeCategory = (value: string) => value.normalize('NFKC').replace(/[\u200c\u200f\u202a-\u202e]/g, '').replace(/[ي]/g, 'ی').replace(/[ك]/g, 'ک').replace(/\s+/g, ' ').trim();
 const getTitle = (sample: (typeof allSamplesList)[number]) => sample.title?.trim() || sample.data.h1Title?.trim() || sample.data.title?.trim() || 'مشاهده نمونه سند';
 const getDescription = (sample: (typeof allSamplesList)[number]) => sample.description?.trim() || sample.data.heroSubtitle?.trim() || sample.data.shortDescription?.trim() || 'مشاهده متن نمونه و نکات کاربرد آن.';
@@ -46,8 +46,8 @@ const SampleGroup = ({ title, description, samples }: { title: string; descripti
 
 export default function JudicialDocumentsPillarPage() {
   const core = coreSlugs.map((slug) => allSamplesList.find((sample) => sample.slug === slug)).filter((sample): sample is (typeof allSamplesList)[number] => Boolean(sample));
-  const civil = allSamplesList.filter((sample) => normalizeCategory(sample.category) === normalizeCategory('دادخواست های حقوقی')).slice(0, 6);
-  const requests = allSamplesList.filter((sample) => normalizeCategory(sample.category) === normalizeCategory('درخواست های قضایی')).slice(0, 6);
+  const civil = allSamplesList.filter((sample) => normalizeCategory(sample.category) === normalizeCategory('دادخواستهای حقوقی')).slice(0, 6);
+  const requests = allSamplesList.filter((sample) => normalizeCategory(sample.category) === normalizeCategory('درخواستهای قضایی')).slice(0, 6);
   const objections = allSamplesList.filter((sample) => normalizeCategory(sample.category) === normalizeCategory('اعتراض و تجدیدنظر')).slice(0, 6);
   const complaints = allSamplesList.filter((sample) => normalizeCategory(sample.category) === normalizeCategory('شکواییه و امور کیفری')).slice(0, 6);
   const structuredSamples = [...core, ...civil, ...requests, ...objections, ...complaints];
@@ -105,6 +105,12 @@ export default function JudicialDocumentsPillarPage() {
           <Link href="/samples/insolvency-and-installments" className="rounded-xl border border-slate-700 p-4 text-sm font-bold text-slate-100 hover:border-amber-300">نمونه های اعسار و تقسیط</Link>
           <Link href="/samples/bail" className="rounded-xl border border-slate-700 p-4 text-sm font-bold text-slate-100 hover:border-amber-300">نمونه های وثیقه و قرارهای تامین</Link>
           <Link href="/samples/auctions" className="rounded-xl border border-slate-700 p-4 text-sm font-bold text-slate-100 hover:border-amber-300">نمونه های مزایده و اموال تملیکی</Link>
+          <Link href="/samples/check-civil-claim" className="rounded-xl border border-slate-700 p-4 text-sm font-bold text-slate-100 hover:border-amber-300">نمونه دادخواست مطالبه وجه چک</Link>
+          <Link href="/samples/promissory-note-claim" className="rounded-xl border border-slate-700 p-4 text-sm font-bold text-slate-100 hover:border-amber-300">نمونه دادخواست مطالبه وجه سفته</Link>
+          <Link href="/samples/eviction-expired-lease" className="rounded-xl border border-slate-700 p-4 text-sm font-bold text-slate-100 hover:border-amber-300">نمونه دستور تخلیه پایان مدت اجاره</Link>
+          <Link href="/samples/eviction-nonpayment-rent" className="rounded-xl border border-slate-700 p-4 text-sm font-bold text-slate-100 hover:border-amber-300">نمونه دادخواست تخلیه به علت عدم پرداخت اجاره</Link>
+          <Link href="/samples/rent-deposit-claim" className="rounded-xl border border-slate-700 p-4 text-sm font-bold text-slate-100 hover:border-amber-300">نمونه دادخواست استرداد ودیعه اجاره</Link>
+          <Link href="/samples/property-possession-claim" className="rounded-xl border border-slate-700 p-4 text-sm font-bold text-slate-100 hover:border-amber-300">نمونه دادخواست رفع تصرف عدوانی</Link>
         </div>
       </section>
       <section className="rounded-3xl border border-amber-400/20 bg-amber-400/5 p-6 sm:p-8">
