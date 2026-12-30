@@ -259,6 +259,8 @@ export const sampleEvictionExpiredLeaseData: SampleLandingData = {
       desc: 'دعوای الزام فروشنده به انتقال رسمی سند، اخذ پایان کار و صورت مجلس تفکیکی.',
       badge: 'الزام به سند',
     },
+  
+    { title: 'بانک نمونه اسناد قضایی', href: '/samples/judicial-documents', desc: 'دسترسی دسته بندی شده به نمونه های دادخواست، شکواییه، لایحه، اظهارنامه و اعتراض.', badge: 'هاب اسناد قضایی' },
   ],
 
   relatedArticles: [
@@ -280,6 +282,8 @@ export const sampleEvictionExpiredLeaseData: SampleLandingData = {
       desc: 'راهنمای تنظیم دادخواست های ملکی و قراردادی در سامانه ثنا.',
       badge: 'مقاله آموزشی',
     },
+  
+    { title: 'راهنمای جامع انتخاب و تنظیم اسناد قضایی', href: '/knowledge/judicial-documents-guide', desc: 'تفاوت دادخواست، شکواییه، لایحه و اظهارنامه و معیار انتخاب سند متناسب با پرونده.', badge: 'راهنمای مادر' },
   ],
 
   ctaTitle: 'مهلت قرارداد اجاره تمام شده و مستاجر از تخلیه و تحویل خانه خودداری می کند؟',

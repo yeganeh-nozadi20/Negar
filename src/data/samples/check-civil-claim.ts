@@ -218,13 +218,7 @@ export const sampleCheckCivilClaimData: SampleLandingData = {
   ],
 
   relatedServices: [
-    {
-      title: 'محاسبه آنلاین خسارت تاخیر تادیه چک',
-      href: '/calculators/debt-delay',
-      desc: 'محاسبه فوری مبلغ خسارت تاخیر تادیه چک از تاریخ سررسید بر اساس شاخص رسمی بانک مرکزی.',
-      badge: 'ابزار محاسباتی رایگان',
-    },
-    {
+{
       title: 'تنظیم تخصصی دادخواست مطالبه وجه چک و تامین خواسته',
       href: '/services/check-claim',
       desc: 'نگارش اختصاصی دادخواست مطالبه وجه چک، تاخیر تادیه و توقیف فوری اموال توسط کارشناسان حقوقی.',
@@ -257,6 +251,8 @@ export const sampleCheckCivilClaimData: SampleLandingData = {
       desc: 'مقایسه مزایای دادخواست حقوقی و تامین خواسته با شکایت کیفری در دادسرا.',
       badge: 'حقوقی یا کیفری',
     },
+  
+    { title: 'راهنمای جامع انتخاب و تنظیم اسناد قضایی', href: '/knowledge/judicial-documents-guide', desc: 'تفاوت دادخواست، شکواییه، لایحه و اظهارنامه و معیار انتخاب سند متناسب با پرونده.', badge: 'راهنمای مادر' },
   ],
 
   relatedSamples: [
@@ -284,6 +280,8 @@ export const sampleCheckCivilClaimData: SampleLandingData = {
       desc: 'ویژه دارنده چکی که صادرکننده با ادعای مفقودی یا سرقت دستور عدم پرداخت آن را به بانک داده است.',
       badge: 'رفع انسداد ماده ۱۴',
     },
+  
+    { title: 'بانک نمونه اسناد قضایی', href: '/samples/judicial-documents', desc: 'دسترسی دسته بندی شده به نمونه های دادخواست، شکواییه، لایحه، اظهارنامه و اعتراض.', badge: 'هاب اسناد قضایی' },
   ],
 
   ctaTitle: 'می خواهید اصل وجه چک و تمام خسارت تاخیر تادیه را با توقیف فوری اموال وصول کنید؟',

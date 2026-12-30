@@ -308,6 +308,8 @@ export const sampleLegalBriefData: SampleLandingData = {
       desc: 'الگوی درخواست کسر تا یک چهارم مجازات تعزیری پیش از قطعیت حکم کیفری.',
       badge: 'ماده ۴۴۲ کیفری',
     },
+  
+    { title: 'بانک نمونه اسناد قضایی', href: '/samples/judicial-documents', desc: 'دسترسی دسته بندی شده به نمونه های دادخواست، شکواییه، لایحه، اظهارنامه و اعتراض.', badge: 'هاب اسناد قضایی' },
   ],
 
   relatedArticles: [
@@ -329,6 +331,8 @@ export const sampleLegalBriefData: SampleLandingData = {
       desc: 'مقایسه جامع مسیرهای دادرسی حقوقی و کیفری در محاکم.',
       badge: 'مقاله آموزشی',
     },
+  
+    { title: 'راهنمای جامع انتخاب و تنظیم اسناد قضایی', href: '/knowledge/judicial-documents-guide', desc: 'تفاوت دادخواست، شکواییه، لایحه و اظهارنامه و معیار انتخاب سند متناسب با پرونده.', badge: 'راهنمای مادر' },
   ],
 
   ctaTitle: 'سفارش تنظیم لایحه دفاعیه تخصصی متناسب با پرونده شما',

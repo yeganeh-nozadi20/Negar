@@ -242,13 +242,7 @@ export const sampleLegalNoticeData: SampleLandingData = {
   ],
 
   relatedServices: [
-    {
-      title: 'محاسبه خسارت تاخیر تادیه ماده ۵۲۲',
-      href: '/calculators/debt-delay',
-      desc: 'محاسبه آنلاین میزان دیرکرد قانونی مطالبات مالی بر مبنای شاخص سالانه بانک مرکزی.',
-      badge: 'ابزار محاسباتی',
-    },
-    {
+{
       title: 'تنظیم تخصصی اظهارنامه رسمی',
       href: '/services/legal-notice',
       desc: 'سفارش نگارش متن اختصاصی اظهارنامه متناسب با مدارک و شروط قرارداد شما.',
@@ -287,6 +281,8 @@ export const sampleLegalNoticeData: SampleLandingData = {
       desc: 'آشنایی با شرایط صدور مستقیم اجراییه چک بدون نیاز به اظهارنامه.',
       badge: 'مقاله آموزشی',
     },
+  
+    { title: 'راهنمای جامع انتخاب و تنظیم اسناد قضایی', href: '/knowledge/judicial-documents-guide', desc: 'تفاوت دادخواست، شکواییه، لایحه و اظهارنامه و معیار انتخاب سند متناسب با پرونده.', badge: 'راهنمای مادر' },
   ],
 
   relatedSamples: [
@@ -320,6 +316,8 @@ export const sampleLegalNoticeData: SampleLandingData = {
       desc: 'اقدام قضایی پس از انقضای مهلت اظهارنامه استرداد لاشه چک امانی و تضمینی.',
       badge: 'استرداد لاشه چک',
     },
+  
+    { title: 'بانک نمونه اسناد قضایی', href: '/samples/judicial-documents', desc: 'دسترسی دسته بندی شده به نمونه های دادخواست، شکواییه، لایحه، اظهارنامه و اعتراض.', badge: 'هاب اسناد قضایی' },
   ],
 
   ctaTitle: 'نیاز به تنظیم متن اظهارنامه رسمی متناسب با مستندات پرونده خود دارید؟',

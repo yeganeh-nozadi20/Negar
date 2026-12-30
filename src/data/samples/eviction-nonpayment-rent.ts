@@ -264,6 +264,8 @@ export const sampleEvictionNonpaymentRentData: SampleLandingData = {
       desc: 'الگوی ارسال اخطار قانونی ۱۰ روزه پیش از ثبت دادخواست در دادگاه.',
       badge: 'اظهارنامه رسمی',
     },
+  
+    { title: 'بانک نمونه اسناد قضایی', href: '/samples/judicial-documents', desc: 'دسترسی دسته بندی شده به نمونه های دادخواست، شکواییه، لایحه، اظهارنامه و اعتراض.', badge: 'هاب اسناد قضایی' },
   ],
 
   relatedArticles: [
@@ -285,6 +287,8 @@ export const sampleEvictionNonpaymentRentData: SampleLandingData = {
       desc: 'راهنمای تنظیم دادخواست های ملکی و قراردادی در دفاتر خدمات قضایی.',
       badge: 'مقاله آموزشی',
     },
+  
+    { title: 'راهنمای جامع انتخاب و تنظیم اسناد قضایی', href: '/knowledge/judicial-documents-guide', desc: 'تفاوت دادخواست، شکواییه، لایحه و اظهارنامه و معیار انتخاب سند متناسب با پرونده.', badge: 'راهنمای مادر' },
   ],
 
   ctaTitle: 'مستاجر از پرداخت اجاره بها خودداری کرده و ملک را تخلیه نمی کند؟',

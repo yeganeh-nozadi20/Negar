@@ -316,6 +316,8 @@ export const sampleComplaintData: SampleLandingData = {
       desc: 'اعتراض به دادنامه‌های غیابی کیفری و حقوقی.',
       badge: 'واخواهی'
     }
+  
+    { title: 'بانک نمونه اسناد قضایی', href: '/samples/judicial-documents', desc: 'دسترسی دسته بندی شده به نمونه های دادخواست، شکواییه، لایحه، اظهارنامه و اعتراض.', badge: 'هاب اسناد قضایی' },
   ],
 
   relatedArticles: [
@@ -337,6 +339,8 @@ export const sampleComplaintData: SampleLandingData = {
       desc: 'مقایسه جامع مسیرهای دادرسی حقوقی و کیفری در محاکم.',
       badge: 'مقاله آموزشی'
     }
+  
+    { title: 'راهنمای جامع انتخاب و تنظیم اسناد قضایی', href: '/knowledge/judicial-documents-guide', desc: 'تفاوت دادخواست، شکواییه، لایحه و اظهارنامه و معیار انتخاب سند متناسب با پرونده.', badge: 'راهنمای مادر' },
   ],
 
   ctaTitle: 'سفارش تنظیم شکواییه کیفری مستند منطبق بر ضوابط سامانه ثنا',

@@ -207,6 +207,12 @@ export const samplePromissoryNoteClaimData: SampleLandingData = {
       badge: 'اعسار و تقسیط',
       desc: 'مشاهده شرایط تقسیط بدهی‌های مالی ناشی از سفته و چک.',
     },
+  
+    { title: 'بانک نمونه اسناد قضایی', href: '/samples/judicial-documents', desc: 'دسترسی دسته بندی شده به نمونه های دادخواست، شکواییه، لایحه، اظهارنامه و اعتراض.', badge: 'هاب اسناد قضایی' },
+  ],
+
+  relatedArticles: [
+    { title: 'راهنمای جامع انتخاب و تنظیم اسناد قضایی', href: '/knowledge/judicial-documents-guide', desc: 'تفاوت دادخواست، شکواییه، لایحه و اظهارنامه و معیار انتخاب سند متناسب با پرونده.', badge: 'راهنمای مادر' },
   ],
 
   ctaTitle: 'آیا مایل به وصول وجه سفته و توقیف دارایی‌های بدهکار هستید؟',

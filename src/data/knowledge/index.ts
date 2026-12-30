@@ -5,6 +5,7 @@ import {
 } from './property-rent-eviction-guide';
 import { KnowledgeArticleData } from './types';
 import { whatIsPetitionData, whatIsPetitionMetadata } from './what-is-petition';
+import { judicialDocumentsGuideData, judicialDocumentsGuideMetadata } from './judicial-documents-guide';
 import { petitionVsComplaintData, petitionVsComplaintMetadata } from './petition-vs-complaint';
 import { whatIsLegalBriefData, whatIsLegalBriefMetadata } from './what-is-legal-brief';
 import { howToAppealCourtDecisionData, howToAppealCourtDecisionMetadata } from './how-to-appeal-court-decision';
@@ -196,6 +197,7 @@ export const KNOWLEDGE_CATEGORIES: KnowledgeCategoryInfo[] = [
 export const ALL_KNOWLEDGE_ARTICLES: KnowledgeArticleData[] = [
   debtCollectionGuideData,
   whatIsPetitionData,
+  judicialDocumentsGuideData,
   petitionVsComplaintData,
   whatIsLegalBriefData,
   howToAppealCourtDecisionData,
@@ -257,6 +259,7 @@ export const ALL_KNOWLEDGE_ARTICLES: KnowledgeArticleData[] = [
 export const KNOWLEDGE_METADATA_MAP = {
   'debt-collection-guide': debtCollectionGuideMetadata,
   'what-is-petition': whatIsPetitionMetadata,
+  'judicial-documents-guide': judicialDocumentsGuideMetadata,
   'petition-vs-complaint': petitionVsComplaintMetadata,
   'what-is-legal-brief': whatIsLegalBriefMetadata,
   'how-to-appeal-court-decision': howToAppealCourtDecisionMetadata,

@@ -28,42 +28,53 @@ export function SamplesPageClient() {
 
   const categories = [
     'همه',
-    'قراردادها و توافق‌نامه‌ها',
-    'نامه‌ها و عریضه‌های اداری',
+    'قراردادها و توافق نامه ها',
+    'نامه ها و عریضه های اداری',
     'دادخواست و لوایح قضایی',
     'شکواییه و امور کیفری',
+    'اعتراض و تجدیدنظر',
+    'وثیقه و قرارهای تامین',
+    'اعسار و تقسیط',
+    'مزایده و اجرای احکام',
+    'چک و اسناد تجاری',
   ];
 
   const filteredSamples = useMemo(() => {
-    return allSamplesList.filter((item) => {
-      let matchesCategory = false;
-      if (selectedCategory === 'همه') {
-        matchesCategory = true;
-      } else if (selectedCategory === 'قراردادها و توافق‌نامه‌ها') {
-        matchesCategory = item.category === 'قراردادها و توافق‌نامه‌ها';
-      } else if (selectedCategory === 'نامه‌ها و عریضه‌های اداری') {
-        matchesCategory =
-          item.category === 'نامه‌ها و عریضه‌های اداری' ||
-          item.category === 'نامه‌ها و درخواست‌های اداری';
-      } else if (selectedCategory === 'دادخواست و لوایح قضایی') {
-        matchesCategory =
-          item.category === 'درخواست‌های قضایی' ||
-          item.category === 'اوراق و دادخواست‌های قضایی' ||
-          item.category === 'وثیقه و قرارهای تأمین' ||
-          item.category === 'اعسار و محکومیت مالی' ||
-          item.category === 'اجرای احکام و مزایده' ||
-          item.category === 'اظهارنامه';
-      } else if (selectedCategory === 'شکواییه و امور کیفری') {
-        matchesCategory = item.category === 'شکواییه و امور کیفری';
-      } else {
-        matchesCategory = item.category === selectedCategory;
-      }
+    const normalizeCategory = (value: string) =>
+      value.normalize('NFKC').replace(/[\u200c\u200f\u202a-\u202e]/g, '').replace(/[ي]/g, 'ی').replace(/[ك]/g, 'ک').replace(/\s+/g, ' ').trim();
+    const matchesCategory = (rawCategory: string) => {
+      const category = normalizeCategory(rawCategory);
+      const hasAny = (...terms: string[]) => terms.some((term) => category.includes(term));
+      const isSpecialized = hasAny('وثیقه', 'قرارهای تامین', 'اعسار', 'تقسیط', 'مزایده', 'اجرای احکام', 'چک', 'سفته', 'اسناد تجاری', 'شکواییه', 'کیفری');
 
-      const matchesSearch =
-        item.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        item.description.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        item.badge.toLowerCase().includes(searchQuery.toLowerCase());
-      return matchesCategory && matchesSearch;
+      if (selectedCategory === 'همه') return true;
+      if (selectedCategory === 'قراردادها و توافق نامه ها') return hasAny('قرارداد', 'توافق نامه');
+      if (selectedCategory === 'نامه ها و عریضه های اداری') return hasAny('نامه', 'اداری') && !hasAny('دادخواست', 'شکواییه');
+      if (selectedCategory === 'دادخواست و لوایح قضایی') {
+        return !isSpecialized && hasAny('دادخواست', 'درخواست', 'قضایی', 'اعتراض', 'تجدیدنظر', 'اظهارنامه', 'دعاوی', 'آیین دادرسی', 'لوایح');
+      }
+      if (selectedCategory === 'شکواییه و امور کیفری') return hasAny('شکواییه', 'امور کیفری', 'کیفری') && !hasAny('وثیقه', 'قرارهای تامین');
+      if (selectedCategory === 'اعتراض و تجدیدنظر') return hasAny('اعتراض', 'تجدیدنظر', 'واخواهی', 'اعاده دادرسی') && !hasAny('وثیقه', 'اعسار', 'مزایده', 'چک', 'سفته');
+      if (selectedCategory === 'وثیقه و قرارهای تامین') return hasAny('وثیقه', 'قرارهای تامین', 'بازداشت موقت');
+      if (selectedCategory === 'اعسار و تقسیط') return hasAny('اعسار', 'تقسیط');
+      if (selectedCategory === 'مزایده و اجرای احکام') return hasAny('مزایده', 'اجرای احکام', 'توقیف اموال', 'تحویل کالا');
+      if (selectedCategory === 'چک و اسناد تجاری') return hasAny('چک', 'سفته', 'اسناد تجاری', 'وصول مطالبات');
+      return category === normalizeCategory(selectedCategory);
+    };
+
+    const query = searchQuery.trim().toLowerCase();
+    return allSamplesList.filter((item) => {
+      const matchesSelectedCategory = matchesCategory(item.category);
+      const searchableText = [
+        item.title,
+        item.description,
+        item.badge,
+        item.category,
+        item.data.h1Title,
+        item.data.heroSubtitle,
+        ...(item.data.keywords || []),
+      ].filter(Boolean).join(' ').toLowerCase();
+      return matchesSelectedCategory && (!query || searchableText.includes(query));
     });
   }, [searchQuery, selectedCategory]);
 
@@ -247,6 +258,24 @@ export function SamplesPageClient() {
             </div>
             <div className="pt-4 mt-4 border-t border-slate-800/80 flex items-center justify-between text-xs font-bold text-blue-400">
               <span>مشاهده الگوهای نامه‌های اداری</span>
+              <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
+            </div>
+          </Link>
+
+          {/* Judicial documents samples hub */}
+          <Link href="/samples/judicial-documents" className="p-6 rounded-3xl bg-gradient-to-br from-[#0C1425] via-slate-900 to-slate-950 border border-amber-500/30 hover:border-amber-400 transition-all duration-300 group shadow-xl hover:shadow-amber-500/10 flex flex-col justify-between">
+            <div className="space-y-3">
+              <div className="flex items-center justify-between">
+                <span className="px-3 py-1 rounded-full bg-amber-500/10 text-amber-300 border border-amber-500/20 text-xs font-bold flex items-center gap-1.5">
+                  <Scale className="w-3.5 h-3.5" /><span>هاب اسناد قضایی</span>
+                </span>
+                <span className="text-xs text-slate-400 font-medium">دادخواست و لایحه</span>
+              </div>
+              <h3 className="text-lg sm:text-xl font-black text-white group-hover:text-amber-300 transition-colors">بانک نمونه اسناد قضایی</h3>
+              <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">دسترسی دسته بندی شده به نمونه دادخواست، شکواییه، لایحه دفاعیه، اظهارنامه و اسناد اعتراض؛ همراه با راهنمای انتخاب سند مناسب.</p>
+            </div>
+            <div className="pt-4 mt-4 border-t border-slate-800/80 flex items-center justify-between text-xs font-bold text-amber-300">
+              <span>مشاهده نمونه های اسناد قضایی</span>
               <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
             </div>
           </Link>

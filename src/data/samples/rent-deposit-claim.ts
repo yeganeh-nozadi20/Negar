@@ -232,13 +232,7 @@ export const sampleRentDepositClaimData: SampleLandingData = {
       badge: 'خدمت تخصصی',
       desc: 'تنظیم دادخواست مطالبه ودیعه اجاره، تامین دلیل تحویل کلید و قرار تامین خواسته توسط نگارش یار.',
     },
-    {
-      title: 'محاسبه آنلاین خسارت تاخیر تادیه ودیعه اجاره',
-      href: '/calculators/debt-delay',
-      badge: 'ابزار محاسباتی',
-      desc: 'محاسبه دقیق خسارت تاخیر تادیه استرداد ودیعه مسکن بر اساس شاخص رسمی بانک مرکزی.',
-    },
-    {
+{
       title: 'تنظیم دادخواست حقوقی در سامانه ثنا',
       href: '/services/petition-writing',
       badge: 'اوراق قضایی',
@@ -271,6 +265,8 @@ export const sampleRentDepositClaimData: SampleLandingData = {
       badge: 'اظهارنامه رسمی',
       desc: 'الگوی ارسال اظهارنامه اعلام تخلیه و مطالبه ودیعه موضوع ماده ۱۵۶ ق.آ.د.م.',
     },
+  
+    { title: 'بانک نمونه اسناد قضایی', href: '/samples/judicial-documents', desc: 'دسترسی دسته بندی شده به نمونه های دادخواست، شکواییه، لایحه، اظهارنامه و اعتراض.', badge: 'هاب اسناد قضایی' },
   ],
 
   relatedArticles: [
@@ -286,6 +282,8 @@ export const sampleRentDepositClaimData: SampleLandingData = {
       badge: 'مقاله آموزشی',
       desc: 'نحوه ارسال اخطار رسمی اعلام تخلیه و مطالبه ودیعه پیش از ثبت دادخواست.',
     },
+  
+    { title: 'راهنمای جامع انتخاب و تنظیم اسناد قضایی', href: '/knowledge/judicial-documents-guide', desc: 'تفاوت دادخواست، شکواییه، لایحه و اظهارنامه و معیار انتخاب سند متناسب با پرونده.', badge: 'راهنمای مادر' },
   ],
 
   ctaTitle: 'آیا موجر از بازگرداندن پول پیش و ودیعه اجاره شما خودداری می کند؟',

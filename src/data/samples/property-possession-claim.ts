@@ -207,6 +207,8 @@ export const samplePropertyPossessionClaimData: SampleLandingData = {
       badge: 'عدم پرداخت اجاره',
       desc: 'فسخ و تخلیه ملک به دلیل معوق ماندن اجاره‌بها.',
     },
+  
+    { title: 'بانک نمونه اسناد قضایی', href: '/samples/judicial-documents', desc: 'دسترسی دسته بندی شده به نمونه های دادخواست، شکواییه، لایحه، اظهارنامه و اعتراض.', badge: 'هاب اسناد قضایی' },
   ],
 
   relatedArticles: [
@@ -228,6 +230,8 @@ export const samplePropertyPossessionClaimData: SampleLandingData = {
       desc: 'اصول دفاع در پرونده‌های تصرف عدوانی، خلع ید و اثبات سبق تصرف.',
       badge: 'مقاله آموزشی',
     },
+  
+    { title: 'راهنمای جامع انتخاب و تنظیم اسناد قضایی', href: '/knowledge/judicial-documents-guide', desc: 'تفاوت دادخواست، شکواییه، لایحه و اظهارنامه و معیار انتخاب سند متناسب با پرونده.', badge: 'راهنمای مادر' },
   ],
 
   ctaTitle: 'آیا ملک شما توسط شخص دیگری به صورت غیرقانونی تصرف شده است؟',
