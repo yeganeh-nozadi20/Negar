@@ -405,7 +405,7 @@ export function adaptArticleToKnowledgeData(article: Article): KnowledgeArticleD
       ? staticMatch.lastUpdated ?? ''
       : validDbUpdatedAt
       ? new Date(validDbUpdatedAt).toLocaleDateString('fa-IR')
-      : '۱۴۰۳/۱۱/۰۱',
+      : '',
     datePublished: (staticMatch ? validStaticDatePublished : validDbPublishedAt) || undefined,
     dateModified:
       (staticMatch
