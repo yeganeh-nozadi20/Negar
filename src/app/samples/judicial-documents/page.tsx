@@ -5,7 +5,7 @@ import { allSamplesList } from '@/data/samples';
 const canonicalUrl = 'https://www.negaresh-yar.ir/samples/judicial-documents';
 
 export const metadata: Metadata = {
-  title: 'بانک نمونه اسناد قضایی؛ دادخواست، شکواییه، لایحه و اظهارنامه | نگارش یار',
+  title: 'بانک نمونه اسناد قضایی؛ دادخواست، شکواییه، لایحه و اظهارنامه',
   description: 'نمونه دادخواست حقوقی، شکواییه کیفری، لایحه دفاعیه، تجدیدنظرخواهی و اظهارنامه را همراه با راهنمای کاربرد و نکات تنظیم مشاهده کنید.',
   keywords: ['نمونه اسناد قضایی', 'نمونه دادخواست', 'نمونه شکواییه', 'نمونه لایحه دفاعیه', 'نمونه اظهارنامه', 'نمونه لایحه تجدیدنظرخواهی'],
   alternates: { canonical: canonicalUrl },
