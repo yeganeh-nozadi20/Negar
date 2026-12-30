@@ -9,7 +9,7 @@ export const whatIsLegalNoticeData: KnowledgeArticleData = {
     'اظهارنامه قضایی چیست و چه کاربردی دارد؟ در این راهنما، ماده ۱۵۶ قانون آیین دادرسی مدنی، شرایط مطالبه حق، مهلت پاسخ و مدت زمان ارسال و ابلاغ اظهارنامه را بدون خلط با دادخواست، شکواییه و ابلاغیه توضیح می دهیم.',
   readTime: '۱۰ دقیقه مطالعه',
   lastUpdated: '۱۰ دی ۱۴۰۵',
-  dateModified: '2026-12-31T00:00:00+01:00',
+  dateModified: '2026-12-31T00:00:00+03:30',
   featuredImage: {
     url: 'https://www.negaresh-yar.ir/images/knowledge/legal-notice-featured.webp',
     width: 1200,
