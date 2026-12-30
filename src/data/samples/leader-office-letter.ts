@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 
 export const sampleLeaderOfficeLetterData: SampleLandingData = {
   slug: 'leader-office-letter',
-  categoryName: 'نامه ها و درخواست های اداری',
+  categoryName: 'نمونه نامه به دفتر مقام معظم رهبری',
 
   badge: '۷ نمونه متن و شروع نامه به رهبری',
   metaTitle: 'نمونه نامه به رهبری؛ شروع متن و درخواست کمک مالی',
@@ -337,10 +337,16 @@ export const sampleLeaderOfficeLetterData: SampleLandingData = {
 
   relatedServices: [
     {
-      title: 'تنظیم اختصاصی نامه بر اساس مدارک و خواسته شما',
+      title: 'تنظیم اختصاصی نامه به دفتر رهبری بر اساس مدارک شما',
       href: '/services/leader-office-letter',
-      desc: 'اگر متن آماده برای وضعیت شما کافی نیست، درخواست تنظیم اختصاصی با لحن رسمی و شرح مستند موضوع ثبت کنید.',
-      badge: 'خدمت نگارش',
+      desc: 'اگر نمونه های آماده پاسخگوی جزئیات وضعیت شما نیست، متن اختصاصی با لحن رسمی، شرح مستند و خواسته روشن تنظیم می شود؛ بدون تضمین نتیجه رسیدگی.',
+      badge: 'خدمت تخصصی مرتبط',
+    },
+    {
+      title: 'تنظیم نامه اداری رسمی برای درخواست های سازمانی',
+      href: '/services/administrative-letter',
+      desc: 'برای مکاتبات رسمی با دستگاه ها و سازمان ها، با ساختار اداری و بیان دقیق موضوع و خواسته.',
+      badge: 'خدمت مکمل',
     },
   ],
 

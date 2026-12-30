@@ -85,6 +85,8 @@ export async function generateMetadata({
           alt: 'اسناد انتقال سند رسمی ملک مزایده ای، پرونده حقوقی و کلید ملک در کنار ماکت ساختمان',
           type: 'image/webp',
         }
+      : slug === 'leader-office-letter'
+      ? { url: 'https://www.negaresh-yar.ir/images/leader-office-letter-hero.webp', width: 1200, height: 675, alt: 'تصویر شاخص نمونه نامه به رهبری؛ برگه نامه رسمی، خودنویس و پاکت روی میز کار', type: 'image/webp' }
       : null;
 
   return {
@@ -247,6 +249,8 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
           height: 900,
           alt: 'اسناد انتقال سند رسمی ملک مزایده ای، پرونده حقوقی و کلید ملک در کنار ماکت ساختمان',
         }
+      : slug === 'leader-office-letter'
+      ? { url: 'https://www.negaresh-yar.ir/images/leader-office-letter-hero.webp', width: 1200, height: 675, alt: 'تصویر شاخص نمونه نامه به رهبری؛ برگه نامه رسمی، خودنویس و پاکت روی میز کار' }
       : null;
 
   const faqItems =
@@ -326,7 +330,7 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
           '@id': `${canonicalUrl}#primaryimage`,
           url: featuredImage.url,
           contentUrl: featuredImage.url,
-          caption: featuredImage.alt,
+          caption: slug === 'leader-office-letter' ? 'نمای مفهومی آماده سازی یک نامه رسمی؛ متن نهایی باید با موضوع و مستندات واقعی نویسنده تکمیل شود.' : featuredImage.alt,
           width: featuredImage.width,
           height: featuredImage.height,
           representativeOfPage: true,
@@ -487,6 +491,22 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
             sizes="(max-width: 768px) 100vw, 1152px"
             className="h-auto w-full rounded-2xl object-cover"
           />
+        </figure>
+      )}
+      {slug === 'leader-office-letter' && (
+        <figure className="mx-auto mt-4 w-full max-w-6xl px-4" aria-label="تصویر شاخص نمونه نامه به رهبری">
+          <Image
+            src="/images/leader-office-letter-hero.webp"
+            alt="تصویر شاخص نمونه نامه به رهبری؛ برگه نامه رسمی، خودنویس و پاکت روی میز کار"
+            width={1200}
+            height={675}
+            priority
+            sizes="(max-width: 768px) 100vw, 1152px"
+            className="h-auto w-full rounded-2xl object-cover"
+          />
+          <figcaption className="mt-2 text-center text-xs sm:text-sm text-slate-400">
+            نمای مفهومی آماده سازی یک نامه رسمی؛ متن نهایی باید با موضوع و مستندات واقعی نویسنده تکمیل شود.
+          </figcaption>
         </figure>
       )}
       <SampleLandingPageTemplate data={sample} />
