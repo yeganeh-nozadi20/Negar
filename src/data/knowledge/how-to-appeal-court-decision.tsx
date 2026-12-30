@@ -409,7 +409,6 @@ export const howToAppealCourtDecisionData: KnowledgeArticleData = {
       desc: 'الگوی اسقاط حق تجدیدنظر و فرجام جهت قطعیت فوری دادنامه در طلاق توافقی و دعاوی حقوقی.',
       badge: 'اسقاط تجدیدنظر',
     },
-    {
   ],
 
   relatedArticles: [
@@ -431,7 +430,6 @@ export const howToAppealCourtDecisionData: KnowledgeArticleData = {
       desc: 'مهلت ۱۰ روزه اعتراض به قرارهای دادسرا و بازگرداندن پرونده به چرخه رسیدگی.',
       category: 'شکواییه و امور کیفری',
     },
-    {
   ],
 
   ctaTitle: 'سفارش تنظیم لایحه تجدیدنظرخواهی، واخواهی یا تسلیم به رای (ماده ۴۴۲)',
