@@ -260,6 +260,19 @@ export const appealData: ServiceLandingData = {
 
   relatedArticles: [
     {
+      title: 'راهنمای جامع انتخاب اسناد قضایی',
+      href: '/knowledge/judicial-documents-guide',
+      desc: 'تفاوت دادخواست، شکواییه، لایحه و اظهارنامه و انتخاب مسیر متناسب با موضوع پرونده.',
+      badge: 'راهنمای مادر',
+    },
+    {
+      title: 'بانک نمونه اسناد قضایی',
+      href: '/samples/judicial-documents',
+      desc: 'دسترسی دسته بندی شده به نمونه های دادخواست، شکواییه، لایحه و اظهارنامه.',
+      badge: 'هاب نمونه ها',
+    },
+
+    {
       title: 'چگونه به رای دادگاه اعتراض کنیم؟ (مقایسه تجدیدنظر، واخواهی و ماده ۴۴۲)',
       href: '/knowledge/how-to-appeal-court-decision',
       desc: 'راهنمای گام به گام اعتراض به دادنامه بدوی، محاسبه مهلت ۲۰ روزه و ثبت در ثنا.',

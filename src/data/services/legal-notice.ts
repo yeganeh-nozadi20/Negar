@@ -268,6 +268,19 @@ export const legalNoticeData: ServiceLandingData = {
 
   relatedArticles: [
     {
+      title: 'راهنمای جامع انتخاب اسناد قضایی',
+      href: '/knowledge/judicial-documents-guide',
+      desc: 'تفاوت دادخواست، شکواییه، لایحه و اظهارنامه و انتخاب مسیر متناسب با موضوع پرونده.',
+      badge: 'راهنمای مادر',
+    },
+    {
+      title: 'بانک نمونه اسناد قضایی',
+      href: '/samples/judicial-documents',
+      desc: 'دسترسی دسته بندی شده به نمونه های دادخواست، شکواییه، لایحه و اظهارنامه.',
+      badge: 'هاب نمونه ها',
+    },
+
+    {
       title: 'اظهارنامه قضایی چیست و چه زمانی ارسال می شود؟',
       href: '/knowledge/what-is-legal-notice',
       desc: 'بررسی جامع ماده ۱۵۶ قانون آیین دادرسی مدنی و آثار حقوقی اظهارنامه رسمی.',

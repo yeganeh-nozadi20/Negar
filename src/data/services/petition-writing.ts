@@ -266,6 +266,19 @@ export const petitionWritingData: ServiceLandingData = {
 
   relatedArticles: [
     {
+      title: 'راهنمای جامع انتخاب اسناد قضایی',
+      href: '/knowledge/judicial-documents-guide',
+      desc: 'تفاوت دادخواست، شکواییه، لایحه و اظهارنامه و انتخاب مسیر متناسب با موضوع پرونده.',
+      badge: 'راهنمای مادر',
+    },
+    {
+      title: 'بانک نمونه اسناد قضایی',
+      href: '/samples/judicial-documents',
+      desc: 'دسترسی دسته بندی شده به نمونه های دادخواست، شکواییه، لایحه و اظهارنامه.',
+      badge: 'هاب نمونه ها',
+    },
+
+    {
       title: 'دادخواست چیست و چگونه تنظیم می‌شود؟',
       href: '/knowledge/what-is-petition',
       desc: 'راهنمای جامع ارکان اصلی دادخواست حقوقی، نحوه نگارش و ثبت در ثنا.',
