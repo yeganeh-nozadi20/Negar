@@ -1,4 +1,5 @@
 import { createElement as h } from 'react';
+import Link from 'next/link';
 import { KnowledgeArticleData, KnowledgeMetadata } from './types';
 
 const paragraph = (text: string) =>
@@ -235,7 +236,7 @@ export const legalSelfServiceGuideData: KnowledgeArticleData = {
           'برای جلوگیری از اختلاط نتایج جست وجو و انتخاب مسیر نادرست، جزئیات اشخاص حقوقی در مقاله جداگانه توضیح داده شده است:'
         ),
         h(
-          'a',
+          Link,
           {
             href: '/knowledge/corporate-self-service-portal',
             className: 'font-semibold text-amber-300 underline underline-offset-4',
