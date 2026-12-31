@@ -429,12 +429,16 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
     {
       '@type': 'DigitalDocument',
       '@id': `${canonicalUrl}#document`,
-      name: sample.slug === 'insolvency-appeal-court-fee-form'
-        ? `نمونه دادخواست و فرم قابل ویرایش ${title}`
-        : `متن و فرم رسمی ${title}`,
-      description: sample.slug === 'insolvency-appeal-court-fee-form'
-        ? `الگوی آموزشی و قابل ویرایش ${title}؛ فایل Word و امکان چاپ یا ذخیره PDF از مرورگر.`
-        : `متن رسمی و فرم قابل ویرایش ${title} همراه با امکان دریافت فایل اداری Word و نسخه چاپی استاندارد`,
+      name: sample.slug === 'legal-notice'
+        ? 'الگوی قابل ویرایش نمونه اظهارنامه ماده ۱۵۶'
+        : sample.slug === 'insolvency-appeal-court-fee-form'
+        ? 'نمونه دادخواست و فرم قابل ویرایش ' + title
+        : 'متن و فرم رسمی ' + title,
+      description: sample.slug === 'legal-notice'
+        ? 'الگوی آموزشی و قابل ویرایش اظهارنامه ماده ۱۵۶؛ فایل Word و متن خام قابل دریافت است و نسخه PDF از طریق چاپ یا ذخیره در مرورگر تهیه می‌شود.'
+        : sample.slug === 'insolvency-appeal-court-fee-form'
+        ? 'الگوی آموزشی و قابل ویرایش ' + title + '؛ فایل Word و امکان چاپ یا ذخیره PDF از مرورگر.'
+        : 'متن رسمی و فرم قابل ویرایش ' + title + ' همراه با امکان دریافت فایل اداری Word و نسخه چاپی استاندارد',
       encodingFormat: ['application/msword', 'text/plain'],
       url: canonicalUrl,
       hasPart: [
