@@ -181,7 +181,7 @@ export const judicialDocumentsGuideData: KnowledgeArticleData = {
   ],
   relatedArticles: [
     { title: 'دادخواست چیست؟', href: '/knowledge/what-is-petition', desc: 'شرایط و مندرجات دادخواست حقوقی.', category: 'دادخواست و دعاوی حقوقی' },
-    { title: 'انتخاب میان دادخواست و شکواییه', href: '/knowledge/petition-vs-complaint', desc: 'مقایسه مسیر حقوقی و کیفری.', category: 'دادخواست و دعاوی حقوقی' },
+    { title: 'تفاوت دادخواست و شکواییه؛ راهنمای انتخاب سند', href: '/knowledge/petition-vs-complaint', desc: 'مقایسه کاربرد، مرجع رسیدگی و مسیر حقوقی یا کیفری.', category: 'دادخواست و دعاوی حقوقی' },
     { title: 'اظهارنامه قضایی چیست؟', href: '/knowledge/what-is-legal-notice', desc: 'کاربرد ماده ۱۵۶ و موارد استفاده از اظهارنامه.', category: 'دادخواست و دعاوی حقوقی' },
     { title: 'لایحه دفاعیه چیست؟', href: '/knowledge/what-is-legal-brief', desc: 'اصول نگارش و کاربرد لایحه در پرونده.', category: 'لایحه و دفاعیات قضایی' },
     { title: 'چگونه شکواییه بنویسیم؟', href: '/knowledge/how-to-write-complaint', desc: 'مراحل و اطلاعات لازم برای تنظیم شکایت.', category: 'شکواییه و امور کیفری' },

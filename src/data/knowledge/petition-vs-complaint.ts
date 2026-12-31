@@ -274,6 +274,13 @@ export const petitionVsComplaintData: KnowledgeArticleData = {
       desc: 'واژه نامه تخصصی برای فهم عنوان ها و مفاد حکم دادگاه.',
       category: 'آموزش اصطلاحات دادنامه',
     },
+    {
+      title: 'راهنمای انتخاب اسناد قضایی',
+      href: '/knowledge/judicial-documents-guide',
+      desc: 'مرور کاربرد دادخواست، شکواییه، لایحه و اظهارنامه در یک راهنمای جامع.',
+      category: 'آموزش اسناد قضایی',
+    },
+
   ],
 
   ctaTitle: 'تردید دارید که موضوع پرونده شما دادخواست حقوقی می خواهد یا شکواییه کیفری؟',
