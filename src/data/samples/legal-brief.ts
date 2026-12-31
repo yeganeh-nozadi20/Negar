@@ -321,7 +321,7 @@ export const sampleLegalBriefData: SampleLandingData = {
   messengerMessage: 'سلام، درباره تنظیم لایحه دفاعیه حقوقی یا کیفری سوال دارم. لطفا راهنمایی بفرمایید.',
 
   publishedAt: '2026-01-16T08:00:00.000Z',
-  updatedAt: '2026-12-31T00:00:00.000Z',
+  updatedAt: '2026-12-31T12:00:00.000Z',
   author: { name: 'تیم تحریریه و پژوهش حقوقی نگارش یار', role: 'دپارتمان دادرسی مدنی و کیفری' },
   reviewer: { name: 'دپارتمان پژوهش حقوقی نگارش یار', role: 'بازبینی و نظارت حقوقی' },
   status: 'published',
