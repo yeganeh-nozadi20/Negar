@@ -61,7 +61,15 @@ export async function generateMetadata({
 
   const canonicalUrl = `https://www.negaresh-yar.ir/samples/${sample.slug}`;
   const featuredImage =
-    slug === 'legal-brief'
+    slug === 'complaint'
+      ? {
+          url: 'https://www.negaresh-yar.ir/images/complaint-final.webp',
+          width: 1000,
+          height: 563,
+          alt: 'تصویر شاخص نمونه شکواییه کیفری؛ فرم خام شکایت، قلم و اسناد حقوقی روی میز کار',
+          type: 'image/webp',
+        }
+      : slug === 'legal-brief'
       ? {
           url: 'https://www.negaresh-yar.ir/images/legal-brief-sample-featured.webp',
           width: 1280,
@@ -580,6 +588,22 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
           />
           <figcaption className="mt-2 text-center text-xs sm:text-sm text-slate-400">
             نمای مفهومی فرم اظهارنامه و اسناد مرتبط؛ متن نهایی باید با اطلاعات واقعی طرفین و مستندات پرونده تکمیل شود.
+          </figcaption>
+        </figure>
+      )}
+      {slug === 'complaint' && (
+        <figure className="mx-auto mt-4 w-full max-w-6xl px-4" aria-label="تصویر شاخص نمونه شکواییه کیفری">
+          <Image
+            src="/images/complaint-final.webp"
+            alt="تصویر شاخص نمونه شکواییه کیفری؛ فرم خام شکایت، قلم و اسناد حقوقی روی میز کار"
+            width={1000}
+            height={563}
+            priority
+            sizes="(max-width: 768px) 100vw, 1152px"
+            className="h-auto w-full rounded-2xl object-cover"
+          />
+          <figcaption className="mt-2 text-center text-xs sm:text-sm text-slate-400">
+            نمای مفهومی فرم خام شکواییه و اسناد مرتبط؛ متن شکایت باید با شرح واقعه و مدارک واقعی تکمیل شود.
           </figcaption>
         </figure>
       )}
