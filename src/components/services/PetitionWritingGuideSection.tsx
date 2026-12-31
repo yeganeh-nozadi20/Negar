@@ -29,10 +29,10 @@ export function PetitionWritingGuideSection() {
             <span>راهنمای جامع و کاربردی تنظیم دادخواست حقوقی</span>
           </div>
           <h2 className="text-2xl sm:text-4xl font-black text-white">
-            راهنمای کامل نوشتن و ثبت دادخواست حقوقی و قضایی در ثنا
+            دادخواست نویسی تخصصی؛ از بررسی پرونده تا تنظیم متن قابل ثبت
           </h2>
           <p className="text-slate-400 text-sm sm:text-base max-w-3xl mx-auto leading-relaxed">
-            بررسی ارکان اصلی دادخواست، نحوه تعیین خواسته و بهای آن، تفاوت با شکواییه، مراحل ثبت در دفاتر خدمات الکترونیک قضایی و نکات جلوگیری از رد دعوا.
+            بررسی شرح پرونده، تعیین خواسته و بهای آن، انتخاب دلایل و منضمات و تنظیم متن دادخواست متناسب با موضوع دعوا؛ ثبت رسمی پس از تحویل متن از مسیرهای قانونی انجام می‌شود.
           </p>
         </div>
 
@@ -43,7 +43,7 @@ export function PetitionWritingGuideSection() {
               <FileText className="w-5 h-5" />
             </div>
             <h3 className="text-xl sm:text-2xl font-black text-white">
-              ۱. دادخواست چیست و چرا شالوده اصلی دعوای حقوقی است؟
+              ۱. دادخواست نویسی تخصصی چه ارکانی را پوشش می‌دهد؟
             </h3>
           </div>
 
@@ -67,7 +67,7 @@ export function PetitionWritingGuideSection() {
               <Clock className="w-5 h-5" />
             </div>
             <h3 className="text-xl sm:text-2xl font-black text-white">
-              ۲. چه زمانی نیاز به تنظیم دادخواست حقوقی داریم؟
+              ۲. تنظیم دادخواست حقوقی برای چه نوع پرونده‌هایی لازم است؟
             </h3>
           </div>
 
@@ -125,7 +125,7 @@ export function PetitionWritingGuideSection() {
               <Scale className="w-5 h-5" />
             </div>
             <h3 className="text-xl sm:text-2xl font-black text-white">
-              ۳. تفاوت اساسی دادخواست حقوقی و شکواییه کیفری
+              ۳. انتخاب مسیر درست: دادخواست حقوقی یا شکواییه کیفری؟
             </h3>
           </div>
 
@@ -176,7 +176,7 @@ export function PetitionWritingGuideSection() {
               <Layers className="w-5 h-5" />
             </div>
             <h3 className="text-xl sm:text-2xl font-black text-white">
-              ۴. مراحل ثبت دادخواست در دفاتر خدمات الکترونیک قضایی و ثنا
+              ۴. مراحل سفارش تنظیم دادخواست آنلاین و تحویل متن
             </h3>
           </div>
 
@@ -188,7 +188,7 @@ export function PetitionWritingGuideSection() {
               <div className="space-y-1">
                 <h4 className="text-base font-bold text-white">ثبت‌نام و احراز هویت در سامانه ثنا</h4>
                 <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                  تمامی طرفین پرونده باید دارای حساب کاربری فعال در سامانه ثنا (عدل ایران) باشند تا بتوان دادخواست را ثبت و ابلاغیه‌ها را دریافت کرد.
+                  برای ثبت و دریافت ابلاغ‌های الکترونیکی، وضعیت حساب کاربری و الزامات احراز هویت اشخاص مرتبط باید مطابق مقررات و مسیر رسمی همان خدمت بررسی شود.
                 </p>
               </div>
             </div>
@@ -238,7 +238,7 @@ export function PetitionWritingGuideSection() {
               <AlertTriangle className="w-5 h-5" />
             </div>
             <h3 className="text-xl sm:text-2xl font-black text-white">
-              ۵. اشتباهات رایج و زیان‌بار در نوشتن دادخواست
+              ۵. خطاهای مهم در دادخواست نویسی و تنظیم خواسته
             </h3>
           </div>
 
@@ -253,7 +253,7 @@ export function PetitionWritingGuideSection() {
             <div className="p-4 rounded-2xl bg-[#070B15] border border-slate-800 space-y-2">
               <h4 className="text-sm font-bold text-red-400">۲. عدم ذکر تمامی خواندگان (عدم طرفیت)</h4>
               <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                در دعاوی ملکی یا انحصار وراثت، چنانچه حتی یکی از وراث یا ایادی قبلی فروشنده طرف دعوا قرار نگیرد، دادگاه دادخواست را به دلیل عدم طرفیت رد می‌کند.
+                در دعاوی ملکی یا انحصار وراثت، چنانچه حتی یکی از وراث یا ایادی قبلی فروشنده طرف دعوا قرار نگیرد، ممکن است دعوا به علت طرف دعوا قرار ندادن اشخاص لازم با ایراد مواجه شود یا به نتیجه مورد انتظار نرسد.
               </p>
             </div>
 
@@ -280,7 +280,7 @@ export function PetitionWritingGuideSection() {
               <FileCheck className="w-5 h-5" />
             </div>
             <h3 className="text-xl sm:text-2xl font-black text-white">
-              ۶. مدارک لازم برای تنظیم و ثبت دادخواست
+              ۶. منضمات دادخواست و مدارک لازم برای تنظیم متن
             </h3>
           </div>
 
@@ -315,6 +315,17 @@ export function PetitionWritingGuideSection() {
               </p>
             </div>
           </div>
+
+          <div className="rounded-2xl bg-[#070B15] border border-slate-800 p-5 space-y-3">
+            <h4 className="text-base font-bold text-white">منضمات دادخواست؛ انتخاب و تنظیم پیوست‌های مرتبط</h4>
+            <p className="text-sm text-slate-300 leading-relaxed">
+              منضمات دادخواست باید با خواسته و شرح ماجرا ارتباط مستقیم داشته باشند. قرارداد، رسید پرداخت، چک، گواهی عدم پرداخت، مکاتبات، اظهارنامه، نظریه کارشناسی و استشهادیه فقط در صورت ارتباط با موضوع و با توجه به قواعد اثبات دعوا انتخاب می‌شوند؛ وجود هر مدرک به تنهایی اثبات کننده همه ارکان دعوا نیست.
+            </p>
+            <h5 className="text-sm font-bold text-[#E5C158]">ترتیب منضمات و ارجاع به مدارک در متن دادخواست</h5>
+            <p className="text-sm text-slate-400 leading-relaxed">
+              هر پیوست باید خوانا، قابل شناسایی و با شرح ادعا هماهنگ باشد. در متن دادخواست، به جای فهرست کردن بی هدف مدارک، مشخص می‌شود هر سند کدام بخش از ادعا را پشتیبانی می‌کند و اصل یا نسخه معتبر آن در مرحله لازم ارائه خواهد شد.
+            </p>
+          </div>
         </div>
 
         {/* Section 7: Popular Topics / Keyword Coverage */}
@@ -324,7 +335,7 @@ export function PetitionWritingGuideSection() {
               <BookOpen className="w-5 h-5" />
             </div>
             <h3 className="text-xl sm:text-2xl font-black text-white">
-              ۷. انواع دادخواست‌های پرکاربرد حقوقی در محاکم قضایی
+              ۷. چه موضوعاتی به تنظیم دادخواست تخصصی نیاز دارند؟
             </h3>
           </div>
 
@@ -431,7 +442,7 @@ export function PetitionWritingGuideSection() {
             قصد ثبت دادخواست دارید و می‌خواهید پرونده بدون نقص وارد رسیدگی شود؟
           </h3>
           <p className="text-slate-300 text-xs sm:text-sm max-w-2xl mx-auto leading-relaxed">
-            اجازه ندهید حق قانونی شما به دلیل اشتباه در ستون خواسته یا عدم استناد به قوانین رد شود. دادخواست تخصصی پرونده خود را آماده ثبت در ثنا تحویل بگیرید.
+            تعیین دقیق خواسته و تنظیم مستندات می‌تواند از ابهام‌ها و ایرادهای قابل پیشگیری بکاهد. متن دادخواست متناسب با پرونده خود را برای ثبت از مسیر رسمی تحویل بگیرید.
           </p>
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
             <Link
