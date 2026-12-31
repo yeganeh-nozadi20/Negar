@@ -27,7 +27,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const forceStaticSeoMetadata =
     slug === 'how-to-search-and-verify-lawyer-guide' ||
     slug === 'free-lawyer-and-legal-aid-guide' ||
-    slug === 'lawyer-in-dezful-guide';
+    slug === 'lawyer-in-dezful-guide' ||
+    slug === 'petition-vs-complaint';
   const isStaticNewer =
     forceStaticSeoMetadata || isStaticArticleNewer(staticArticle?.dateModified, article.updatedAt);
 
