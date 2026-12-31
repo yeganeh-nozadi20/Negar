@@ -61,7 +61,15 @@ export async function generateMetadata({
 
   const canonicalUrl = `https://www.negaresh-yar.ir/samples/${sample.slug}`;
   const featuredImage =
-    slug === 'auction-cancellation-objection'
+    slug === 'legal-brief'
+      ? {
+          url: 'https://www.negaresh-yar.ir/images/legal-brief-sample-featured.webp',
+          width: 1280,
+          height: 720,
+          alt: 'تصویر شاخص نمونه لایحه دفاعیه حقوقی؛ پرونده قضایی، متن لایحه و قلم روی میز کار',
+          type: 'image/webp',
+        }
+      : slug === 'auction-cancellation-objection'
       ? {
           url: 'https://www.negaresh-yar.ir/images/auction-cancellation-objection.webp',
           width: 1600,
@@ -228,7 +236,15 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
 
   const canonicalUrl = `https://www.negaresh-yar.ir/samples/${sample.slug}`;
   const featuredImage =
-    slug === 'auction-cancellation-objection'
+    slug === 'legal-brief'
+      ? {
+          url: 'https://www.negaresh-yar.ir/images/legal-brief-sample-featured.webp',
+          width: 1280,
+          height: 720,
+          alt: 'تصویر شاخص نمونه لایحه دفاعیه حقوقی؛ پرونده قضایی، متن لایحه و قلم روی میز کار',
+          type: 'image/webp',
+        }
+      : slug === 'auction-cancellation-objection'
       ? {
           url: 'https://www.negaresh-yar.ir/images/auction-cancellation-objection.webp',
           width: 1600,
@@ -330,7 +346,7 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
           '@id': `${canonicalUrl}#primaryimage`,
           url: featuredImage.url,
           contentUrl: featuredImage.url,
-          caption: slug === 'leader-office-letter' ? 'نمای مفهومی آماده سازی یک نامه رسمی؛ متن نهایی باید با موضوع و مستندات واقعی نویسنده تکمیل شود.' : featuredImage.alt,
+          caption: slug === 'legal-brief' ? 'تصویر مفهومی میز کار حقوقی و اسناد مرتبط با تنظیم لایحه دفاعیه.' : slug === 'leader-office-letter' ? 'نمای مفهومی آماده سازی یک نامه رسمی؛ متن نهایی باید با موضوع و مستندات واقعی نویسنده تکمیل شود.' : featuredImage.alt,
           width: featuredImage.width,
           height: featuredImage.height,
           representativeOfPage: true,
@@ -506,6 +522,22 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
           />
           <figcaption className="mt-2 text-center text-xs sm:text-sm text-slate-400">
             نمای مفهومی آماده سازی یک نامه رسمی؛ متن نهایی باید با موضوع و مستندات واقعی نویسنده تکمیل شود.
+          </figcaption>
+        </figure>
+      )}
+      {slug === 'legal-brief' && (
+        <figure className="mx-auto mt-4 w-full max-w-6xl px-4" aria-label="تصویر شاخص نمونه لایحه دفاعیه حقوقی">
+          <Image
+            src="/images/legal-brief-sample-featured.webp"
+            alt="تصویر شاخص نمونه لایحه دفاعیه حقوقی؛ پرونده قضایی، متن لایحه و قلم روی میز کار"
+            width={1280}
+            height={720}
+            priority
+            sizes="(max-width: 768px) 100vw, 1152px"
+            className="h-auto w-full rounded-2xl object-cover"
+          />
+          <figcaption className="mt-2 text-center text-xs sm:text-sm text-slate-400">
+            نمای مفهومی میز کار حقوقی و اسناد مرتبط با تنظیم لایحه دفاعیه.
           </figcaption>
         </figure>
       )}
