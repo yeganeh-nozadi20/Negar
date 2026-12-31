@@ -344,7 +344,7 @@ export function PetitionWritingGuideSection() {
             <div className="p-5 rounded-2xl bg-[#070B15] border border-slate-800 space-y-3">
               <div className="flex items-center gap-2 text-[#E5C158] font-bold text-sm">
                 <Coins className="w-4 h-4" />
-                <h4>دادخواست مطالبه وجه و طلب</h4>
+                <h4>دادخواست مطالبه وجه و تامین خواسته</h4>
               </div>
               <p className="text-xs text-slate-400 leading-relaxed">
                 مطالبه طلب بر اساس چک، سفته صیادی، رسید دستی و واریزی؛ در صورت وجود شرایط قانونی، بررسی امکان درخواست تامین خواسته برای حفظ امکان اجرای حق نیز انجام می‌شود.
@@ -377,7 +377,7 @@ export function PetitionWritingGuideSection() {
             <div className="p-5 rounded-2xl bg-[#070B15] border border-slate-800 space-y-3">
               <div className="flex items-center gap-2 text-[#E5C158] font-bold text-sm">
                 <HeartHandshake className="w-4 h-4" />
-                <h4>دادخواست طلاق و دعاوی خانواده</h4>
+                <h4>دادخواست مطالبه مهریه، طلاق و دعاوی خانواده</h4>
               </div>
               <p className="text-xs text-slate-400 leading-relaxed">
                 تنظیم دادخواست طلاق توافقی، طلاق به دلیل عسر و حرج، مطالبه مهریه، دادخواست الزام به تمکین و استرداد طلا و جهیزیه.
@@ -399,7 +399,7 @@ export function PetitionWritingGuideSection() {
             <div className="p-5 rounded-2xl bg-[#070B15] border border-slate-800 space-y-3">
               <div className="flex items-center gap-2 text-[#E5C158] font-bold text-sm">
                 <FileText className="w-4 h-4" />
-                <h4>سایر دادخواست‌های حقوقی و قراردادی</h4>
+                <h4>دادخواست تایید و تنفیذ فسخ قرارداد و دعاوی قراردادی</h4>
               </div>
               <p className="text-xs text-slate-400 leading-relaxed">
                 تایید یا تنفیذ فسخ قرارداد، تایید بطلان معامله، مطالبه اجرت‌المثل ایام تصرف، ممانعت از حق، تصرف عدوانی و اعتراض شخص ثالث به توقیف اموال؛ عنوان خواسته با توجه به نوع قرارداد و مبنای فسخ انتخاب می‌شود.
