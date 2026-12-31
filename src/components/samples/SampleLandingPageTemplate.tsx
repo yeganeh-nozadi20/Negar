@@ -222,6 +222,8 @@ export function SampleLandingPageTemplate({ data }: { data: SampleLandingData })
           title: 'مستند قانونی',
           description: la.description,
         }))
+      : data.legalNotesList && data.legalNotesList.length > 0
+      ? []
       : [
           {
             article: 'قوانین و مقررات عمومی آیین دادرسی',
@@ -497,7 +499,7 @@ export function SampleLandingPageTemplate({ data }: { data: SampleLandingData })
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-blue-600 animate-pulse" />
               <span>
-                <strong>فرمت‌های رایگان آماده:</strong> فایل Word قابل ویرایش (.doc) | نسخه PDF رسمی با چاپ مرورگر | فایل متنی خام (.txt)
+                <strong>فرمت‌های رایگان آماده:</strong> فایل Word قابل ویرایش (.doc) | امکان چاپ و ذخیره PDF از مرورگر | فایل متنی خام (.txt)
               </span>
             </div>
             <div className="flex items-center gap-3 text-[11px] text-blue-800">
@@ -1005,13 +1007,13 @@ export function SampleLandingPageTemplate({ data }: { data: SampleLandingData })
           <div className="max-w-3xl mx-auto text-center space-y-3">
             <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-rose-500/10 border border-rose-500/30 text-rose-300 text-xs font-bold">
               <ShieldAlert className="w-3.5 h-3.5 text-rose-400" />
-              <span>چرا استفاده از نمونه آماده اینترنتی ریسک رد شدن دارد؟</span>
+              <span>چرا متن آماده باید با شرایط واقعی شما تطبیق داده شود؟</span>
             </span>
             <h2 id="master-cta-heading" className="text-xl sm:text-2xl md:text-3xl font-black text-white leading-snug">
-              تنظیم اختصاصی، مستدل و دقیق {title} متناسب با پرونده شما
+              {data.ctaTitle || ('تنظیم اختصاصی، مستدل و دقیق ' + title + ' متناسب با پرونده شما')}
             </h2>
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-2xl mx-auto">
-              قضات دادگاه و مسئولان اداری روزانه ده‌ها نمونه کپی‌شده اینترنتی را بررسی می‌کنند. متنی که مستند به مواد قانونی دقیق، شماره کلاسه، گردش‌کار و تاریخ‌های پرونده شما نباشد، با صدور اخطار رفع نقص یا رد قطعی مواجه شده و فرصت‌ها و مهلت‌های قانونی تکرارناپذیر شما را می‌سوزاند.
+              {data.ctaDescription || 'متن عمومی ممکن است با موضوع، مدارک، خواسته و مسیر ثبت یا ارسال سند شما منطبق نباشد. پیش از استفاده، اطلاعات و مستندات را با متن تطبیق دهید.'}
             </p>
           </div>
 
@@ -1022,29 +1024,29 @@ export function SampleLandingPageTemplate({ data }: { data: SampleLandingData })
               <div>
                 <div className="flex items-center gap-2 text-rose-400 font-bold text-sm sm:text-base mb-3 pb-2 border-b border-slate-800/80">
                   <ShieldAlert className="w-5 h-5 shrink-0" />
-                  <h3>خطرات ارسال نمونه خام اینترنتی</h3>
+                  <h3>خطرات استفاده از متن عمومی بدون تطبیق</h3>
                 </div>
                 <ul className="space-y-2.5 text-xs sm:text-sm text-slate-300">
                   <li className="flex items-start gap-2">
                     <span className="text-rose-400 font-bold">✕</span>
-                    <span>کلی‌گویی و عدم انطباق با واقعیت‌ها، ادله و مدارک خاص پرونده شما</span>
+                    <span>عدم انطباق متن با واقعیت‌ها، قراردادها، اسناد و خواسته دقیق شما</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-rose-400 font-bold">✕</span>
-                    <span>فقدان استناد دقیق به مواد قانون، آرای وحدت رویه و بخشنامه‌های جاری</span>
+                    <span>درج ماده قانونی، مهلت یا ضمانت اجرای نامرتبط با موضوع</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-rose-400 font-bold">✕</span>
-                    <span>خطر صدور قرار رد، اخطار رفع نقص و از دست رفتن مهلت‌های قانونی اعتراض</span>
+                    <span>ابهام، تناقض یا اقرار ناخواسته در متن که می‌تواند به موضع حقوقی شما آسیب بزند</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-rose-400 font-bold">✕</span>
-                    <span>شناخته‌شده بودن متن‌های تکراری برای مدیران و قضات باسابقه</span>
+                    <span>انتخاب سند یا مسیر ثبت و پیگیری نامتناسب با هدف واقعی شما</span>
                   </li>
                 </ul>
               </div>
               <div className="pt-2 text-[11px] text-slate-500 text-center border-t border-slate-900">
-                مناسب فقط برای آشنایی اولیه با ساختار، نه ارائه به عنوان سند سرنوشت‌ساز
+                نمونه آماده برای آشنایی با ساختار است و جایگزین تطبیق متن با مدارک واقعی نیست.
               </div>
             </div>
 
@@ -1056,29 +1058,29 @@ export function SampleLandingPageTemplate({ data }: { data: SampleLandingData })
               <div>
                 <div className="flex items-center gap-2 text-[#E5C158] font-bold text-sm sm:text-base mb-3 pb-2 border-b border-slate-800/80">
                   <Sparkles className="w-5 h-5 shrink-0" />
-                  <h3>مزایای تنظیم اختصاصی توسط متخصصان ما</h3>
+                  <h3>مزایای تنظیم اختصاصی توسط نگارش یار</h3>
                 </div>
                 <ul className="space-y-2.5 text-xs sm:text-sm text-slate-200">
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                    <span>بررسی شرح وقایع و تدوین استدلال محکم منطبق بر معاذیر قانونی شما</span>
+                    <span>بررسی شرح ماجرا، قرارداد و مدارک مرتبط با موضوع</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                    <span>استناد مستقیم به مواد قانونی مصوب، آیین دادرسی و بخشنامه‌های اداری</span>
+                    <span>انتخاب مستندات و مبانی قانونی متناسب با خواسته شما</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                    <span>آماده‌سازی با فرمت استاندارد ثبت در سامانه ثنا یا الگوی رسمی دبیرخانه‌ها</span>
+                    <span>آماده‌سازی متن متناسب با مسیر ثبت یا ارسال سند</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                    <span>پشتیبانی، پاسخگویی و اعمال ویرایش تکمیلی تا زمان تایید نهایی شما</span>
+                    <span>هماهنگی برای اصلاح متن بر اساس توضیحات و مدارک تکمیلی شما</span>
                   </li>
                 </ul>
               </div>
               <div className="pt-2 text-[11px] text-[#E5C158] text-center border-t border-slate-800/60 font-medium">
-                تحویل سریع در فرمت‌های Word و PDF در پیام‌رسان یا سامانه
+                فرمت و شیوه تحویل متن بر اساس نوع سفارش و توافق با متقاضی تعیین می‌شود.
               </div>
             </div>
           </div>
