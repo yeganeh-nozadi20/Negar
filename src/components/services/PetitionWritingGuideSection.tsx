@@ -29,10 +29,10 @@ export function PetitionWritingGuideSection() {
             <span>راهنمای جامع و کاربردی تنظیم دادخواست حقوقی</span>
           </div>
           <h2 className="text-2xl sm:text-4xl font-black text-white">
-            راهنمای کامل نوشتن و ثبت دادخواست حقوقی و قضایی در ثنا
+            دادخواست نویسی تخصصی؛ از بررسی پرونده تا تنظیم متن قابل ثبت
           </h2>
           <p className="text-slate-400 text-sm sm:text-base max-w-3xl mx-auto leading-relaxed">
-            بررسی ارکان اصلی دادخواست، نحوه تعیین خواسته و بهای آن، تفاوت با شکواییه، مراحل ثبت در دفاتر خدمات الکترونیک قضایی و نکات جلوگیری از رد دعوا.
+            بررسی شرح پرونده، تعیین خواسته و بهای آن، انتخاب دلایل و منضمات و تنظیم متن دادخواست متناسب با موضوع دعوا؛ ثبت رسمی پس از تحویل متن از مسیرهای قانونی انجام می‌شود.
           </p>
         </div>
 
@@ -43,7 +43,7 @@ export function PetitionWritingGuideSection() {
               <FileText className="w-5 h-5" />
             </div>
             <h3 className="text-xl sm:text-2xl font-black text-white">
-              ۱. دادخواست چیست و چرا شالوده اصلی دعوای حقوقی است؟
+              ۱. دادخواست نویسی تخصصی چه ارکانی را پوشش می‌دهد؟
             </h3>
           </div>
 
@@ -52,11 +52,14 @@ export function PetitionWritingGuideSection() {
               در نظام قضایی ایران و بر اساس ماده ۴۸ قانون آیین دادرسی مدنی، <strong>«دادخواست» (Petition / Lawsuit Declaration)</strong> فرم و سند رسمی مکتوبی است که به وسیله آن شخص خواهان (مدعی) تقاضای رسیدگی به حق تضییع‌شده یا مطالبه طلب خود را از مرجع قضایی (دادگاه عمومی حقوقی، دادگاه خانواده یا شورای حل اختلاف) درخواست می‌نماید. رسیدگی در محاکم حقوقی صرفاً با تقدیم دادخواست استاندارد آغاز می‌شود.
             </p>
             <p>
-              دادخواست حاوی ارکان کلیدی و الزام‌آوری مانند مشخصات دقیق خواهان و خوانده، تعیین دقیق موضوع خواسته، تقویم و تعیین بهای خواسته، فهرست ادله و منضمات و در نهایت شرح جامع ماوقع و استناد به مواد قانونی است. هرگونه نقص در ارکان شکلی یا عدم تعیین منجز خواسته منجر به صدور <strong>«اخطار رفع نقص»</strong> یا <strong>«قرار رد دادخواست»</strong> خواهد شد.
+              دادخواست حاوی ارکان کلیدی و الزامآوری مانند مشخصات دقیق خواهان و خوانده، تعیین دقیق موضوع خواسته، تقویم و تعیین بهای خواسته، فهرست ادله و منضمات و در نهایت شرح جامع ماوقع و استناد به مواد قانونی است. نقص در اطلاعات یا پیوست ها، حسب نوع و اهمیت آن، ممکن است به اخطار رفع نقص، رد دادخواست یا تصمیم قانونی دیگری منجر شود؛ اثر هر نقص به مقررات و وضعیت همان پرونده بستگی دارد.
             </p>
             <div className="p-4 rounded-xl bg-[#070B15] border border-amber-500/20 text-amber-200 text-xs sm:text-sm leading-relaxed">
-              <strong>قاعده طلایی دادخواست:</strong> دادگاه حقوقی تنها و منحصراً در چارچوب ستون خواسته مندرج در دادخواست رسیدگی و رأی صادر می‌کند. اگر خواسته‌ای در دادخواست قید نشده باشد، قاضی حتی در صورت محق بودن شما مجاز به صدور رأی در مورد آن نخواهد بود.
+              <strong>نکته مهم:</strong> دادگاه اصولا در حدود خواسته ای که به درستی طرح شده رسیدگی می کند؛ بنابراین درج روشن و منجز خواسته اهمیت دارد و نباید فرض کرد مطالبه ای که مطرح نشده، خودبه خود مورد حکم قرار می گیرد.
             </div>
+            <p className="text-sm text-slate-400 leading-relaxed">
+              برای آشنایی با ارکان و ساختار این سند، <Link href="/knowledge/what-is-petition" className="text-[#E5C158] underline font-bold">راهنمای ارکان دادخواست حقوقی</Link> را بخوانید و برای مشاهده قالب، <Link href="/samples/petition" className="text-[#E5C158] underline font-bold">نمونه دادخواست حقوقی</Link> را ببینید.
+            </p>
           </div>
         </div>
 
@@ -67,12 +70,12 @@ export function PetitionWritingGuideSection() {
               <Clock className="w-5 h-5" />
             </div>
             <h3 className="text-xl sm:text-2xl font-black text-white">
-              ۲. چه زمانی نیاز به تنظیم دادخواست حقوقی داریم؟
+              ۲. تنظیم دادخواست حقوقی برای چه نوع پرونده‌هایی لازم است؟
             </h3>
           </div>
 
           <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-            در تمام مواردی که فرد قصد مطالبه حق مدنی، مالی، ملکی، قراردادی یا احوال شخصیه خود را دارد و طرف مقابل به صورت مسالمت‌آمیز یا پس از ارسال اظهارنامه رسمی تعهد خود را اجرا نکرده است، نیاز به تنظیم دادخواست است. مهم‌ترین این موارد عبارتند از:
+            هرگاه موضوع اختلاف باید از مسیر دادخواست در مرجع قضایی صالح پیگیری شود، متن دادخواست باید خواسته و مبنای ادعا را متناسب با نوع رابطه حقوقی و مدارک موجود توضیح دهد. انتخاب مرجع و عنوان خواسته به موضوع و شرایط پرونده بستگی دارد. نمونه های رایج عبارتند از:
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -112,9 +115,12 @@ export function PetitionWritingGuideSection() {
                 <h4>دعاوی اعسار و تقسیط</h4>
               </div>
               <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                <strong>دادخواست اعسار:</strong> اعسار از پرداخت هزینه سنگین دادرسی یا اعسار و تقسیط محکوم‌به (بدهی مالی یا مهریه) به همراه استشهادیه و لیست اموال مطابق قانون نحوه اجرای محکومیت‌های مالی.
+                <strong>دادخواست اعسار:</strong> اعسار از پرداخت هزینه دادرسی یا اعسار و تقسیط محکوم به، با بررسی شرایط قانونی و مدارک مالی و استشهادیه های لازم.
               </p>
             </div>
+            <p className="text-sm text-slate-400 leading-relaxed">
+              برای پرونده های اعسار و تقسیط، جزئیات و مدارک لازم را در صفحه <Link href="/services/insolvency-petition" className="text-[#E5C158] underline font-bold">تنظیم دادخواست اعسار و تقسیط محکوم به</Link> ببینید.
+            </p>
           </div>
         </div>
 
@@ -125,7 +131,7 @@ export function PetitionWritingGuideSection() {
               <Scale className="w-5 h-5" />
             </div>
             <h3 className="text-xl sm:text-2xl font-black text-white">
-              ۳. تفاوت اساسی دادخواست حقوقی و شکواییه کیفری
+              ۳. انتخاب مسیر درست: دادخواست حقوقی یا شکواییه کیفری؟
             </h3>
           </div>
 
@@ -141,7 +147,7 @@ export function PetitionWritingGuideSection() {
               <tbody className="divide-y divide-slate-800 text-slate-300">
                 <tr>
                   <td className="p-3 font-bold text-white">مرجع صالح رسیدگی</td>
-                  <td className="p-3">دادگاه‌های عمومی حقوقی، دادگاه خانواده، شورای حل اختلاف</td>
+                  <td className="p-3">دادگاه حقوقی، دادگاه خانواده یا دادگاه صلح، حسب نوع دعوا و حدود صلاحیت قانونی</td>
                   <td className="p-3">دادسرا (دادیاری / بازپرسی)، دادگاه کیفری دو و یک، دادگاه انقلاب</td>
                 </tr>
                 <tr>
@@ -156,8 +162,8 @@ export function PetitionWritingGuideSection() {
                 </tr>
                 <tr>
                   <td className="p-3 font-bold text-white">هزینه دادرسی</td>
-                  <td className="p-3">در دعاوی مالی متغیر بین ۲.۵٪ تا ۳.۵٪ ارزش خواسته (مگر در صورت دادخواست اعسار)</td>
-                  <td className="p-3">مبلغ ثابت و نسبتاً اندک دولتی بابت ثبت شکواییه و تمبر ورودی</td>
+                  <td className="p-3">بر اساس مالی یا غیرمالی بودن دعوا، مرحله رسیدگی و تعرفه قانونی زمان ثبت محاسبه می شود؛ در صورت وجود شرایط، اعسار از هزینه دادرسی قابل بررسی است.</td>
+                  <td className="p-3">هزینه های ثبت و خدمات قضایی بر اساس تعرفه جاری و نوع درخواست محاسبه می شود.</td>
                 </tr>
                 <tr>
                   <td className="p-3 font-bold text-white">فرم و ساختار ثبت</td>
@@ -166,6 +172,9 @@ export function PetitionWritingGuideSection() {
                 </tr>
               </tbody>
             </table>
+            <p className="text-sm text-slate-400 leading-relaxed">
+              برای بررسی جزئیات مسیر انتخاب سند، مقاله <Link href="/knowledge/petition-vs-complaint" className="text-[#E5C158] underline font-bold">تفاوت دادخواست و شکواییه</Link> را مطالعه کنید.
+            </p>
           </div>
         </div>
 
@@ -176,7 +185,7 @@ export function PetitionWritingGuideSection() {
               <Layers className="w-5 h-5" />
             </div>
             <h3 className="text-xl sm:text-2xl font-black text-white">
-              ۴. مراحل ثبت دادخواست در دفاتر خدمات الکترونیک قضایی و ثنا
+              ۴. مراحل سفارش تنظیم دادخواست آنلاین و تحویل متن
             </h3>
           </div>
 
@@ -186,9 +195,9 @@ export function PetitionWritingGuideSection() {
                 ۱
               </span>
               <div className="space-y-1">
-                <h4 className="text-base font-bold text-white">ثبت‌نام و احراز هویت در سامانه ثنا</h4>
+                <h4 className="text-base font-bold text-white">ارسال شرح پرونده و مدارک</h4>
                 <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                  تمامی طرفین پرونده باید دارای حساب کاربری فعال در سامانه ثنا (عدل ایران) باشند تا بتوان دادخواست را ثبت و ابلاغیه‌ها را دریافت کرد.
+                  شرح ماجرا و مدارک مرتبط مانند قرارداد، چک، رسید پرداخت یا سند را از راه ارتباطی اعلام شده ارسال می کنید.
                 </p>
               </div>
             </div>
@@ -198,9 +207,9 @@ export function PetitionWritingGuideSection() {
                 ۲
               </span>
               <div className="space-y-1">
-                <h4 className="text-base font-bold text-white">تنظیم متن تخصصی دادخواست و آماده‌سازی منضمات</h4>
+                <h4 className="text-base font-bold text-white">بررسی موضوع و تعیین خواسته</h4>
                 <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                  تنظیم ستون خواسته، تعیین بهای خواسته، پیوست کردن مدارک اثباتی (تصویر چک، قرارداد، فیش واریز، استشهادیه) و نگارش شرح ماوقع مستند.
+                  نوع دعوا، خواسته، طرفین، دلایل و مدارک بررسی می شود تا چارچوب نگارش متن متناسب با پرونده مشخص شود.
                 </p>
               </div>
             </div>
@@ -210,9 +219,9 @@ export function PetitionWritingGuideSection() {
                 ۳
               </span>
               <div className="space-y-1">
-                <h4 className="text-base font-bold text-white">مراجعه به دفتر خدمات قضایی یا ثبت از طریق خودکاربری</h4>
+                <h4 className="text-base font-bold text-white">تنظیم و بازبینی متن دادخواست</h4>
                 <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                  ارائه فایل متنی دادخواست به متصدی دفتر خدمات الکترونیک قضایی یا درج در سامانه خودکاربری عدل ایران، تطبیق اصل مدارک و برابر با اصل کردن آنها.
+                  شرح ادعا، خواسته، دلایل و منضمات با توجه به مقررات مرتبط در متن منظم و متناسب با پرونده تنظیم می شود.
                 </p>
               </div>
             </div>
@@ -222,9 +231,9 @@ export function PetitionWritingGuideSection() {
                 ۴
               </span>
               <div className="space-y-1">
-                <h4 className="text-base font-bold text-white">پرداخت هزینه دادرسی و ارجاع به شعبه</h4>
+                <h4 className="text-base font-bold text-white">تحویل متن برای ثبت رسمی</h4>
                 <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                  پرداخت هزینه دادرسی الکترونیک (یا ثبت همزمان دادخواست اعسار)، دریافت کد پیگیری پرونده ۱۶ رقمی و ارسال سیستمی پرونده به مجتمع قضایی صالح.
+                  فایل نهایی تحویل می شود تا متقاضی یا نماینده قانونی او از مسیر رسمی خدمات الکترونیک قضایی اقدام به ثبت کند. ثبت نهایی بخشی از خدمت نگارش یار نیست.
                 </p>
               </div>
             </div>
@@ -238,7 +247,7 @@ export function PetitionWritingGuideSection() {
               <AlertTriangle className="w-5 h-5" />
             </div>
             <h3 className="text-xl sm:text-2xl font-black text-white">
-              ۵. اشتباهات رایج و زیان‌بار در نوشتن دادخواست
+              ۵. خطاهای مهم در دادخواست نویسی و تنظیم خواسته
             </h3>
           </div>
 
@@ -246,28 +255,28 @@ export function PetitionWritingGuideSection() {
             <div className="p-4 rounded-2xl bg-[#070B15] border border-slate-800 space-y-2">
               <h4 className="text-sm font-bold text-red-400">۱. درج خواسته اشتباه یا ناقص</h4>
               <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                مثلاً طرح دعوای خلع ید در ملکی که دارای قرارداد اجاره است (به جای دادخواست تخلیه)، یا تقاضای خسارت بدون مطالبه اصل طلب که منجر به صدور قرار عدم استماع می‌شود.
+                برای نمونه، انتخاب عنوان خلع ید یا تخلیه بدون بررسی نوع رابطه حقوقی و مدارک می تواند به ایراد در انتخاب عنوان دعوا منجر شود.
               </p>
             </div>
 
             <div className="p-4 rounded-2xl bg-[#070B15] border border-slate-800 space-y-2">
               <h4 className="text-sm font-bold text-red-400">۲. عدم ذکر تمامی خواندگان (عدم طرفیت)</h4>
               <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                در دعاوی ملکی یا انحصار وراثت، چنانچه حتی یکی از وراث یا ایادی قبلی فروشنده طرف دعوا قرار نگیرد، دادگاه دادخواست را به دلیل عدم طرفیت رد می‌کند.
+                در دعاوی ملکی یا انحصار وراثت، چنانچه حتی یکی از وراث یا ایادی قبلی فروشنده طرف دعوا قرار نگیرد، ممکن است دعوا به علت طرف دعوا قرار ندادن اشخاص لازم با ایراد مواجه شود یا به نتیجه مورد انتظار نرسد.
               </p>
             </div>
 
             <div className="p-4 rounded-2xl bg-[#070B15] border border-slate-800 space-y-2">
               <h4 className="text-sm font-bold text-red-400">۳. فراموش کردن مطالبه خسارت تأخیر تأدیه و دادرسی</h4>
               <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                اگر خسارت تأخیر بر اساس شاخص بانک مرکزی و هزینه‌های وکیل/دادرسی در ستون خواسته قید نشود، دادگاه به آن رأی نمی‌دهد و خواهان دچار افت شدید ارزش پول می‌شود.
+                درخواست نکردن یا تنظیم نادرست مطالبه های تبعی ممکن است امکان رسیدگی به آنها را محدود کند؛ شرایط هر مطالبه باید جداگانه بررسی شود.
               </p>
             </div>
 
             <div className="p-4 rounded-2xl bg-[#070B15] border border-slate-800 space-y-2">
               <h4 className="text-sm font-bold text-red-400">۴. استناد به دادخواست‌های آماده و کپی‌های اینترنتی</h4>
               <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-                استفاده از فرم‌های آماده بدون تطبیق با آخرین مصوبات قانونی و آرای وحدت رویه، پرونده را در همان جلسه اول با بن‌بست حقوقی مواجه می‌کند.
+                متن عمومی ممکن است با خواسته، طرفین یا مدارک پرونده سازگار نباشد و به اصلاح یا تکمیل نیاز پیدا کند.
               </p>
             </div>
           </div>
@@ -280,7 +289,7 @@ export function PetitionWritingGuideSection() {
               <FileCheck className="w-5 h-5" />
             </div>
             <h3 className="text-xl sm:text-2xl font-black text-white">
-              ۶. مدارک لازم برای تنظیم و ثبت دادخواست
+              ۶. منضمات دادخواست و مدارک لازم برای تنظیم متن
             </h3>
           </div>
 
@@ -315,6 +324,17 @@ export function PetitionWritingGuideSection() {
               </p>
             </div>
           </div>
+
+          <div className="rounded-2xl bg-[#070B15] border border-slate-800 p-5 space-y-3">
+            <h4 className="text-base font-bold text-white">منضمات دادخواست؛ انتخاب و تنظیم پیوست‌های مرتبط</h4>
+            <p className="text-sm text-slate-300 leading-relaxed">
+              منضمات دادخواست باید با خواسته و شرح ماجرا ارتباط مستقیم داشته باشند. قرارداد، رسید پرداخت، چک، گواهی عدم پرداخت، مکاتبات، اظهارنامه، نظریه کارشناسی و استشهادیه فقط در صورت ارتباط با موضوع و با توجه به قواعد اثبات دعوا انتخاب می‌شوند؛ وجود هر مدرک به تنهایی اثبات کننده همه ارکان دعوا نیست.
+            </p>
+            <h5 className="text-sm font-bold text-[#E5C158]">ترتیب منضمات و ارجاع به مدارک در متن دادخواست</h5>
+            <p className="text-sm text-slate-400 leading-relaxed">
+              هر پیوست باید خوانا، قابل شناسایی و با شرح ادعا هماهنگ باشد. در متن دادخواست، به جای فهرست کردن بی هدف مدارک، مشخص می‌شود هر سند کدام بخش از ادعا را پشتیبانی می‌کند و اصل یا نسخه معتبر آن در مرحله لازم ارائه خواهد شد.
+            </p>
+          </div>
         </div>
 
         {/* Section 7: Popular Topics / Keyword Coverage */}
@@ -324,7 +344,7 @@ export function PetitionWritingGuideSection() {
               <BookOpen className="w-5 h-5" />
             </div>
             <h3 className="text-xl sm:text-2xl font-black text-white">
-              ۷. انواع دادخواست‌های پرکاربرد حقوقی در محاکم قضایی
+              ۷. انواع دادخواست حقوقی که به تنظیم تخصصی نیاز دارند
             </h3>
           </div>
 
@@ -333,10 +353,10 @@ export function PetitionWritingGuideSection() {
             <div className="p-5 rounded-2xl bg-[#070B15] border border-slate-800 space-y-3">
               <div className="flex items-center gap-2 text-[#E5C158] font-bold text-sm">
                 <Coins className="w-4 h-4" />
-                <h4>دادخواست مطالبه وجه و طلب</h4>
+                <h4>دادخواست مطالبه وجه و تامین خواسته</h4>
               </div>
               <p className="text-xs text-slate-400 leading-relaxed">
-                مطالبه طلب بر اساس چک، سفته صیادی، رسید دستی، واریزی کارت‌به‌کارت به همراه مطالبه خسارت تأخیر تأدیه بر اساس شاخص بانک مرکزی.
+                مطالبه طلب بر اساس چک، سفته صیادی، رسید دستی و واریزی؛ در صورت وجود شرایط قانونی، بررسی امکان درخواست تامین خواسته برای حفظ امکان اجرای حق نیز انجام می‌شود.
               </p>
             </div>
 
@@ -358,7 +378,7 @@ export function PetitionWritingGuideSection() {
                 <h4>دادخواست تخلیه ملک و دستور تخلیه</h4>
               </div>
               <p className="text-xs text-slate-400 leading-relaxed">
-                درخواست دستور تخلیه فوری طبق قانون روابط موجر و مستأجر سال ۷۶، تخلیه به دلیل انقضای مدت یا عدم پرداخت ۳ ماه اجاره‌بها.
+                بررسی امکان درخواست دستور تخلیه یا طرح دادخواست تخلیه با توجه به تاریخ و شرایط قرارداد، نوع رابطه استیجاری و مقررات قابل اعمال.
               </p>
             </div>
 
@@ -366,10 +386,10 @@ export function PetitionWritingGuideSection() {
             <div className="p-5 rounded-2xl bg-[#070B15] border border-slate-800 space-y-3">
               <div className="flex items-center gap-2 text-[#E5C158] font-bold text-sm">
                 <HeartHandshake className="w-4 h-4" />
-                <h4>دادخواست طلاق و دعاوی خانواده</h4>
+                <h4>دادخواست مطالبه مهریه، طلاق و دعاوی خانواده</h4>
               </div>
               <p className="text-xs text-slate-400 leading-relaxed">
-                تنظیم دادخواست طلاق توافقی، طلاق به دلیل عسر و حرج، مطالبه مهریه، دادخواست الزام به تمکین و استرداد طلا و جهیزیه.
+                تنظیم متن متناسب با موضوعاتی مانند مهریه، نفقه، تمکین، استرداد جهیزیه یا دعاوی طلاق؛ مسیر و مرجع رسیدگی به نوع خواسته و شرایط پرونده بستگی دارد.
               </p>
             </div>
 
@@ -380,7 +400,7 @@ export function PetitionWritingGuideSection() {
                 <h4>دادخواست اعسار و تقسیط</h4>
               </div>
               <p className="text-xs text-slate-400 leading-relaxed">
-                دادخواست اعسار از پرداخت هزینه دادرسی یا اعسار و تقسیط محکوم‌به و مهریه به همراه استشهادیه شهود و فرم اموال ماده ۸.
+                بررسی و تنظیم دادخواست اعسار از هزینه دادرسی یا اعسار و تقسیط محکوم به، با توجه به شرایط قانونی و مدارک مالی لازم.
               </p>
             </div>
 
@@ -388,10 +408,10 @@ export function PetitionWritingGuideSection() {
             <div className="p-5 rounded-2xl bg-[#070B15] border border-slate-800 space-y-3">
               <div className="flex items-center gap-2 text-[#E5C158] font-bold text-sm">
                 <FileText className="w-4 h-4" />
-                <h4>سایر دادخواست‌های حقوقی و قراردادی</h4>
+                <h4>دادخواست تایید و تنفیذ فسخ قرارداد و دعاوی قراردادی</h4>
               </div>
               <p className="text-xs text-slate-400 leading-relaxed">
-                فسخ قرارداد، تایید بطلان معامله، مطالبه اجرت‌المثل ایام تصرف، ممانعت از حق، تصرف عدوانی و اعتراض شخص ثالث به توقیف اموال.
+                تایید یا تنفیذ فسخ قرارداد، تایید بطلان معامله، مطالبه اجرت‌المثل ایام تصرف، ممانعت از حق، تصرف عدوانی و اعتراض شخص ثالث به توقیف اموال؛ عنوان خواسته با توجه به نوع قرارداد و مبنای فسخ انتخاب می‌شود.
               </p>
             </div>
           </div>
@@ -413,7 +433,7 @@ export function PetitionWritingGuideSection() {
             <div className="p-4 rounded-xl bg-[#070B15] border border-slate-800 space-y-1">
               <h4 className="font-bold text-[#E5C158]">۲. خدمت تنظیم دادخواست نگارش یار</h4>
               <p className="text-slate-400">
-                تنظیم تخصصی و فوری دادخواست، شکواییه و اظهارنامه توسط کارشناسان مسلط بر آیین دادرسی و فرمت ثنا با هزینه منصفانه.
+                این صفحه به خدمت تنظیم متن دادخواست حقوقی اختصاص دارد. برای شکواییه، اظهارنامه یا لایحه باید خدمت متناسب با همان سند انتخاب شود.
               </p>
             </div>
             <div className="p-4 rounded-xl bg-[#070B15] border border-slate-800 space-y-1">
@@ -428,10 +448,10 @@ export function PetitionWritingGuideSection() {
         {/* Action Conversion Box */}
         <div className="bg-gradient-to-r from-[#111827] via-[#0D1424] to-[#111827] border-2 border-[#E5C158]/50 rounded-3xl p-6 sm:p-8 text-center space-y-4 shadow-xl shadow-[#E5C158]/10">
           <h3 className="text-xl sm:text-2xl font-black text-white">
-            قصد ثبت دادخواست دارید و می‌خواهید پرونده بدون نقص وارد رسیدگی شود؟
+            برای تنظیم متن دادخواست متناسب با پرونده خود آماده اید؟
           </h3>
           <p className="text-slate-300 text-xs sm:text-sm max-w-2xl mx-auto leading-relaxed">
-            اجازه ندهید حق قانونی شما به دلیل اشتباه در ستون خواسته یا عدم استناد به قوانین رد شود. دادخواست تخصصی پرونده خود را آماده ثبت در ثنا تحویل بگیرید.
+            تعیین دقیق خواسته و تنظیم مستندات می‌تواند از ابهام‌ها و ایرادهای قابل پیشگیری بکاهد. متن دادخواست متناسب با پرونده خود را برای ثبت از مسیر رسمی تحویل بگیرید.
           </p>
           <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
             <Link
