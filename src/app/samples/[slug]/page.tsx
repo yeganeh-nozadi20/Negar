@@ -95,6 +95,8 @@ export async function generateMetadata({
         }
       : slug === 'leader-office-letter'
       ? { url: 'https://www.negaresh-yar.ir/images/leader-office-letter-hero.webp', width: 1200, height: 675, alt: 'تصویر شاخص نمونه نامه به رهبری؛ برگه نامه رسمی، خودنویس و پاکت روی میز کار', type: 'image/webp' }
+      : slug === 'legal-notice'
+      ? { url: 'https://www.negaresh-yar.ir/images/legal-notice-featured.webp', width: 512, height: 288, alt: 'تصویر شاخص نمونه اظهارنامه ماده ۱۵۶؛ فرم اظهارنامه، اسناد حقوقی و قلم روی میز کار', type: 'image/webp' }
       : slug === 'insolvency'
       ? { url: 'https://www.negaresh-yar.ir/images/insolvency-petition-featured.webp', width: 1440, height: 810, alt: 'تصویر شاخص نمونه دادخواست اعسار از پرداخت محکوم به؛ فرم دادخواست، صورت اموال و ماشین حساب روی میز کار حقوقی', type: 'image/webp' }
       : null;
@@ -269,6 +271,8 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
         }
       : slug === 'leader-office-letter'
       ? { url: 'https://www.negaresh-yar.ir/images/leader-office-letter-hero.webp', width: 1200, height: 675, alt: 'تصویر شاخص نمونه نامه به رهبری؛ برگه نامه رسمی، خودنویس و پاکت روی میز کار' }
+      : slug === 'legal-notice'
+      ? { url: 'https://www.negaresh-yar.ir/images/legal-notice-featured.webp', width: 512, height: 288, alt: 'تصویر شاخص نمونه اظهارنامه ماده ۱۵۶؛ فرم اظهارنامه، اسناد حقوقی و قلم روی میز کار' }
       : null;
 
   const faqItems =
@@ -556,6 +560,22 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
           />
           <figcaption className="mt-2 text-center text-xs sm:text-sm text-slate-400">
             نمای مفهومی فرم دادخواست اعسار و صورت اموال؛ اطلاعات و مدارک باید مطابق وضعیت واقعی محکوم علیه تکمیل شوند.
+          </figcaption>
+        </figure>
+      )}
+      {slug === 'legal-notice' && (
+        <figure className="mx-auto mt-4 w-full max-w-6xl px-4" aria-label="تصویر شاخص نمونه اظهارنامه ماده ۱۵۶">
+          <Image
+            src="/images/legal-notice-featured.webp"
+            alt="تصویر شاخص نمونه اظهارنامه ماده ۱۵۶؛ فرم اظهارنامه، اسناد حقوقی و قلم روی میز کار"
+            width={512}
+            height={288}
+            priority
+            sizes="(max-width: 768px) 100vw, 1152px"
+            className="h-auto w-full rounded-2xl object-cover"
+          />
+          <figcaption className="mt-2 text-center text-xs sm:text-sm text-slate-400">
+            نمای مفهومی فرم اظهارنامه و اسناد مرتبط؛ متن نهایی باید با اطلاعات واقعی طرفین و مستندات پرونده تکمیل شود.
           </figcaption>
         </figure>
       )}
