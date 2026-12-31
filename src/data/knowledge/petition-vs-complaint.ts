@@ -36,7 +36,7 @@ export const petitionVsComplaintData: KnowledgeArticleData = {
     { id: 'civil-and-criminal-claims', title: '۵. وقتی یک ماجرا جنبه حقوقی و کیفری دارد' },
     { id: 'brief-vs-complaint', title: '۶. تفاوت لایحه و شکواییه چیست؟' },
     { id: 'costs-and-documents', title: '۷. هزینه و مدارک لازم' },
-    { id: 'faq', title: '۸. سوالات متداول' },
+    { id: 'faq-section', title: '۸. سوالات متداول' },
   ],
 
   sections: [
