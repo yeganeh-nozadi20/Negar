@@ -145,7 +145,7 @@ export function AppealGuideSection() {
             </div>
             <div className="p-4 rounded-2xl bg-[#070B15] border border-slate-800">
               <h4 className="font-bold text-white mb-2">واخواهی از حکم غیابی</h4>
-              <p>واخواهی با تجدیدنظرخواهی متفاوت است و در شرایط قانونی خود مطرح می شود. برای این مسیر، خدمت <Link href="/services/objection-absent-judgment" className="text-[#E5C158] underline underline-offset-4">خدمت تنظیم دادخواست واخواهی از حکم غیابی</Link> را بررسی کنید.</p>
+              <p>واخواهی با تجدیدنظرخواهی متفاوت است و در شرایط قانونی خود مطرح می شود. برای این مسیر، <Link href="/services/objection-absent-judgment" className="text-[#E5C158] underline underline-offset-4">دادخواست واخواهی از حکم غیابی</Link> را بررسی کنید.</p>
             </div>
           </div>
         </div>
