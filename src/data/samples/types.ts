@@ -104,6 +104,19 @@ export interface SampleDocument {
   sampleStructureTitle?: string;
   sampleStructureIntro?: string;
   sampleStructureContent?: string;
+  structuredContentSections?: {
+    title: string;
+    intro?: string;
+    subsections?: {
+      title: string;
+      paragraphs?: string[];
+      subsections?: {
+        title: string;
+        paragraphs?: string[];
+        subsections?: { title: string; paragraphs?: string[] }[];
+      }[];
+    }[];
+  }[];
   sampleStructureFeatures?: string[];
   sampleBoxTitle?: string;
   sampleBoxSubtitle?: string;

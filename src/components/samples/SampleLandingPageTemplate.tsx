@@ -540,6 +540,42 @@ export function SampleLandingPageTemplate({ data }: { data: SampleLandingData })
           )}
         </section>
 
+        {data.structuredContentSections && data.structuredContentSections.length > 0 && (
+          <div className="space-y-8">
+            {data.structuredContentSections.map((section, sectionIndex) => (
+              <section key={sectionIndex} className="scroll-mt-24 rounded-3xl bg-slate-900/50 border border-slate-800 p-5 sm:p-8">
+                <h2 className="text-xl sm:text-2xl font-black text-white leading-snug">{section.title}</h2>
+                {section.intro && <p className="mt-3 text-sm text-slate-300 leading-8">{section.intro}</p>}
+                <div className="mt-6 space-y-6">
+                  {section.subsections?.map((subsection, subsectionIndex) => (
+                    <article key={subsectionIndex} className="space-y-3">
+                      <h3 className="text-lg sm:text-xl font-bold text-white">{subsection.title}</h3>
+                      {subsection.paragraphs?.map((paragraph, paragraphIndex) => (
+                        <p key={paragraphIndex} className="text-sm text-slate-300 leading-8">{paragraph}</p>
+                      ))}
+                      {subsection.subsections?.map((detail, detailIndex) => (
+                        <div key={detailIndex} className="mr-2 sm:mr-4 border-r-2 border-slate-700 pr-4 space-y-2">
+                          <h4 className="text-base font-bold text-slate-100">{detail.title}</h4>
+                          {detail.paragraphs?.map((paragraph, paragraphIndex) => (
+                            <p key={paragraphIndex} className="text-sm text-slate-400 leading-8">{paragraph}</p>
+                          ))}
+                          {detail.subsections?.map((nested, nestedIndex) => (
+                            <div key={nestedIndex} className="mr-2 sm:mr-4 border-r border-slate-700/70 pr-4 space-y-2">
+                              <h5 className="text-sm font-bold text-slate-200">{nested.title}</h5>
+                              {nested.paragraphs?.map((paragraph, paragraphIndex) => (
+                                <p key={paragraphIndex} className="text-sm text-slate-400 leading-8">{paragraph}</p>
+                              ))}
+                            </div>
+                          ))}
+                        </div>
+                      ))}
+                    </article>
+                  ))}
+                </div>
+              </section>
+            ))}
+          </div>
+        )}
 
         {/* ---------------------------------------------------- */}
         {/* 5. ANALYSIS & LEGAL EXPLANATION */}
