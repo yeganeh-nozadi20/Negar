@@ -777,7 +777,7 @@ export function SampleLandingPageTemplate({ data }: { data: SampleLandingData })
               </div>
               <div>
                 <h2 className="text-xl sm:text-2xl font-bold text-white">
-                  مبانی و مستندات قانونی مرتبط
+                  {data.legalNotesTitle || 'مبانی و مستندات قانونی مرتبط'}
                 </h2>
                 <p className="text-xs text-slate-400 mt-0.5">
                   استناد به مواد قانونی مصوب و آیین‌نامه‌های رسمی
