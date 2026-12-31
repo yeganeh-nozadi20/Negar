@@ -291,6 +291,13 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
       ? { url: 'https://www.negaresh-yar.ir/images/leader-office-letter-hero.webp', width: 1200, height: 675, alt: 'تصویر شاخص نمونه نامه به رهبری؛ برگه نامه رسمی، خودنویس و پاکت روی میز کار' }
       : slug === 'legal-notice'
       ? { url: 'https://www.negaresh-yar.ir/images/legal-notice-featured.webp', width: 512, height: 288, alt: 'تصویر شاخص نمونه اظهارنامه ماده ۱۵۶؛ فرم اظهارنامه، اسناد حقوقی و قلم روی میز کار' }
+      : slug === 'eviction-nonpayment-rent'
+      ? {
+          url: 'https://www.negaresh-yar.ir/images/eviction-nonpayment-rent-hero.webp',
+          width: 1280,
+          height: 720,
+          alt: 'تصویر شاخص تخلیه ملک به علت عدم پرداخت اجاره بها؛ موجر در حال بررسی قرارداد اجاره و اجور معوقه',
+        }
       : slug === 'rent-deposit-claim'
       ? { url: 'https://www.negaresh-yar.ir/images/rent-deposit-claim.webp', width: 1280, height: 720, alt: 'تصویر شاخص دادخواست استرداد ودیعه اجاره از موجر؛ قرارداد اجاره، فرم دادخواست، قلم و کلید خانه' }
       : null;
