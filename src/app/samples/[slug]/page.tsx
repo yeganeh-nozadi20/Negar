@@ -107,6 +107,14 @@ export async function generateMetadata({
       ? { url: 'https://www.negaresh-yar.ir/images/legal-notice-featured.webp', width: 512, height: 288, alt: 'تصویر شاخص نمونه اظهارنامه ماده ۱۵۶؛ فرم اظهارنامه، اسناد حقوقی و قلم روی میز کار', type: 'image/webp' }
       : slug === 'insolvency'
       ? { url: 'https://www.negaresh-yar.ir/images/insolvency-petition-featured.webp', width: 1440, height: 810, alt: 'تصویر شاخص نمونه دادخواست اعسار از پرداخت محکوم به؛ فرم دادخواست، صورت اموال و ماشین حساب روی میز کار حقوقی', type: 'image/webp' }
+      : slug === 'eviction-nonpayment-rent'
+      ? {
+          url: 'https://www.negaresh-yar.ir/images/eviction-nonpayment-rent-hero.webp',
+          width: 1280,
+          height: 720,
+          alt: 'تصویر شاخص تخلیه ملک به علت عدم پرداخت اجاره بها؛ موجر در حال بررسی قرارداد اجاره و اجور معوقه',
+          type: 'image/webp',
+        }
       : slug === 'rent-deposit-claim'
       ? { url: 'https://www.negaresh-yar.ir/images/rent-deposit-claim.webp', width: 1280, height: 720, alt: 'تصویر شاخص دادخواست استرداد ودیعه اجاره از موجر؛ قرارداد اجاره، فرم دادخواست، قلم و کلید خانه', type: 'image/webp' }
       : null;
@@ -492,6 +500,23 @@ export default async function DynamicSamplePage({ params }: SamplePageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdGraph) }}
       />
+      {slug === 'eviction-nonpayment-rent' && (
+        <figure className="mx-auto mt-4 w-full max-w-6xl px-4" aria-label="تصویر شاخص تخلیه ملک به علت عدم پرداخت اجاره بها">
+          <Image
+            src="/images/eviction-nonpayment-rent-hero.webp"
+            alt="تصویر شاخص تخلیه ملک به علت عدم پرداخت اجاره بها؛ موجر در حال بررسی قرارداد اجاره و اجور معوقه"
+            title="تخلیه ملک به علت عدم پرداخت اجاره بها"
+            width={1280}
+            height={720}
+            priority
+            sizes="(max-width: 768px) 100vw, 1152px"
+            className="h-auto w-full rounded-2xl object-cover"
+          />
+          <figcaption className="mt-2 text-center text-xs sm:text-sm text-slate-400">
+            نمای مفهومی بررسی قرارداد اجاره، اظهارنامه و اجاره های معوق؛ مسیر حقوقی به قانون حاکم و شرایط قرارداد بستگی دارد.
+          </figcaption>
+        </figure>
+      )}
       {slug === 'rent-deposit-claim' && (
         <figure className="mx-auto mt-4 w-full max-w-6xl px-4" aria-label="تصویر شاخص نمونه دادخواست استرداد ودیعه اجاره">
           <Image
