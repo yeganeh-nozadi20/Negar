@@ -3,7 +3,8 @@
   "ignoreCommand": "if [ \"$VERCEL_GIT_COMMIT_REF\" = \"seo/legal-notice-intent-20261230\" ]; then exit 0; else exit 1; fi",
   "git": {
     "deploymentEnabled": {
-      "seo/petition-vs-complaint-gsc-20261231": false
+      "seo/petition-vs-complaint-gsc-20261231": false,
+      "seo/legal-brief-sample-gsc-20261231-v2": false
     }
   }
 }
