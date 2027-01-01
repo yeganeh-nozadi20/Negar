@@ -4,7 +4,8 @@
   "git": {
     "deploymentEnabled": {
       "seo/petition-vs-complaint-gsc-20261231": false,
-      "seo/legal-brief-sample-gsc-20261231-v2": false
+      "seo/legal-brief-sample-gsc-20261231-v2": false,
+      "seo/civil-appeal-petition-gsc-20270101": false
     }
   }
 }
